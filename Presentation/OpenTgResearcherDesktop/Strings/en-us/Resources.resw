@@ -2816,4 +2816,30 @@ Open Chats, select a chat, choose a download folder and start parsing.</value></
   <data name="StoriesMediaError" xml:space="preserve"><value>Could not open the media file.</value></data>
   <data name="StoriesPhoto.AutomationProperties.Name" xml:space="preserve"><value>Story photo</value></data>
   <data name="StoriesUnsupportedMedia" xml:space="preserve"><value>The file was saved in the folder. This format cannot be previewed.</value></data>
+  <data name="FilterRegistryRules.Text" xml:space="preserve"><value>Download rules</value></data>
+  <data name="FilterRegistryDetails.Text" xml:space="preserve"><value>Rule details</value></data>
+  <data name="FilterRegistrySelect.Text" xml:space="preserve"><value>Select a rule from the list</value></data>
+  <data name="FilterRegistryType.Text" xml:space="preserve"><value>Rule type</value></data>
+  <data name="FilterRegistryCondition.Text" xml:space="preserve"><value>Condition</value></data>
+  <data name="FilterRegistryState.Text" xml:space="preserve"><value>Status</value></data>
+  <data name="FilterRegistryEmpty.Text" xml:space="preserve"><value>No rules to display</value></data>
+  <data name="FilterRegistryPrivate.Text" xml:space="preserve"><value>Rules are hidden by privacy settings</value></data>
+  <data name="FilterRegistryCount" xml:space="preserve"><value>Rules: {0} · Enabled: {1}</value></data>
+  <data name="FilterRegistryEnabled" xml:space="preserve"><value>Enabled</value></data>
+  <data name="FilterRegistryDisabled" xml:space="preserve"><value>Disabled</value></data>
+  <data name="FilterRegistryMin" xml:space="preserve"><value>At least {0}</value></data>
+  <data name="FilterRegistryMax" xml:space="preserve"><value>Up to {0}</value></data>
+  <data name="FilterRegistryNoCondition" xml:space="preserve"><value>—</value></data>
+  <data name="FilterRegistryTypeNone" xml:space="preserve"><value>Type not set</value></data>
+  <data name="FilterRegistryTypeSingleName" xml:space="preserve"><value>File name mask</value></data>
+  <data name="FilterRegistryTypeSingleExtension" xml:space="preserve"><value>Extension mask</value></data>
+  <data name="FilterRegistryTypeMultiName" xml:space="preserve"><value>File name masks</value></data>
+  <data name="FilterRegistryTypeMultiExtension" xml:space="preserve"><value>Extension masks</value></data>
+  <data name="FilterRegistryTypeMinSize" xml:space="preserve"><value>Minimum size</value></data>
+  <data name="FilterRegistryTypeMaxSize" xml:space="preserve"><value>Maximum size</value></data>
+  <data name="FilterRegistryUnitBytes" xml:space="preserve"><value>B</value></data>
+  <data name="FilterRegistryUnitKBytes" xml:space="preserve"><value>KB</value></data>
+  <data name="FilterRegistryUnitMBytes" xml:space="preserve"><value>MB</value></data>
+  <data name="FilterRegistryUnitGBytes" xml:space="preserve"><value>GB</value></data>
+  <data name="FilterRegistryUnitTBytes" xml:space="preserve"><value>TB</value></data>
 </root>

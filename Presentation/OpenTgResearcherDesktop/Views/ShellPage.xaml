@@ -7,7 +7,6 @@
     xmlns:helpers="using:OpenTgResearcherDesktop.Helpers"
     xmlns:i="using:Microsoft.Xaml.Interactivity"
     xmlns:l="using:WinUI3Localizer"
-    xmlns:lottie="using:CommunityToolkit.WinUI.Lottie"
     xmlns:styles="using:OpenTgResearcherDesktop.Styles"
     xmlns:views="using:OpenTgResearcherDesktop.Views"
     xmlns:viewmodels="using:OpenTgResearcherDesktop.ViewModels"

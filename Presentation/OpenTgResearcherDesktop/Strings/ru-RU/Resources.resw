@@ -2880,4 +2880,30 @@ API-параметры, телефон и выбранный прокси буд
   <data name="StoriesMediaError" xml:space="preserve"><value>Не удалось открыть медиафайл.</value></data>
   <data name="StoriesPhoto.AutomationProperties.Name" xml:space="preserve"><value>Фото сторис</value></data>
   <data name="StoriesUnsupportedMedia" xml:space="preserve"><value>Файл сохранён в каталоге. Этот формат недоступен для просмотра.</value></data>
+  <data name="FilterRegistryRules.Text" xml:space="preserve"><value>Правила скачивания</value></data>
+  <data name="FilterRegistryDetails.Text" xml:space="preserve"><value>Сведения о правиле</value></data>
+  <data name="FilterRegistrySelect.Text" xml:space="preserve"><value>Выберите правило в списке</value></data>
+  <data name="FilterRegistryType.Text" xml:space="preserve"><value>Тип правила</value></data>
+  <data name="FilterRegistryCondition.Text" xml:space="preserve"><value>Условие</value></data>
+  <data name="FilterRegistryState.Text" xml:space="preserve"><value>Состояние</value></data>
+  <data name="FilterRegistryEmpty.Text" xml:space="preserve"><value>В хранилище нет отображаемых правил</value></data>
+  <data name="FilterRegistryPrivate.Text" xml:space="preserve"><value>Правила скрыты настройками конфиденциальности</value></data>
+  <data name="FilterRegistryCount" xml:space="preserve"><value>Правил: {0} · Включено: {1}</value></data>
+  <data name="FilterRegistryEnabled" xml:space="preserve"><value>Включено</value></data>
+  <data name="FilterRegistryDisabled" xml:space="preserve"><value>Выключено</value></data>
+  <data name="FilterRegistryMin" xml:space="preserve"><value>От {0}</value></data>
+  <data name="FilterRegistryMax" xml:space="preserve"><value>До {0}</value></data>
+  <data name="FilterRegistryNoCondition" xml:space="preserve"><value>—</value></data>
+  <data name="FilterRegistryTypeNone" xml:space="preserve"><value>Тип не задан</value></data>
+  <data name="FilterRegistryTypeSingleName" xml:space="preserve"><value>Маска имени</value></data>
+  <data name="FilterRegistryTypeSingleExtension" xml:space="preserve"><value>Маска расширения</value></data>
+  <data name="FilterRegistryTypeMultiName" xml:space="preserve"><value>Список масок имени</value></data>
+  <data name="FilterRegistryTypeMultiExtension" xml:space="preserve"><value>Список масок расширения</value></data>
+  <data name="FilterRegistryTypeMinSize" xml:space="preserve"><value>Минимальный размер</value></data>
+  <data name="FilterRegistryTypeMaxSize" xml:space="preserve"><value>Максимальный размер</value></data>
+  <data name="FilterRegistryUnitBytes" xml:space="preserve"><value>Б</value></data>
+  <data name="FilterRegistryUnitKBytes" xml:space="preserve"><value>КБ</value></data>
+  <data name="FilterRegistryUnitMBytes" xml:space="preserve"><value>МБ</value></data>
+  <data name="FilterRegistryUnitGBytes" xml:space="preserve"><value>ГБ</value></data>
+  <data name="FilterRegistryUnitTBytes" xml:space="preserve"><value>ТБ</value></data>
 </root>

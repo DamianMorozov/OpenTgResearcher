@@ -296,6 +296,8 @@ public static class TgResourceExtensions
         "NetworkParsingMessageId" => "Чтение ID {0}",
         "ChatDetailsFailed" => "Не удалось обновить сведения о чате: {0}",
         "StoriesShown" => "{0} из {1}",
+        "FilterRegistryMax" => "До {0}",
+        "FilterRegistryUnitMBytes" => "МБ",
         _ => key,
     };
     /// <summary> Возвращает ключ заголовка участника для проверки модели </summary>

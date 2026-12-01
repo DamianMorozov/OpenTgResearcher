@@ -8,6 +8,7 @@ internal static partial class Program
         ("PagesRemainVisibleWhileParsing", PagesRemainVisibleWhileParsingAsync),
         ("StorageTablesReadWhileParserBusy", StorageTablesReadWhileParserBusyAsync),
         ("FiltersReadWhileParserBusy", FiltersReadWhileParserBusyAsync),
+        ("FilterRegistryShowsSelectedRule", FilterRegistryShowsSelectedRuleAsync),
         ("StoriesReadWhileParserBusy", StoriesReadWhileParserBusyAsync),
         ("UsersReadWhileParserBusy", UsersReadWhileParserBusyAsync),
     ];
@@ -44,6 +45,32 @@ internal static partial class Program
         var vm = new TgFiltersViewModel(_state, _settings, _navigation, null!);
         await OpenWhileParsingAsync(ct => App.BusinessLogicManager.StorageManager.FilterRepository.GetCountAsync(ct: ct),
             () => vm.OnNavigatedToAsync(null), () => CheckPageRows(vm.Errors, vm.Dtos.Any(x => x.Name == "filter-for-reading")));
+    }
+
+    // Сохраняем выбранное правило при чтении и проверяем очистку только просмотра
+    private static async Task FilterRegistryShowsSelectedRuleAsync()
+    {
+        using var repository = new TgEfFilterRepository();
+        await repository.SaveAsync(new TgEfFilterDto
+        {
+            Uid = Guid.NewGuid(), Name = "A extensions", FilterType = TgEnumFilterType.MultiExtension, Mask = ".mp4, .mkv", IsEnabled = true,
+        });
+        await repository.SaveAsync(new TgEfFilterDto
+        {
+            Uid = Guid.NewGuid(), Name = "Z size", FilterType = TgEnumFilterType.MaxSize, Size = 500, SizeType = TgEnumFileSizeType.MBytes,
+        });
+        var vm = new TgFiltersViewModel(_state, _settings, _navigation, null!);
+        await vm.OnNavigatedToAsync(null);
+        Assert(vm.Rules.Count == 2 && vm.EnabledCount == 1 && vm.SelectedRule?.DisplayName == "A extensions",
+            "Реестр должен показать правила по имени, выбрать первое и посчитать включённые");
+        vm.SelectedRule = vm.Rules[1];
+        var selected = vm.SelectedRule.Uid;
+        await vm.OnNavigatedToAsync(null);
+        Assert(vm.SelectedRule?.Uid == selected && vm.SelectedRule.Condition.Contains("500") && vm.SelectedRule.Condition.Contains("МБ"),
+            "Перезагрузка потеряла выбор или единицу измерения размера");
+        await vm.ClearViewCommand.ExecuteAsync(null);
+        Assert(vm.Rules.Count == 0 && vm.SelectedRule is null && await repository.GetCountAsync() == 2,
+            "Очистка должна сбросить просмотр и сохранить правила в базе");
     }
 
     // Сторис должны оставаться доступными без ожидания окончания парсинга

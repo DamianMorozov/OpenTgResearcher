@@ -253,6 +253,10 @@ public sealed class TgLocaleHelper : ObservableObject
 	public string MenuFiltersSetMaxSize => "File maximum size";
 	public string MenuFiltersSetMinSize => "File minimum size";
 	public string MenuFiltersSetMultiExtension => "Multi extension";
+	public string MenuFiltersSetAllowedExtensions => "Allowed extensions";
+	public string MenuFiltersSetMediaCategory => "Media category";
+	public string MenuFiltersSetBlockAnimations => "Block animations";
+	public string MenuFiltersSetCustom => "Custom rule";
 	public string MenuFiltersSetMultiName => "Multi name";
 	public string MenuFiltersSetName => "Set name";
 	public string MenuFiltersSetSingleExtension => "Single extension";

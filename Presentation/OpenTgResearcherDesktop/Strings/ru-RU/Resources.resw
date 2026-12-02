@@ -2906,4 +2906,32 @@ API-параметры, телефон и выбранный прокси буд
   <data name="FilterRegistryUnitMBytes" xml:space="preserve"><value>МБ</value></data>
   <data name="FilterRegistryUnitGBytes" xml:space="preserve"><value>ГБ</value></data>
   <data name="FilterRegistryUnitTBytes" xml:space="preserve"><value>ТБ</value></data>
+  <data name="FilterRegistryStandard.Text" xml:space="preserve"><value>Стандартные фильтры</value></data>
+  <data name="FilterRegistryAddStandardConfirm" xml:space="preserve"><value>Применить стандартные фильтры? Набор включает фото, книги и текст до 1 ГБ и отдельный запрет GIF и анимаций.</value></data>
+  <data name="FilterRegistryStandardMaximum" xml:space="preserve"><value>Максимум 1 ГБ</value></data>
+  <data name="FilterRegistryStandardPhotos" xml:space="preserve"><value>Фото</value></data>
+  <data name="FilterRegistryStandardBooks" xml:space="preserve"><value>Книги</value></data>
+  <data name="FilterRegistryStandardText" xml:space="preserve"><value>Текст</value></data>
+  <data name="FilterRegistryStandardBlockAnimations" xml:space="preserve"><value>Запрет анимаций и гифок</value></data>
+  <data name="FilterRegistryTypeMediaCategory" xml:space="preserve"><value>Категория файлов</value></data>
+  <data name="FilterRegistryTypeBlockAnimations" xml:space="preserve"><value>Запрет анимаций</value></data>
+  <data name="FilterRegistryRuleBlockedExtensions" xml:space="preserve"><value>Запрещённые расширения (через запятую)</value></data>
+  <data name="FilterRegistryAnimationCondition" xml:space="preserve"><value>Анимации Telegram и расширения: {0}</value></data>
+  <data name="FilterRegistryTypeAllowedExtensions" xml:space="preserve"><value>Разрешённые расширения</value></data>
+  <data name="FilterRegistryAddRule.Text" xml:space="preserve"><value>Создать фильтр</value></data>
+  <data name="FilterRegistryEditRule.Text" xml:space="preserve"><value>Редактировать фильтр</value></data>
+  <data name="FilterRegistryDeleteRule.Text" xml:space="preserve"><value>Удалить фильтр</value></data>
+  <data name="FilterRegistryRuleMaskError" xml:space="preserve"><value>Укажите условие длиной до 128 символов.</value></data>
+  <data name="FilterRegistryTypeCustom" xml:space="preserve"><value>Пользовательский фильтр</value></data>
+  <data name="FilterRegistryRuleName" xml:space="preserve"><value>Название фильтра</value></data>
+  <data name="FilterRegistryRuleExtensions" xml:space="preserve"><value>Разрешённые расширения (через запятую)</value></data>
+  <data name="FilterRegistryRuleMaxSize" xml:space="preserve"><value>Максимальный размер (пусто — без лимита)</value></data>
+  <data name="FilterRegistryRuleSizeUnit" xml:space="preserve"><value>Единица размера</value></data>
+  <data name="FilterRegistryRuleEnabled" xml:space="preserve"><value>Фильтр включён</value></data>
+  <data name="FilterRegistryDeleteConfirm" xml:space="preserve"><value>Удалить фильтр «{0}»?</value></data>
+  <data name="FilterRegistryRuleNameError" xml:space="preserve"><value>Введите название длиной до 128 символов.</value></data>
+  <data name="FilterRegistryRuleExtensionsError" xml:space="preserve"><value>Введите расширения без масок, например .jpg, .pdf. Длина списка — до 128 символов.</value></data>
+  <data name="FilterRegistryRuleSizeError" xml:space="preserve"><value>Введите целое число, помещающееся в выбранную единицу измерения, или оставьте поле пустым.</value></data>
+  <data name="FilterRegistryRuleConditionError" xml:space="preserve"><value>Укажите хотя бы одно расширение или максимальный размер больше нуля.</value></data>
+  <data name="FilterRegistryRuleSaveError" xml:space="preserve"><value>Не удалось сохранить фильтр. Проверьте доступность хранилища и повторите попытку.</value></data>
 </root>

@@ -9,4 +9,8 @@ public enum TgEnumFilterType
 	MultiExtension = 4,
 	MinSize = 5,
 	MaxSize = 6,
+	AllowedExtensions = 7,
+	Custom = 8,
+	MediaCategory = 9,
+	BlockAnimations = 10,
 }

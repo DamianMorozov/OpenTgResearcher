@@ -125,7 +125,7 @@ public sealed class TgEfFilterRepository : TgEfRepositoryBase<TgEfFilterEntity, 
 
             // Try to find existing entity
             entity = await GetQuery(isReadOnly: false).SingleOrDefaultAsync(x => x.Uid == dto.Uid, ct);
-            if (entity is null)
+            if (entity is null && dto.FilterType != TgEnumFilterType.Custom)
                 // Find by FilterType and Name
                 entity = await GetQuery(isReadOnly: false).SingleOrDefaultAsync(x => x.FilterType == dto.FilterType && x.Name == dto.Name, ct);
 
@@ -144,7 +144,7 @@ public sealed class TgEfFilterRepository : TgEfRepositoryBase<TgEfFilterEntity, 
             }
 
             ValidateAndNormalize(entity);
-            await EfContext.SaveChangesAsync();
+            await EfContext.SaveChangesAsync(ct);
         }
         catch (Exception ex)
         {
@@ -174,6 +174,47 @@ public sealed class TgEfFilterRepository : TgEfRepositoryBase<TgEfFilterEntity, 
             TgLogUtils.WriteException(ex, "Error saving filters");
             throw;
         }
+    }
+
+    /// <inheritdoc />
+    public async Task ApplyStandardRulesAsync(IReadOnlyCollection<TgEfFilterDto> dtos, Guid legacyExtensionsUid, CancellationToken ct = default)
+    {
+        await using var transaction = await EfContext.Database.BeginTransactionAsync(ct);
+        var existing = await EfContext.Filters.ToListAsync(ct);
+        var legacy = existing.Find(rule => rule.Uid == legacyExtensionsUid && rule.FilterType == TgEnumFilterType.AllowedExtensions);
+        if (legacy is not null)
+            EfContext.Filters.Remove(legacy);
+
+        var maximum = dtos.Single(dto => dto.FilterType == TgEnumFilterType.MaxSize);
+        var currentMaximum = existing.Find(rule => rule.Uid == maximum.Uid);
+        if (currentMaximum is { FilterType: TgEnumFilterType.MaxSize, Size: 100, SizeType: TgEnumFileSizeType.MBytes })
+        {
+            currentMaximum.Name = maximum.Name;
+            currentMaximum.Size = maximum.Size;
+            currentMaximum.SizeType = maximum.SizeType;
+        }
+
+        var additions = dtos.Where(dto => !existing.Any(rule => rule.Uid == dto.Uid ||
+            (rule.FilterType == dto.FilterType && rule.Name == dto.Name))).ToList();
+        foreach (var dto in additions)
+        {
+            var entity = TgEfDomainUtils.CreateNewEntity(dto, isUidCopy: true);
+            if (legacy is not null && entity.FilterType is TgEnumFilterType.MediaCategory or TgEnumFilterType.BlockAnimations)
+                entity.IsEnabled = legacy.IsEnabled;
+            ValidateAndNormalize(entity);
+            EfContext.Filters.Add(entity);
+        }
+        await EfContext.SaveChangesAsync(ct);
+        await transaction.CommitAsync(ct);
+    }
+
+    /// <inheritdoc />
+    public async Task SetEnabledAsync(Guid uid, bool isEnabled, CancellationToken ct = default)
+    {
+        var updated = await EfContext.Filters.Where(filter => filter.Uid == uid)
+            .ExecuteUpdateAsync(setters => setters.SetProperty(filter => filter.IsEnabled, isEnabled), ct);
+        if (updated == 0)
+            throw new DbUpdateConcurrencyException("Фильтр больше не существует в хранилище");
     }
 
     #endregion

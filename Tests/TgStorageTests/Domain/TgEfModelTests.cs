@@ -52,10 +52,10 @@ internal sealed class TgEfModelTests : TgStorageTestsBase
             TestContext.WriteLine(filter);
             using (Assert.EnterMultipleScope())
             {
-                filter.IsEnabled.Should().Be(true);
-                filter.FilterType.Should().Be(TgEnumFilterType.SingleName);
-                filter.Name.Should().Be("Any");
-                filter.Mask.Should().Be("*");
+                filter.IsEnabled.Should().Be(false);
+                filter.FilterType.Should().Be(TgEnumFilterType.None);
+                filter.Name.Should().BeEmpty();
+                filter.Mask.Should().BeEmpty();
                 filter.Size.Should().Be((long)0);
                 filter.SizeType.Should().Be(TgEnumFileSizeType.Bytes);
             }

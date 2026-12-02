@@ -2842,4 +2842,32 @@ Open Chats, select a chat, choose a download folder and start parsing.</value></
   <data name="FilterRegistryUnitMBytes" xml:space="preserve"><value>MB</value></data>
   <data name="FilterRegistryUnitGBytes" xml:space="preserve"><value>GB</value></data>
   <data name="FilterRegistryUnitTBytes" xml:space="preserve"><value>TB</value></data>
+  <data name="FilterRegistryStandard.Text" xml:space="preserve"><value>Standard filters</value></data>
+  <data name="FilterRegistryAddStandardConfirm" xml:space="preserve"><value>Apply standard filters? The set includes photos, books and text up to 1 GB and a separate GIF and animation block.</value></data>
+  <data name="FilterRegistryStandardMaximum" xml:space="preserve"><value>Maximum 1 GB</value></data>
+  <data name="FilterRegistryStandardPhotos" xml:space="preserve"><value>Photos</value></data>
+  <data name="FilterRegistryStandardBooks" xml:space="preserve"><value>Books</value></data>
+  <data name="FilterRegistryStandardText" xml:space="preserve"><value>Text</value></data>
+  <data name="FilterRegistryStandardBlockAnimations" xml:space="preserve"><value>Block animations and GIFs</value></data>
+  <data name="FilterRegistryTypeMediaCategory" xml:space="preserve"><value>File category</value></data>
+  <data name="FilterRegistryTypeBlockAnimations" xml:space="preserve"><value>Animation block</value></data>
+  <data name="FilterRegistryRuleBlockedExtensions" xml:space="preserve"><value>Blocked extensions (comma-separated)</value></data>
+  <data name="FilterRegistryAnimationCondition" xml:space="preserve"><value>Telegram animations and extensions: {0}</value></data>
+  <data name="FilterRegistryTypeAllowedExtensions" xml:space="preserve"><value>Allowed extensions</value></data>
+  <data name="FilterRegistryAddRule.Text" xml:space="preserve"><value>Create filter</value></data>
+  <data name="FilterRegistryEditRule.Text" xml:space="preserve"><value>Edit filter</value></data>
+  <data name="FilterRegistryDeleteRule.Text" xml:space="preserve"><value>Delete filter</value></data>
+  <data name="FilterRegistryRuleMaskError" xml:space="preserve"><value>Enter a condition of up to 128 characters.</value></data>
+  <data name="FilterRegistryTypeCustom" xml:space="preserve"><value>Custom filter</value></data>
+  <data name="FilterRegistryRuleName" xml:space="preserve"><value>Filter name</value></data>
+  <data name="FilterRegistryRuleExtensions" xml:space="preserve"><value>Allowed extensions (comma-separated)</value></data>
+  <data name="FilterRegistryRuleMaxSize" xml:space="preserve"><value>Maximum size (leave blank for no limit)</value></data>
+  <data name="FilterRegistryRuleSizeUnit" xml:space="preserve"><value>Size unit</value></data>
+  <data name="FilterRegistryRuleEnabled" xml:space="preserve"><value>Filter enabled</value></data>
+  <data name="FilterRegistryDeleteConfirm" xml:space="preserve"><value>Delete filter “{0}”?</value></data>
+  <data name="FilterRegistryRuleNameError" xml:space="preserve"><value>Enter a name of up to 128 characters.</value></data>
+  <data name="FilterRegistryRuleExtensionsError" xml:space="preserve"><value>Enter extensions without wildcards, such as .jpg, .pdf. The list can contain up to 128 characters.</value></data>
+  <data name="FilterRegistryRuleSizeError" xml:space="preserve"><value>Enter a whole number within range for the selected unit, or leave the field blank.</value></data>
+  <data name="FilterRegistryRuleConditionError" xml:space="preserve"><value>Enter at least one extension or a maximum size greater than zero.</value></data>
+  <data name="FilterRegistryRuleSaveError" xml:space="preserve"><value>Could not save the filter. Check that the database is available and try again.</value></data>
 </root>

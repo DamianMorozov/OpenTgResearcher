@@ -184,35 +184,35 @@
     <None Include="..\..\Docs\GUIDE-DESKTOP-GET-TEST-LICENSE-RUS.md" Link="Docs\GUIDE-DESKTOP-GET-TEST-LICENSE-RUS.md">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
-    <None Include="..\..\Docs\GUIDE-DESKTOP-GET-TEST-LICENSE.md" Link="Docs\GUIDE-DESKTOP-GET-TEST-LICENSE.md">
+    <None Include="..\..\Docs\GUIDE-DESKTOP-GET-TEST-LICENSE-ENG.md" Link="Docs\GUIDE-DESKTOP-GET-TEST-LICENSE-ENG.md">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
     <None Include="..\..\Docs\GUIDE-DESKTOP-VIEW-CHAT-DETAILS-RUS.md" Link="Docs\GUIDE-DESKTOP-VIEW-CHAT-DETAILS-RUS.md">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
-    <None Include="..\..\Docs\GUIDE-DESKTOP-VIEW-CHAT-DETAILS.md" Link="Docs\GUIDE-DESKTOP-VIEW-CHAT-DETAILS.md">
+    <None Include="..\..\Docs\GUIDE-DESKTOP-VIEW-CHAT-DETAILS-ENG.md" Link="Docs\GUIDE-DESKTOP-VIEW-CHAT-DETAILS-ENG.md">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
     <None Include="..\..\Docs\GUIDE-SETUP-DESKTOP-RUS.md" Link="Docs\GUIDE-SETUP-DESKTOP-RUS.md">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
-    <None Include="..\..\Docs\GUIDE-SETUP-DESKTOP.md" Link="Docs\GUIDE-SETUP-DESKTOP.md">
+    <None Include="..\..\Docs\GUIDE-SETUP-DESKTOP-ENG.md" Link="Docs\GUIDE-SETUP-DESKTOP-ENG.md">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
     <None Include="..\..\Docs\GUIDE-SETUP-DOCKER-RUS.md" Link="Docs\GUIDE-SETUP-DOCKER-RUS.md">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
-    <None Include="..\..\Docs\GUIDE-SETUP-DOCKER.md" Link="Docs\GUIDE-SETUP-DOCKER.md">
+    <None Include="..\..\Docs\GUIDE-SETUP-DOCKER-ENG.md" Link="Docs\GUIDE-SETUP-DOCKER-ENG.md">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
     <None Include="..\..\Docs\GUIDE-SETUP-FILTERS-RUS.md" Link="Docs\GUIDE-SETUP-FILTERS-RUS.md" />
-    <None Include="..\..\Docs\GUIDE-SETUP-FILTERS.md" Link="Docs\GUIDE-SETUP-FILTERS.md" />
+    <None Include="..\..\Docs\GUIDE-SETUP-FILTERS-ENG.md" Link="Docs\GUIDE-SETUP-FILTERS-ENG.md" />
     <None Include="..\..\Docs\GUIDE-SETUP-GROUPS-RUS.md" Link="Docs\GUIDE-SETUP-GROUPS-RUS.md" />
-    <None Include="..\..\Docs\GUIDE-SETUP-GROUPS.md" Link="Docs\GUIDE-SETUP-GROUPS.md" />
+    <None Include="..\..\Docs\GUIDE-SETUP-GROUPS-ENG.md" Link="Docs\GUIDE-SETUP-GROUPS-ENG.md" />
     <None Include="..\..\Docs\GUIDES-RUS.md" Link="Docs\GUIDES-RUS.md">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
-    <None Include="..\..\Docs\GUIDES.md" Link="Docs\GUIDES.md">
+    <None Include="..\..\Docs\GUIDES-ENG.md" Link="Docs\GUIDES-ENG.md">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
     <None Include="..\..\ISSUE-TEMPLATE.md" Link="ISSUE-TEMPLATE.md">

@@ -34,120 +34,275 @@
                 <RowDefinition Height="Auto" />
             </Grid.RowDefinitions>
             <StackPanel Orientation="Horizontal" Spacing="8">
-                <Button Command="{x:Bind ViewModel.LoadDataStorageCommand}"
+                <Button
+                    AutomationProperties.AutomationId="FilterRegistryAddStandard"
+                    Command="{x:Bind ViewModel.AddStandardFiltersCommand}"
                     IsEnabled="{x:Bind ViewModel.IsPageStorageProcessing, Mode=OneWay, Converter={StaticResource BoolNegationConverter}}">
+                    <TextBlock l:Uids.Uid="FilterRegistryStandard" TextWrapping="Wrap" />
+                </Button>
+                <Button Command="{x:Bind ViewModel.LoadDataStorageCommand}" IsEnabled="{x:Bind ViewModel.IsPageStorageProcessing, Mode=OneWay, Converter={StaticResource BoolNegationConverter}}">
                     <TextBlock l:Uids.Uid="ActionLoadFromStorage" TextWrapping="Wrap" />
                 </Button>
-                <Button Command="{x:Bind ViewModel.ClearViewCommand}"
-                    IsEnabled="{x:Bind ViewModel.IsPageStorageProcessing, Mode=OneWay, Converter={StaticResource BoolNegationConverter}}">
+                <Button Command="{x:Bind ViewModel.ClearViewCommand}" IsEnabled="{x:Bind ViewModel.IsPageStorageProcessing, Mode=OneWay, Converter={StaticResource BoolNegationConverter}}">
                     <TextBlock l:Uids.Uid="ActionClearView" TextWrapping="Wrap" />
                 </Button>
             </StackPanel>
-            <TextBlock x:Name="RuleCountText" Grid.Row="1" VerticalAlignment="Center"
+            <TextBlock
+                x:Name="RuleCountText"
+                Grid.Row="1"
+                VerticalAlignment="Center"
                 AutomationProperties.AutomationId="FilterRegistryCount"
-                Style="{StaticResource FilterRegistrySecondary}" TextWrapping="Wrap"
+                Style="{StaticResource FilterRegistrySecondary}"
                 Text="{x:Bind ViewModel.RuleCount, Mode=OneWay}"
+                TextWrapping="Wrap"
                 Visibility="{x:Bind ViewModel.IsDisplaySensitiveData, Mode=OneWay, Converter={StaticResource BoolToVisibilityConverter}}" />
         </Grid>
         <Grid Grid.Row="1">
-            <Grid
-                Visibility="{x:Bind ViewModel.IsDisplaySensitiveData, Mode=OneWay, Converter={StaticResource BoolToVisibilityConverter}}">
-                <Grid.ColumnDefinitions>
-                    <ColumnDefinition Width="1.45*" />
-                    <ColumnDefinition x:Name="DetailsColumn" Width="0" />
-                </Grid.ColumnDefinitions>
-                <Grid.RowDefinitions>
-                    <RowDefinition Height="*" />
-                    <RowDefinition x:Name="DetailsRow" Height="Auto" MaxHeight="240" />
-                </Grid.RowDefinitions>
-                <!-- Список использует собственную прокрутку -->
-                <Border Style="{StaticResource FilterRegistryCard}">
-                    <Grid RowSpacing="8">
-                        <Grid.RowDefinitions>
-                            <RowDefinition Height="Auto" />
-                            <RowDefinition Height="*" />
-                        </Grid.RowDefinitions>
-                        <TextBlock Margin="14,12,14,0" l:Uids.Uid="FilterRegistryRules" FontWeight="SemiBold" />
-                        <ListView Grid.Row="1" Padding="6,0,6,6" SelectionMode="Single"
-                            AutomationProperties.AutomationId="FilterRegistryList"
-                            ItemsSource="{x:Bind ViewModel.Rules, Mode=OneWay}"
-                            SelectedItem="{x:Bind ViewModel.SelectedRule, Mode=TwoWay}">
-                            <ListView.ItemContainerStyle>
-                                <Style TargetType="ListViewItem">
-                                    <Setter Property="HorizontalContentAlignment" Value="Stretch" />
-                                    <Setter Property="Padding" Value="10,8" />
-                                </Style>
-                            </ListView.ItemContainerStyle>
-                            <ListView.ItemTemplate>
-                                <DataTemplate x:DataType="vm:TgFilterRuleRow">
-                                    <Grid ColumnSpacing="10">
-                                        <Grid.ColumnDefinitions>
-                                            <ColumnDefinition Width="*" />
-                                            <ColumnDefinition Width="Auto" />
-                                        </Grid.ColumnDefinitions>
-                                        <StackPanel Spacing="2">
-                                            <TextBlock FontWeight="SemiBold" Text="{x:Bind DisplayName}" TextTrimming="CharacterEllipsis" />
-                                            <TextBlock Text="{x:Bind Type}" Style="{StaticResource FilterRegistrySecondary}" TextTrimming="CharacterEllipsis" />
-                                            <TextBlock Text="{x:Bind Condition}" Style="{StaticResource FilterRegistrySecondary}" TextTrimming="CharacterEllipsis" />
-                                        </StackPanel>
-                                        <Grid Grid.Column="1" VerticalAlignment="Top">
-                                            <TextBlock Text="{x:Bind Status}" Foreground="{ThemeResource AccentTextFillColorPrimaryBrush}"
-                                                Visibility="{x:Bind IsEnabled, Converter={StaticResource BoolToVisibilityConverter}}" />
-                                            <TextBlock Text="{x:Bind Status}" Style="{StaticResource FilterRegistrySecondary}"
-                                                Visibility="{x:Bind IsEnabled, Converter={StaticResource InverseBoolToVisibilityConverter}}" />
+            <Grid Visibility="{x:Bind ViewModel.IsDisplaySensitiveData, Mode=OneWay, Converter={StaticResource BoolToVisibilityConverter}}">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="1.45*" />
+                        <ColumnDefinition x:Name="DetailsColumn" Width="0" />
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*" />
+                        <RowDefinition
+                            x:Name="DetailsRow"
+                            Height="Auto"
+                            MaxHeight="240" />
+                    </Grid.RowDefinitions>
+                    <!--  Список использует собственную прокрутку  -->
+                    <Border Style="{StaticResource FilterRegistryCard}">
+                        <Grid RowSpacing="8">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="*" />
+                            </Grid.RowDefinitions>
+                            <StackPanel Margin="14,10,14,0" Spacing="8">
+                                <Grid ColumnSpacing="8">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="Auto" />
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock
+                                        VerticalAlignment="Center"
+                                        l:Uids.Uid="FilterRegistryRules"
+                                        FontWeight="SemiBold"
+                                        TextWrapping="Wrap" />
+                                    <Button
+                                        Grid.Column="1"
+                                        Command="{x:Bind ViewModel.AddFilterCommand}"
+                                        IsEnabled="{x:Bind ViewModel.IsPageStorageProcessing, Mode=OneWay, Converter={StaticResource BoolNegationConverter}}">
+                                        <TextBlock l:Uids.Uid="FilterRegistryAddRule" />
+                                    </Button>
+                                </Grid>
+                                <ContentControl HorizontalContentAlignment="Stretch" IsEnabled="{x:Bind ViewModel.IsPageStorageProcessing, Mode=OneWay, Converter={StaticResource BoolNegationConverter}}">
+                                    <StackPanel Orientation="Horizontal" Spacing="8">
+                                        <Button Command="{x:Bind ViewModel.EditFilterCommand}" IsEnabled="{x:Bind ViewModel.HasSelectedRule, Mode=OneWay}">
+                                            <TextBlock l:Uids.Uid="FilterRegistryEditRule" />
+                                        </Button>
+                                        <Button Command="{x:Bind ViewModel.DeleteFilterCommand}" IsEnabled="{x:Bind ViewModel.HasSelectedRule, Mode=OneWay}">
+                                            <TextBlock l:Uids.Uid="FilterRegistryDeleteRule" />
+                                        </Button>
+                                    </StackPanel>
+                                </ContentControl>
+                            </StackPanel>
+                            <ListView
+                                Grid.Row="1"
+                                Padding="6,0,6,6"
+                                AutomationProperties.AutomationId="FilterRegistryList"
+                                IsEnabled="{x:Bind ViewModel.IsPageStorageProcessing, Mode=OneWay, Converter={StaticResource BoolNegationConverter}}"
+                                ItemsSource="{x:Bind ViewModel.Rules, Mode=OneWay}"
+                                SelectedItem="{x:Bind ViewModel.SelectedRule, Mode=TwoWay}"
+                                SelectionMode="Single">
+                                <ListView.ItemContainerStyle>
+                                    <Style TargetType="ListViewItem">
+                                        <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                                        <Setter Property="Padding" Value="10,8" />
+                                    </Style>
+                                </ListView.ItemContainerStyle>
+                                <ListView.ItemTemplate>
+                                    <DataTemplate x:DataType="vm:TgFilterRuleRow">
+                                        <Grid ColumnSpacing="10">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*" />
+                                                <ColumnDefinition Width="Auto" />
+                                            </Grid.ColumnDefinitions>
+                                            <StackPanel
+                                                Background="Transparent"
+                                                DoubleTapped="OnFilterDoubleTapped"
+                                                Spacing="2">
+                                                <TextBlock
+                                                    FontWeight="SemiBold"
+                                                    Text="{x:Bind DisplayName}"
+                                                    TextTrimming="CharacterEllipsis" />
+                                                <TextBlock
+                                                    Style="{StaticResource FilterRegistrySecondary}"
+                                                    Text="{x:Bind Type}"
+                                                    TextTrimming="CharacterEllipsis" />
+                                                <TextBlock
+                                                    Style="{StaticResource FilterRegistrySecondary}"
+                                                    Text="{x:Bind Condition}"
+                                                    TextTrimming="CharacterEllipsis" />
+                                            </StackPanel>
+                                            <ToggleSwitch
+                                                Grid.Column="1"
+                                                MinWidth="0"
+                                                Margin="4,0,0,0"
+                                                VerticalAlignment="Center"
+                                                AutomationProperties.Name="{x:Bind DisplayName}"
+                                                IsOn="{x:Bind IsEnabled, Mode=OneWay}"
+                                                OffContent=""
+                                                OnContent=""
+                                                Toggled="OnFilterToggled" />
                                         </Grid>
-                                    </Grid>
-                                </DataTemplate>
-                            </ListView.ItemTemplate>
-                        </ListView>
-                        <TextBlock Grid.Row="1" Margin="14" HorizontalAlignment="Center" VerticalAlignment="Center"
-                            l:Uids.Uid="FilterRegistryEmpty" Style="{StaticResource FilterRegistrySecondary}" TextWrapping="Wrap"
-                            Visibility="{x:Bind ViewModel.IsRegistryEmpty, Mode=OneWay, Converter={StaticResource BoolToVisibilityConverter}}" />
-                    </Grid>
-                </Border>
-                <!-- В узком окне сведения размещаются под списком -->
-                <Border x:Name="DetailsPane" Grid.Row="1" Margin="0,10,0,0" Padding="14"
-                    AutomationProperties.AutomationId="FilterRegistryDetails" Style="{StaticResource FilterRegistryCard}">
-                    <ScrollViewer HorizontalScrollMode="Disabled" VerticalScrollBarVisibility="Auto">
-                        <StackPanel Spacing="10">
-                            <TextBlock l:Uids.Uid="FilterRegistryDetails" FontWeight="SemiBold" TextWrapping="Wrap" />
-                            <TextBlock l:Uids.Uid="FilterRegistrySelect" Style="{StaticResource FilterRegistrySecondary}" TextWrapping="Wrap"
-                                Visibility="{x:Bind ViewModel.HasSelectedRule, Mode=OneWay, Converter={StaticResource InverseBoolToVisibilityConverter}}" />
-                            <StackPanel Spacing="10"
-                                Visibility="{x:Bind ViewModel.HasSelectedRule, Mode=OneWay, Converter={StaticResource BoolToVisibilityConverter}}">
-                                <TextBlock AutomationProperties.AutomationId="FilterRegistrySelectedName" FontSize="20" FontWeight="SemiBold"
-                                    Text="{x:Bind ViewModel.SelectedRule.DisplayName, Mode=OneWay}" TextWrapping="Wrap" />
-                                <StackPanel Spacing="2">
-                                    <TextBlock l:Uids.Uid="FilterRegistryType" Style="{StaticResource FilterRegistrySecondary}" />
-                                    <TextBlock Text="{x:Bind ViewModel.SelectedRule.Type, Mode=OneWay}" TextWrapping="Wrap" />
-                                </StackPanel>
-                                <StackPanel Spacing="2">
-                                    <TextBlock l:Uids.Uid="FilterRegistryCondition" Style="{StaticResource FilterRegistrySecondary}" />
-                                    <TextBlock AutomationProperties.AutomationId="FilterRegistrySelectedCondition" IsTextSelectionEnabled="True"
-                                        Text="{x:Bind ViewModel.SelectedRule.Condition, Mode=OneWay}" TextWrapping="Wrap" />
-                                </StackPanel>
-                                <StackPanel Spacing="2">
-                                    <TextBlock l:Uids.Uid="FilterRegistryState" Style="{StaticResource FilterRegistrySecondary}" />
-                                    <TextBlock Text="{x:Bind ViewModel.SelectedRule.Status, Mode=OneWay}" TextWrapping="Wrap" />
+                                    </DataTemplate>
+                                </ListView.ItemTemplate>
+                            </ListView>
+                            <TextBlock
+                                Grid.Row="1"
+                                Margin="14"
+                                HorizontalAlignment="Center"
+                                VerticalAlignment="Center"
+                                l:Uids.Uid="FilterRegistryEmpty"
+                                Style="{StaticResource FilterRegistrySecondary}"
+                                TextWrapping="Wrap"
+                                Visibility="{x:Bind ViewModel.IsRegistryEmpty, Mode=OneWay, Converter={StaticResource BoolToVisibilityConverter}}" />
+                        </Grid>
+                    </Border>
+                    <!--  В узком окне сведения размещаются под списком  -->
+                    <Border
+                        x:Name="DetailsPane"
+                        Grid.Row="1"
+                        Margin="0,10,0,0"
+                        Padding="14"
+                        AutomationProperties.AutomationId="FilterRegistryDetails"
+                        Style="{StaticResource FilterRegistryCard}">
+                        <ScrollViewer HorizontalScrollMode="Disabled" VerticalScrollBarVisibility="Auto">
+                            <StackPanel Spacing="10">
+                                <TextBlock
+                                    l:Uids.Uid="FilterRegistryDetails"
+                                    FontWeight="SemiBold"
+                                    TextWrapping="Wrap" />
+                                <TextBlock
+                                    l:Uids.Uid="FilterRegistrySelect"
+                                    Style="{StaticResource FilterRegistrySecondary}"
+                                    TextWrapping="Wrap"
+                                    Visibility="{x:Bind ViewModel.HasSelectedRule, Mode=OneWay, Converter={StaticResource InverseBoolToVisibilityConverter}}" />
+                                <StackPanel Spacing="10" Visibility="{x:Bind ViewModel.HasSelectedRule, Mode=OneWay, Converter={StaticResource BoolToVisibilityConverter}}">
+                                    <TextBlock
+                                        AutomationProperties.AutomationId="FilterRegistrySelectedName"
+                                        FontSize="20"
+                                        FontWeight="SemiBold"
+                                        Text="{x:Bind ViewModel.SelectedRule.DisplayName, Mode=OneWay}"
+                                        TextWrapping="Wrap" />
+                                    <StackPanel Spacing="2">
+                                        <TextBlock l:Uids.Uid="FilterRegistryType" Style="{StaticResource FilterRegistrySecondary}" />
+                                        <TextBlock Text="{x:Bind ViewModel.SelectedRule.Type, Mode=OneWay}" TextWrapping="Wrap" />
+                                    </StackPanel>
+                                    <StackPanel Spacing="2">
+                                        <TextBlock l:Uids.Uid="FilterRegistryCondition" Style="{StaticResource FilterRegistrySecondary}" />
+                                        <TextBlock
+                                            AutomationProperties.AutomationId="FilterRegistrySelectedCondition"
+                                            IsTextSelectionEnabled="True"
+                                            Text="{x:Bind ViewModel.SelectedRule.Condition, Mode=OneWay}"
+                                            TextWrapping="Wrap" />
+                                    </StackPanel>
+                                    <StackPanel Spacing="2">
+                                        <TextBlock l:Uids.Uid="FilterRegistryState" Style="{StaticResource FilterRegistrySecondary}" />
+                                        <TextBlock Text="{x:Bind ViewModel.SelectedRule.Status, Mode=OneWay}" TextWrapping="Wrap" />
+                                    </StackPanel>
                                 </StackPanel>
                             </StackPanel>
+                        </ScrollViewer>
+                    </Border>
+                </Grid>
+                <ContentDialog
+                    x:Name="FilterEditorDialog"
+                    AutomationProperties.AutomationId="FilterRegistryEditor"
+                    Closing="OnEditorClosing"
+                    MaxWidth="480"
+                    Title="{x:Bind ViewModel.Editor.Title, Mode=OneWay}">
+                    <Grid
+                        HorizontalAlignment="Stretch"
+                        RowSpacing="12">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="*" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+                        <ScrollViewer
+                            IsEnabled="{x:Bind ViewModel.IsPageStorageProcessing, Mode=OneWay, Converter={StaticResource BoolNegationConverter}}"
+                            VerticalScrollBarVisibility="Auto">
+                            <StackPanel Spacing="10">
+                                <TextBox
+                                    Header="{x:Bind ViewModel.Editor.NameHeader, Mode=OneWay}"
+                                    MaxLength="128"
+                                    Text="{x:Bind ViewModel.Editor.Name, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+                                <TextBox
+                                    Header="{x:Bind ViewModel.Editor.ExtensionsHeader, Mode=OneWay}"
+                                    PlaceholderText="{x:Bind ViewModel.Editor.ExtensionsExample, Mode=OneWay}"
+                                    Text="{x:Bind ViewModel.Editor.Extensions, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                    Visibility="{x:Bind ViewModel.Editor.HasMask, Mode=OneWay, Converter={StaticResource BoolToVisibilityConverter}}" />
+                                <StackPanel Spacing="8" Visibility="{x:Bind ViewModel.Editor.HasSize, Mode=OneWay, Converter={StaticResource BoolToVisibilityConverter}}">
+                                    <TextBox
+                                        Header="{x:Bind ViewModel.Editor.SizeHeader, Mode=OneWay}"
+                                        InputScope="Number"
+                                        Text="{x:Bind ViewModel.Editor.MaxSize, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+                                    <ComboBox
+                                        Header="{x:Bind ViewModel.Editor.UnitHeader, Mode=OneWay}"
+                                        ItemsSource="{x:Bind ViewModel.Editor.SizeUnits, Mode=OneWay}"
+                                        SelectedIndex="{x:Bind ViewModel.Editor.SizeUnitIndex, Mode=TwoWay}" />
+                                </StackPanel>
+                                <ToggleSwitch Header="{x:Bind ViewModel.Editor.EnabledHeader, Mode=OneWay}" IsOn="{x:Bind ViewModel.Editor.IsEnabled, Mode=TwoWay}" />
+                                <InfoBar
+                                    IsClosable="False"
+                                    IsOpen="{x:Bind ViewModel.Editor.HasError, Mode=OneWay}"
+                                    Message="{x:Bind ViewModel.Editor.Error, Mode=OneWay}"
+                                    Severity="Error" />
+                            </StackPanel>
+                        </ScrollViewer>
+                        <StackPanel
+                            Grid.Row="1"
+                            HorizontalAlignment="Right"
+                            Orientation="Horizontal"
+                            Spacing="8">
+                            <Button
+                                AutomationProperties.AutomationId="FilterRegistrySave"
+                                Command="{x:Bind ViewModel.SaveFilterCommand}"
+                                Style="{StaticResource AccentButtonStyle}">
+                                <TextBlock l:Uids.Uid="ActionSave" />
+                            </Button>
+                            <Button Command="{x:Bind ViewModel.CancelFilterCommand}" IsEnabled="{x:Bind ViewModel.IsPageStorageProcessing, Mode=OneWay, Converter={StaticResource BoolNegationConverter}}">
+                                <TextBlock Text="{x:Bind ViewModel.Editor.CancelLabel, Mode=OneWay}" />
+                            </Button>
                         </StackPanel>
-                    </ScrollViewer>
-                </Border>
+                    </Grid>
+                </ContentDialog>
             </Grid>
-            <TextBlock Margin="12" HorizontalAlignment="Center" VerticalAlignment="Center" l:Uids.Uid="FilterRegistryPrivate"
-                Style="{StaticResource FilterRegistrySecondary}" TextWrapping="Wrap"
+            <TextBlock
+                Margin="12"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                l:Uids.Uid="FilterRegistryPrivate"
+                Style="{StaticResource FilterRegistrySecondary}"
+                TextWrapping="Wrap"
                 Visibility="{x:Bind ViewModel.IsDisplaySensitiveData, Mode=OneWay, Converter={StaticResource InverseBoolToVisibilityConverter}}" />
-            <ProgressBar VerticalAlignment="Top" IsIndeterminate="True"
+            <ProgressBar
+                VerticalAlignment="Top"
+                IsIndeterminate="True"
                 Visibility="{x:Bind ViewModel.IsPageStorageProcessing, Mode=OneWay, Converter={StaticResource BoolToVisibilityConverter}}" />
         </Grid>
         <VisualStateManager.VisualStateGroups>
             <VisualStateGroup>
                 <VisualState x:Name="FilterRegistryCompact">
-                    <VisualState.StateTriggers><AdaptiveTrigger MinWindowWidth="0" /></VisualState.StateTriggers>
+                    <VisualState.StateTriggers>
+                        <AdaptiveTrigger MinWindowWidth="0" />
+                    </VisualState.StateTriggers>
                 </VisualState>
                 <VisualState x:Name="FilterRegistryWide">
-                    <VisualState.StateTriggers><AdaptiveTrigger MinWindowWidth="1000" /></VisualState.StateTriggers>
+                    <VisualState.StateTriggers>
+                        <AdaptiveTrigger MinWindowWidth="1000" />
+                    </VisualState.StateTriggers>
                     <VisualState.Setters>
                         <Setter Target="RuleCountText.(Grid.Row)" Value="0" />
                         <Setter Target="RuleCountText.(Grid.Column)" Value="1" />

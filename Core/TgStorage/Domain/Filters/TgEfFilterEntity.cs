@@ -20,23 +20,23 @@ public sealed class TgEfFilterEntity : ITgEfFilterEntity
 	[SQLite.Collation("NOCASE")]
 	public Guid Uid { get; set; }
 
-	[DefaultValue(true)]
+	[DefaultValue(false)]
 	[ConcurrencyCheck]
 	[Column(TgEfConstants.ColumnIsEnabled, TypeName = "BIT")]
 	public bool IsEnabled { get; set; }
 
-	[DefaultValue(TgEnumFilterType.SingleName)]
+	[DefaultValue(TgEnumFilterType.None)]
 	[ConcurrencyCheck]
 	[Column(TgEfConstants.ColumnFilterType, TypeName = "INT")]
 	public TgEnumFilterType FilterType { get; set; }
 
-	[DefaultValue("Any")]
+	[DefaultValue("")]
 	[ConcurrencyCheck]
 	[MaxLength(128)]
 	[Column(TgEfConstants.ColumnName, TypeName = "NVARCHAR(128)")]
 	public string Name { get; set; } = null!;
 
-	[DefaultValue("*")]
+	[DefaultValue("")]
 	[ConcurrencyCheck]
 	[MaxLength(128)]
 	[Column(TgEfConstants.ColumnMask, TypeName = "NVARCHAR(128)")]

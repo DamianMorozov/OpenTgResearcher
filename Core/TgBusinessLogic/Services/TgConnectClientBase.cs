@@ -2684,6 +2684,7 @@ public abstract partial class TgConnectClientBase : TgWebDisposable, ITgConnectC
                 {
                     if (!string.IsNullOrEmpty(document.Filename) && Path.GetExtension(document.Filename).TrimStart('.') is { } str)
                         extensionName = str;
+                    if (IsAnimationBlocked(document, extensionName)) break;
                     string fileName;
                     if (tgDownloadSettings.SourceVm.Dto.IsFileNamingByMessage && messageBase is Message msg)
                     {
@@ -2795,6 +2796,8 @@ public abstract partial class TgConnectClientBase : TgWebDisposable, ITgConnectC
 
     public bool CheckFileAtFilter(string fileName, string extensionName, long size)
     {
+        var hasMediaCategory = false;
+        var matchesMediaCategory = false;
         foreach (var filter in Filters)
         {
             if (!filter.IsEnabled)
@@ -2829,6 +2832,23 @@ public abstract partial class TgConnectClientBase : TgWebDisposable, ITgConnectC
                     if (!isMultiExtension)
                         return false;
                     break;
+                case TgEnumFilterType.AllowedExtensions:
+                    if (!MatchesAllowedExtension(extensionName, filter.Mask))
+                        return false;
+                    break;
+                case TgEnumFilterType.MediaCategory:
+                    hasMediaCategory = true;
+                    matchesMediaCategory |= MatchesAllowedExtension(extensionName, filter.Mask);
+                    break;
+                case TgEnumFilterType.BlockAnimations:
+                    if (MatchesAllowedExtension(extensionName, filter.Mask))
+                        return false;
+                    break;
+                case TgEnumFilterType.Custom:
+                    if ((filter.Size > 0 && size > filter.SizeAtBytes) ||
+                        (filter.Mask.Length > 0 && !MatchesAllowedExtension(extensionName, filter.Mask)))
+                        return false;
+                    break;
                 case TgEnumFilterType.MinSize:
                     if (size < filter.SizeAtBytes)
                         return false;
@@ -2839,7 +2859,28 @@ public abstract partial class TgConnectClientBase : TgWebDisposable, ITgConnectC
                     break;
             }
         }
-        return true;
+        return !hasMediaCategory || matchesMediaCategory;
+    }
+
+    // Проверяем оригинальный формат документа до подстановки расширения для видео или аудио
+    private bool IsAnimationBlocked(Document document, string extensionName)
+    {
+        var isAnimated = document.attributes.Any(attribute => attribute is DocumentAttributeAnimated) ||
+            document.mime_type is "image/gif" or "image/apng" or "application/x-tgsticker";
+        return Filters.Any(filter => filter.IsEnabled && (filter.FilterType switch
+        {
+            TgEnumFilterType.BlockAnimations => isAnimated || MatchesAllowedExtension(extensionName, filter.Mask),
+            TgEnumFilterType.AllowedExtensions => isAnimated,
+            _ => false,
+        }));
+    }
+
+    // Сравниваем расширение целиком, без учёта регистра
+    private static bool MatchesAllowedExtension(string extensionName, string mask)
+    {
+        var extension = extensionName.TrimStart('.');
+        return extension.Length > 0 && mask.Split(',', StringSplitOptions.TrimEntries | StringSplitOptions.RemoveEmptyEntries)
+            .Any(allowed => string.Equals(extension, allowed.TrimStart('.'), StringComparison.OrdinalIgnoreCase));
     }
 
     /// <summary> Parse the message and download media files if they exist </summary>

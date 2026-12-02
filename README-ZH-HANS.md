@@ -38,9 +38,9 @@
 OpenTgResearcher 适用于可访问的 Telegram 数据的个人存档、社区研究和开源情报 (OSINT) 分析。它有两个版本，用于 Windows 的 Desktop 和用于命令行的 Console。
 
 <p align="center">
-  <a href="SCREENSHOTS.md"><img src="Assets/v0.8.1000/OpenTgResearcherDesktop_02_Main.png" alt="OpenTgResearcher Desktop 主页：配置文件、连接状态和档案快捷入口" width="900"></a>
+  <a href="SCREENSHOTS.md"><img src="Assets/v0.9.100/OpenTgResearcherDesktop_02_Main.png" alt="OpenTgResearcher Desktop 主页：配置文件、连接状态和档案快捷入口" width="900"></a>
 </p>
-<p align="center"><sub>Desktop 0.8.1000 · 演示数据 · <a href="SCREENSHOTS.md">所有截图</a></sub></p>
+<p align="center"><sub>Desktop 0.9.100 · 演示数据 · <a href="SCREENSHOTS.md">所有截图</a></sub></p>
 
 ## 文档
 

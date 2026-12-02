@@ -38,9 +38,9 @@ The application connects through your Telegram account and works with the chats,
 OpenTgResearcher is suitable for personal archiving, community research, and open-source intelligence (OSINT) analysis of accessible Telegram data. It comes in two versions, Desktop for Windows and Console for the command line.
 
 <p align="center">
-  <a href="SCREENSHOTS.md"><img src="Assets/v0.8.1000/OpenTgResearcherDesktop_02_Main.png" alt="OpenTgResearcher Desktop home page showing the profile, connection status, and quick access to the archive" width="900"></a>
+  <a href="SCREENSHOTS.md"><img src="Assets/v0.9.100/OpenTgResearcherDesktop_02_Main.png" alt="OpenTgResearcher Desktop home page showing the profile, connection status, and quick access to the archive" width="900"></a>
 </p>
-<p align="center"><sub>Desktop 0.8.1000 · Demo data · <a href="SCREENSHOTS.md">All screenshots</a></sub></p>
+<p align="center"><sub>Desktop 0.9.100 · Demo data · <a href="SCREENSHOTS.md">All screenshots</a></sub></p>
 
 ## Documentation
 

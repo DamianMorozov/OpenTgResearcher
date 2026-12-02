@@ -155,13 +155,7 @@
   </PropertyGroup>
   
   <ItemGroup>
-    <PRIResource Update="Strings\en-US\Resources.resw">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </PRIResource>
-  </ItemGroup>
-  
-  <ItemGroup>
-    <PRIResource Update="Strings\ru-RU\Resources.resw">
+    <PRIResource Update="Strings\**\Resources.resw">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </PRIResource>
   </ItemGroup>

@@ -1,0 +1,2873 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppDisplayName" xml:space="preserve">
+    <value>OpenTgResearcherDesktop</value>
+  </data>
+  <data name="AppTitle" xml:space="preserve">
+    <value>OpenTgResearcher</value>
+  </data>
+	<data name="AppDescription" xml:space="preserve">
+		<value>OpenTgResearcher</value>
+  </data>
+  <data name="Shell_Main.Content" xml:space="preserve">
+    <value>principal</value>
+  </data>
+  <data name="Shell_Home.Content" xml:space="preserve">
+    <value>Inicio</value>
+  </data>
+  <data name="Shell_Dashboard.Content" xml:space="preserve">
+    <value>Panel de control</value>
+  </data>
+  <data name="Shell_BotConnection.Content" xml:space="preserve">
+    <value>Conexión de robots</value>
+  </data>
+  <data name="Shell_ClientConnection.Content" xml:space="preserve">
+    <value>Conexión del cliente</value>
+  </data>
+  <data name="Shell_ContactDetails.Content" xml:space="preserve">
+    <value>Editar contacto</value>
+  </data>
+  <data name="Shell_UsersAndContacts.Content" xml:space="preserve">
+    <value>Usuarios y contactos</value>
+  </data>
+  <data name="Shell_SavedMessages.Content" xml:space="preserve">
+    <value>Mensajes guardados</value>
+  </data>
+  <data name="Shell_UserDetails.Content" xml:space="preserve">
+    <value>Editar usuario</value>
+  </data>
+  <data name="Shell_Filters.Content" xml:space="preserve">
+    <value>Filtros</value>
+  </data>
+  <data name="Shell_Proxies.Content" xml:space="preserve">
+    <value>Proxies</value>
+  </data>
+  <data name="Shell_Sources.Content" xml:space="preserve">
+    <value>Fuentes</value>
+  </data>
+  <data name="Shell_Storage.Content" xml:space="preserve">
+    <value>Almacenamiento</value>
+  </data>
+  <data name="Shell_Stories.Content" xml:space="preserve">
+    <value>Historias</value>
+  </data>
+  <data name="Shell_Chats.Content" xml:space="preserve">
+    <value>Chats</value>
+  </data>
+  <data name="Shell_Update.Content" xml:space="preserve">
+    <value>Programa</value>
+  </data>
+  <data name="Shell_Bots.Content" xml:space="preserve">
+    <value>robots</value>
+  </data>
+  <data name="Shell_License.Content" xml:space="preserve">
+    <value>Licencia</value>
+  </data>
+  <data name="Shell_ErrorsLogs.Content" xml:space="preserve">
+    <value>Registro de errores</value>
+  </data>
+  <data name="Shell_Logs.Content" xml:space="preserve">
+    <value>Registros</value>
+  </data>
+  <data name="Shell_Equipment.Content" xml:space="preserve">
+    <value>Equipo</value>
+  </data>
+  <data name="WebView_Loading.Text" xml:space="preserve">
+    <value>Cargando...</value>
+  </data>
+  <data name="WebView_FailedMessage.Text" xml:space="preserve">
+    <value>La página no pudo cargarse. Verifique la conexión y vuelva a cargar.</value>
+  </data>
+  <data name="BrowserBackButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Navegador atrás</value>
+  </data>
+  <data name="BrowserBackButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Navegador atrás</value>
+  </data>
+  <data name="BrowserForwardButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Navegador hacia adelante</value>
+  </data>
+  <data name="BrowserForwardButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Navegador hacia adelante</value>
+  </data>
+  <data name="WebView_Reload.Content" xml:space="preserve">
+    <value>recargar</value>
+  </data>
+  <data name="ReloadButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>recargar</value>
+  </data>
+  <data name="ReloadButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>recargar</value>
+  </data>
+  <data name="OpenInBrowserButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Abrir en el navegador</value>
+  </data>
+  <data name="OpenInBrowserButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Abrir en el navegador</value>
+  </data>
+  <data name="Shell_WebView.Content" xml:space="preserve">
+    <value>Vista web</value>
+  </data>
+  <data name="ListDetails_NoSelection.Text" xml:space="preserve">
+    <value>Seleccione un elemento de la lista.</value>
+  </data>
+  <data name="Shell_ListDetails.Content" xml:space="preserve">
+    <value>ListaDetalles</value>
+  </data>
+  <data name="Shell_ContentGrid.Content" xml:space="preserve">
+    <value>Cuadrícula de contenido</value>
+  </data>
+  <data name="Shell_DataGrid.Content" xml:space="preserve">
+    <value>Cuadrícula de datos</value>
+  </data>
+  <data name="Settings_Personalization.Text" xml:space="preserve">
+    <value>Personalización</value>
+  </data>
+  <data name="Settings_Theme.Text" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="Settings_Theme_Light.Content" xml:space="preserve">
+    <value>Luz</value>
+  </data>
+  <data name="SettingsThemeLight" xml:space="preserve">
+    <value>Luz</value>
+  </data>
+  <data name="Settings_Theme_Dark.Content" xml:space="preserve">
+    <value>oscuro</value>
+  </data>
+  <data name="SettingsThemeDark" xml:space="preserve">
+    <value>oscuro</value>
+  </data>
+  <data name="Settings_Theme_Default.Content" xml:space="preserve">
+    <value>Predeterminado</value>
+  </data>
+  <data name="SettingsThemeDefault" xml:space="preserve">
+    <value>Predeterminado</value>
+  </data>
+  <data name="ExpanderAbout.Header" xml:space="preserve">
+    <value>OpenTgResearcher — herramienta para analizar chats de Telegram y descargar su contenido</value>
+  </data>
+  <data name="ExpanderLicense.Header" xml:space="preserve">
+    <value>Licencia</value>
+  </data>
+  <data name="ExpanderUpdate.Header" xml:space="preserve">
+    <value>Actualizar</value>
+  </data>
+  <data name="SettingsPage_GitHub_Link.Content" xml:space="preserve">
+    <value>repositorio de GitHub</value>
+  </data>
+  <data name="SettingsPage_GitHub_Link.Tag" xml:space="preserve">
+    <value>https://github.com/DamianMorozov/OpenTgResearcher/</value>
+  </data>
+  <data name="SettingsPage_GitHub_IssueTemplate.Content" xml:space="preserve">
+    <value>Plantilla de problema</value>
+  </data>
+  <data name="SettingsPage_GitHub_IssueTemplate.Tag" xml:space="preserve">
+    <value>https://github.com/DamianMorozov/OpenTgResearcher/issues</value>
+  </data>
+  <data name="SettingsPage_GitHub_ReportBug.Content" xml:space="preserve">
+    <value>Informar un error</value>
+  </data>
+  <data name="SettingsPage_GitHub_ReportBug.Tag" xml:space="preserve">
+    <value>https://github.com/DamianMorozov/OpenTgResearcher/issues</value>
+  </data>
+  <data name="SettingsPage_GitHub_Discussions.Content" xml:space="preserve">
+    <value>Discusiones</value>
+  </data>
+  <data name="SettingsPage_GitHub_Discussions.Tag" xml:space="preserve">
+    <value>https://github.com/DamianMorozov/OpenTgResearcher/discussions</value>
+  </data>
+  <data name="SettingsPage_GitHub_Ideas.Content" xml:space="preserve">
+    <value>Ideas</value>
+  </data>
+  <data name="SettingsPage_GitHub_Ideas.Tag" xml:space="preserve">
+    <value>https://github.com/DamianMorozov/OpenTgResearcher/discussions/categories/ideas</value>
+  </data>
+  <data name="SettingsPage_GitHub_OpenTgResearcher.Content" xml:space="preserve">
+    <value>OpenTgResearcher</value>
+  </data>
+  <data name="SettingsPage_GitHub_OpenTgResearcher.Tag" xml:space="preserve">
+    <value>https://t.me/OpenTgResearcher</value>
+  </data>
+  <data name="ClientPage_MyTelegram.Content" xml:space="preserve">
+    <value>mi.telegram.org</value>
+  </data>
+  <data name="ClientPage_MyTelegram.Tag" xml:space="preserve">
+    <value>"https://my.telegram.org/auth?to=apps"</value>
+  </data>
+  <data name="SettingsPage_OfficialSite_OpenTgResearcher.Content" xml:space="preserve">
+    <value>github.com</value>
+  </data>
+  <data name="SettingsPage_OfficialSite_OpenTgResearcher.Tag" xml:space="preserve">
+    <value>"https://github.com/DamianMorozov/OpenTgResearcher"</value>
+  </data>
+  <data name="SettingsPage_Releases_Latest.Content" xml:space="preserve">
+    <value>Lanzamientos</value>
+  </data>
+  <data name="SettingsPage_Releases_Latest.Tag" xml:space="preserve">
+    <value>"https://github.com/DamianMorozov/OpenTgResearcher/releases"</value>
+  </data>
+  <data name="SettingsPage_DownloadStatistics.Content" xml:space="preserve">
+    <value>Descargar estadísticas</value>
+  </data>
+  <data name="SettingsPage_DownloadStatistics.Tag" xml:space="preserve">
+    <value>"https://github.com/DamianMorozov/OpenTgResearcher/blob/main/RELEASES.md"</value>
+  </data>
+  <data name="SettingsPage_GitHub_DockerConsole.Content" xml:space="preserve">
+    <value>imagen acoplable</value>
+  </data>
+  <data name="SettingsPage_GitHub_DockerConsole.Tag" xml:space="preserve">
+    <value>"https://hub.docker.com/repository/docker/damianmorozov/opentgresearcher-console"</value>
+  </data>
+  <data name="SettingsPage_GitHub_InstallRequirementsNet8.Content" xml:space="preserve">
+    <value>Descargar .NET 8.0</value>
+  </data>
+  <data name="SettingsPage_GitHub_InstallRequirementsNet8.Tag" xml:space="preserve">
+    <value>"https://dotnet.microsoft.com/en-us/download/dotnet/8.0"</value>
+  </data>
+  <data name="SettingsPage_GitHub_InstallRequirementsNet10.Content" xml:space="preserve">
+    <value>Descargar .NET 10.0</value>
+  </data>
+  <data name="SettingsPage_GitHub_InstallRequirementsNet10.Tag" xml:space="preserve">
+    <value>"https://dotnet.microsoft.com/en-us/download/dotnet/10.0"</value>
+  </data>
+  <data name="SettingsPage_GitHub_InstallRequirementsRegisterTelegram.Content" xml:space="preserve">
+    <value>Registre la aplicación Telegram (sitio web abierto)</value>
+  </data>
+  <data name="SettingsPage_GitHub_InstallRequirementsRegisterTelegram.Tag" xml:space="preserve">
+    <value>"https://my.telegram.org/apps"</value>
+  </data>
+  <data name="SettingsPage_GitHub_ProjectSupportGitHubStar.Content" xml:space="preserve">
+    <value>Estrella de GitHub</value>
+  </data>
+  <data name="SettingsPage_GitHub_ProjectSupportGitHubStar.Tag" xml:space="preserve">
+    <value>"https://github.com/DamianMorozov/OpenTgResearcher"</value>
+  </data>
+  <data name="AppNotificationSamplePayload" xml:space="preserve">
+    <value>&lt;toast launch="action=ToastClick"&gt;
+  &lt;visual&gt;
+    &lt;binding template="ToastGeneric"&gt;
+      &lt;text&gt;Se ha iniciado OpenTgResearcher&lt;/text&gt;
+      &lt;text&gt;&lt;/text&gt;
+      &lt;image placement="appLogoOverride" hint-crop="circle" src="{0}Assets/applicationIcon.ico"/&gt;
+    &lt;/binding&gt;
+  &lt;/visual&gt;
+  &lt;actions&gt;
+    &lt;action content="Configuración" arguments="action=Settings"/&gt;
+  &lt;/actions&gt;
+&lt;/toast&gt;</value>
+  </data>
+  <data name="ActionResetToDefault.Text" xml:space="preserve">
+    <value>Restablecer los valores predeterminados</value>
+  </data>
+  <data name="ActionResetChatSettings.Text" xml:space="preserve">
+    <value>Restablecer configuración</value>
+  </data>
+  <data name="ActionOpenNetworkActivity.Text" xml:space="preserve">
+    <value>Actividad de red</value>
+  </data>
+  <data name="ActionSave.Text" xml:space="preserve">
+    <value>Guardar</value>
+  </data>
+  <data name="ActionLoad.Text" xml:space="preserve">
+    <value>Cargar</value>
+  </data>
+  <data name="ActionLoadFromStorage.Text" xml:space="preserve">
+    <value>Cargando almacenamiento</value>
+  </data>
+  <data name="ActionUpdateFromFile.Text" xml:space="preserve">
+    <value>Actualizar desde archivo</value>
+  </data>
+  <data name="ActionLogsLoading.Text" xml:space="preserve">
+    <value>Cargando registros</value>
+  </data>
+  <data name="ActionDeleteFile.Content" xml:space="preserve">
+    <value>Eliminar archivo</value>
+  </data>
+  <data name="ActionCopy.Content" xml:space="preserve">
+    <value>Copiar</value>
+  </data>
+  <data name="ActionAddRecordToStorage.Text" xml:space="preserve">
+    <value>Agregar registro</value>
+  </data>
+  <data name="ActionCreate.Text" xml:space="preserve">
+    <value>Crear</value>
+  </data>
+  <data name="ActionCreateDefault.Text" xml:space="preserve">
+    <value>Crear predeterminado</value>
+  </data>
+  <data name="ActionClear.Text" xml:space="preserve">
+    <value>Borrar</value>
+  </data>
+  <data name="ActionClearView.Text" xml:space="preserve">
+    <value>Visualización clara</value>
+  </data>
+  <data name="ActionDelete.Text" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
+  <data name="ActionDeleteAll.Text" xml:space="preserve">
+    <value>eliminar todo</value>
+  </data>
+  <data name="ActionSearch.Text" xml:space="preserve">
+    <value>Buscar</value>
+  </data>
+  <data name="ActionOpen.Text" xml:space="preserve">
+    <value>Abierto</value>
+  </data>
+  <data name="ActionOpenOrEdit.Text" xml:space="preserve">
+    <value>Abrir/editar</value>
+  </data>
+  <data name="ActionUpdateReleaseApp.Text" xml:space="preserve">
+    <value>Buscar actualizaciones</value>
+  </data>
+  <data name="ActionUpdatePreviewApp.Text" xml:space="preserve">
+    <value>Buscar una versión preliminar</value>
+  </data>
+  <data name="ActionLicenseClear.Text" xml:space="preserve">
+    <value>Borrar licencia actual</value>
+  </data>
+  <data name="ActionLicenseCheck.Text" xml:space="preserve">
+    <value>Verificar licencia actual</value>
+  </data>
+  <data name="ActionLicenseCheckMsg" xml:space="preserve">
+    <value>Verificar licencia actual</value>
+  </data>
+  <data name="ActionLicenseRequestCommunity.Text" xml:space="preserve">
+    <value>Solicitar licencia comunitaria</value>
+  </data>
+  <data name="ActionLicenseRequestCommunityMsg" xml:space="preserve">
+    <value>Solicitar licencia comunitaria</value>
+  </data>
+  <data name="ActionLicenseBuy.Text" xml:space="preserve">
+    <value>Comprar licencia</value>
+  </data>
+  <data name="ActionLicenseBuyMsg" xml:space="preserve">
+    <value>Comprar licencia</value>
+  </data>
+  <data name="ActionContinue.Text" xml:space="preserve">
+    <value>Continuar</value>
+  </data>
+  <data name="ActionUpdatePage.Text" xml:space="preserve">
+    <value>Actualizar página</value>
+  </data>
+  <data name="ActionStorageSetup.Text" xml:space="preserve">
+    <value>Configuración de almacenamiento</value>
+  </data>
+  <data name="ActionStorageCreateBackup.Text" xml:space="preserve">
+    <value>Almacenamiento de respaldo</value>
+  </data>
+  <data name="AskActionStorageBackup" xml:space="preserve">
+    <value>¿Almacenamiento de respaldo?</value>
+  </data>
+  <data name="ActionStorageCreateBackupFile" xml:space="preserve">
+    <value>Archivo de copia de seguridad</value>
+  </data>
+  <data name="ActionStorageCreateBackupSuccess" xml:space="preserve">
+    <value>El almacenamiento de la copia de seguridad fue exitoso</value>
+  </data>
+  <data name="ActionStorageCreateBackupFailed" xml:space="preserve">
+    <value>La copia de seguridad falló con un error</value>
+  </data>
+  <data name="ActionStorageResetAutoUpdateSuccess" xml:space="preserve">
+    <value>Restablecer el campo de actualización automática fue exitoso</value>
+  </data>
+  <data name="ActionStorageResetAutoUpdateFailed" xml:space="preserve">
+    <value>Restablecer el campo de actualización automática falló con un error</value>
+  </data>
+  <data name="ActionStorageShrink.Text" xml:space="preserve">
+    <value>almacenamiento retráctil</value>
+  </data>
+  <data name="AskActionStorageShrink" xml:space="preserve">
+    <value>¿Almacenamiento retráctil?</value>
+  </data>
+  <data name="ActionStorageClear.Text" xml:space="preserve">
+    <value>Borrar almacenamiento</value>
+  </data>
+  <data name="AskActionStorageClear" xml:space="preserve">
+    <value>¿Borrar almacenamiento?</value>
+  </data>
+  <data name="ActionStorageResetAutoUpdate.Text" xml:space="preserve">
+    <value>Restablecer el campo de actualización automática</value>
+  </data>
+  <data name="AskActionStorageResetAutoUpdate" xml:space="preserve">
+    <value>¿Restablecer el campo de actualización automática?</value>
+  </data>
+  <data name="ActionStorageAdvancedSettings.Text" xml:space="preserve">
+    <value>Configuración avanzada de almacenamiento</value>
+  </data>
+  <data name="ActionStorageClearing.Text" xml:space="preserve">
+    <value>Limpieza de almacenamiento</value>
+  </data>
+  <data name="ActionLoadMessages.Content" xml:space="preserve">
+    <value>Cargar mensajes</value>
+  </data>
+  <data name="ExpanderGitHub.Header" xml:space="preserve">
+    <value>Comunidad GitHub</value>
+  </data>
+  <data name="ExpanderOfficialSite.Header" xml:space="preserve">
+    <value>Sitio oficial</value>
+  </data>
+  <data name="TextOfficialWebsiteGlobal.Text" xml:space="preserve">
+    <value>Sitio web oficial (versión global)</value>
+  </data>
+  <data name="TextOfficialWebsiteRu.Text" xml:space="preserve">
+    <value>Sitio web oficial (versión rusa)</value>
+  </data>
+  <data name="ExpanderDownload.Header" xml:space="preserve">
+    <value>Descargar</value>
+  </data>
+  <data name="ExpanderUserSupport.Header" xml:space="preserve">
+    <value>Soporte al usuario</value>
+  </data>
+  <data name="ExpanderProjectSupport.Header" xml:space="preserve">
+    <value>Apoyo al proyecto</value>
+  </data>
+  <data name="ExpanderDocker.Header" xml:space="preserve">
+    <value>acoplador</value>
+  </data>
+  <data name="ExpanderInstallRequirements.Header" xml:space="preserve">
+    <value>Requisitos de instalación</value>
+  </data>
+  <data name="ExpanderBugBounty.Header" xml:space="preserve">
+    <value>Programa de recompensas por errores</value>
+  </data>
+  <data name="SettingsPage_GitHub_InstallRequirementsSaveValues.Text" xml:space="preserve">
+    <value>Guarde los valores de los campos por sección de configuración de la App: `App api_id` / `App api_hash`</value>
+  </data>
+  <data name="SettingName.Text" xml:space="preserve">
+    <value>Configuración</value>
+  </data>
+  <data name="SettingInStorage.Text" xml:space="preserve">
+    <value>Configuraciones en almacenamiento</value>
+  </data>
+  <data name="SettingWithoutSaving.Text" xml:space="preserve">
+    <value>Configuraciones sin guardar</value>
+  </data>
+  <data name="SettingCheck.Text" xml:space="preserve">
+    <value>comprobar</value>
+  </data>
+  <data name="SettingValue.Text" xml:space="preserve">
+    <value>Valor</value>
+  </data>
+  <data name="SettingEfStorage.Text" xml:space="preserve">
+    <value>almacenamiento EF</value>
+  </data>
+  <data name="SettingStorage.Text" xml:space="preserve">
+    <value>Almacenamiento</value>
+  </data>
+  <data name="SettingTgSession.Text" xml:space="preserve">
+    <value>sesión de TG</value>
+  </data>
+  <data name="SettingSession.Text" xml:space="preserve">
+    <value>Sesión</value>
+  </data>
+  <data name="ExpanderSettingApp.Header" xml:space="preserve">
+    <value>Aplicación</value>
+  </data>
+  <data name="ExpanderSettingInStorage.Header" xml:space="preserve">
+    <value>Configuraciones en almacenamiento</value>
+  </data>
+  <data name="ExpanderDataInStorage.Header" xml:space="preserve">
+    <value>Datos almacenados</value>
+  </data>
+  <data name="ExpanderStorageSetup.Header" xml:space="preserve">
+    <value>Configuración de almacenamiento</value>
+  </data>
+  <data name="ExpanderStorageAdvancedSettings.Header" xml:space="preserve">
+    <value>Configuración avanzada de almacenamiento</value>
+  </data>
+  <data name="ExpanderStorageClearing.Header" xml:space="preserve">
+    <value>Limpieza de almacenamiento</value>
+  </data>
+  <data name="ExpanderSettingWithoutSaving.Header" xml:space="preserve">
+    <value>Configuraciones sin guardar</value>
+  </data>
+  <data name="ExpanderContent.Header" xml:space="preserve">
+    <value>Contenido</value>
+  </data>
+  <data name="ExpanderContentStatistics.Header" xml:space="preserve">
+    <value>Estadísticas de contenido</value>
+  </data>
+  <data name="ExpanderDownloading.Header" xml:space="preserve">
+    <value>Descargando</value>
+  </data>
+  <data name="ExpanderChatParticipants.Header" xml:space="preserve">
+    <value>Participantes del chat</value>
+  </data>
+  <data name="ExpanderChatStatistics.Header" xml:space="preserve">
+    <value>Estadísticas de chat</value>
+  </data>
+  <data name="ExpanderComments.Header" xml:space="preserve">
+    <value>Comentarios</value>
+  </data>
+  <data name="ExpanderChats.Header" xml:space="preserve">
+    <value>Charlas</value>
+  </data>
+  <data name="ExpanderMessages.Header" xml:space="preserve">
+    <value>Mensajes</value>
+  </data>
+  <data name="ExpanderExtra.Header" xml:space="preserve">
+    <value>Adicional</value>
+  </data>
+  <data name="SettingAppFiles.Header" xml:space="preserve">
+    <value>Archivos</value>
+  </data>
+  <data name="SettingReadOnly.Header" xml:space="preserve">
+    <value>Configuraciones de solo lectura</value>
+  </data>
+  <data name="SettingRecording.Header" xml:space="preserve">
+    <value>Perfil</value>
+  </data>
+  <data name="ExpanderActions.Header" xml:space="preserve">
+    <value>Acciones</value>
+  </data>
+  <data name="ExpanderChatDetails.Header" xml:space="preserve">
+    <value>Detalles del chat</value>
+  </data>
+  <data name="SettingAppTheme.Text" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="SettingAppThemeTooltip" xml:space="preserve">
+    <value>Seleccione el tema para la aplicación.</value>
+  </data>
+  <data name="SettingAppLanguage.Text" xml:space="preserve">
+    <value>Idioma</value>
+  </data>
+  <data name="SettingAppLanguageTooltip" xml:space="preserve">
+    <value>Seleccione el idioma de la aplicación.</value>
+  </data>
+  <data name="SettingDirectory.Text" xml:space="preserve">
+    <value>Directorio</value>
+  </data>
+  <data name="SettingAppDirectory.Text" xml:space="preserve">
+    <value>Directorio de aplicaciones</value>
+  </data>
+  <data name="SettingLogDirectory.Text" xml:space="preserve">
+    <value>Directorio de registro</value>
+  </data>
+  <data name="SettingUserDirectory.Text" xml:space="preserve">
+    <value>Directorio de usuarios</value>
+  </data>
+  <data name="SettingFile.Text" xml:space="preserve">
+    <value>Archivo de configuración</value>
+  </data>
+  <data name="AskSettingsDefault" xml:space="preserve">
+    <value>¿Restablecer la configuración predeterminada?</value>
+  </data>
+  <data name="AskSettingsSave" xml:space="preserve">
+    <value>¿Guardar la configuración?</value>
+  </data>
+  <data name="AskSettingsLoad" xml:space="preserve">
+    <value>¿Cargar la configuración?</value>
+  </data>
+  <data name="AskSettingsClear" xml:space="preserve">
+    <value>¿Borrar la configuración?</value>
+  </data>
+  <data name="AskSettingsDelete" xml:space="preserve">
+    <value>¿Eliminar la configuración?</value>
+  </data>
+  <data name="AskDeleteFile" xml:space="preserve">
+    <value>¿Eliminar el archivo?</value>
+  </data>
+  <data name="AskClientConnect" xml:space="preserve">
+    <value>¿Conectar al cliente?</value>
+  </data>
+  <data name="AskClientDisconnect" xml:space="preserve">
+    <value>¿Desconectar al cliente?</value>
+  </data>
+  <data name="AskDataClear" xml:space="preserve">
+    <value>¿Borrar los datos?</value>
+  </data>
+  <data name="AskDefaultSettings" xml:space="preserve">
+    <value>¿Restablecer la configuración predeterminada?</value>
+  </data>
+  <data name="AskLoading" xml:space="preserve">
+    <value>¿Cargar los datos?</value>
+  </data>
+  <data name="AskAddRecord" xml:space="preserve">
+    <value>¿Agregar registro?</value>
+  </data>
+  <data name="AskUpdateOnline" xml:space="preserve">
+    <value>¿Actualizar en línea?</value>
+  </data>
+  <data name="AskCreateDefault" xml:space="preserve">
+    <value>¿Crear valor predeterminado?</value>
+  </data>
+  <data name="AskDeleteAll" xml:space="preserve">
+    <value>¿Eliminar todo?</value>
+  </data>
+  <data name="AskDeleteAllRecords" xml:space="preserve">
+    <value>¿Eliminar todos los registros?</value>
+  </data>
+  <data name="AskDelete" xml:space="preserve">
+    <value>¿Borrar?</value>
+  </data>
+  <data name="AskDeleteRecord" xml:space="preserve">
+    <value>¿Eliminar registro?</value>
+  </data>
+  <data name="AskOpen" xml:space="preserve">
+    <value>¿Abierto?</value>
+  </data>
+  <data name="AskOpenOrEdit" xml:space="preserve">
+    <value>¿Abrir/editar?</value>
+  </data>
+  <data name="AskStartMonitoring" xml:space="preserve">
+    <value>¿Comenzar a monitorear?</value>
+  </data>
+  <data name="AskStopMonitoring" xml:space="preserve">
+    <value>¿Dejar de monitorear?</value>
+  </data>
+  <data name="AskUpdateChatDetails" xml:space="preserve">
+    <value>¿Actualizar los detalles del chat?</value>
+  </data>
+  <data name="AskStopLoading" xml:space="preserve">
+    <value>¿Dejar de cargar?</value>
+  </data>
+  <data name="AskRestartApp" xml:space="preserve">
+    <value>¿Reiniciar la aplicación?</value>
+  </data>
+  <data name="AskUpdateReleaseApp" xml:space="preserve">
+    <value>¿Buscar actualizaciones de lanzamiento de la aplicación?</value>
+  </data>
+  <data name="AskUpdatePreviewApp" xml:space="preserve">
+    <value>¿Buscar actualizaciones de vista previa de la aplicación?</value>
+  </data>
+  <data name="AskGetParticipants" xml:space="preserve">
+    <value>¿Conseguir participantes?</value>
+  </data>
+  <data name="AskGetParticipantsFromMessages" xml:space="preserve">
+    <value>¿Obtener participantes del chat a partir de mensajes?</value>
+  </data>
+  <data name="AskClearParticipants" xml:space="preserve">
+    <value>¿Vista clara de los participantes?</value>
+  </data>
+  <data name="AssertionRestartApp" xml:space="preserve">
+    <value>Reinicie la aplicación.</value>
+  </data>
+  <data name="RecordNotSelected" xml:space="preserve">
+    <value>Para continuar, debes seleccionar una entrada.</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Advertencia</value>
+  </data>
+  <data name="YesButton" xml:space="preserve">
+    <value>si</value>
+  </data>
+  <data name="NoButton" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>Ok</value>
+  </data>
+  <data name="ClientConnect.Text" xml:space="preserve">
+    <value>Conectar a Telegram</value>
+  </data>
+  <data name="ButtonConnect.Content" xml:space="preserve">
+    <value>Conectar</value>
+  </data>
+  <data name="ButtonDisconnect.Content" xml:space="preserve">
+    <value>Desconectar</value>
+  </data>
+  <data name="ClientDisconnect.Text" xml:space="preserve">
+    <value>Desconectar de Telegram</value>
+  </data>
+  <data name="MenuClientIsQuery" xml:space="preserve">
+    <value>Cliente solicita datos</value>
+  </data>
+  <data name="AppVersion" xml:space="preserve">
+    <value>Versión de la aplicación</value>
+  </data>
+  <data name="ClientTgSession.Content" xml:space="preserve">
+    <value>sesión de TG</value>
+  </data>
+  <data name="ClientApiHash.Text" xml:space="preserve">
+    <value>hash API</value>
+  </data>
+  <data name="ClientApiId.Text" xml:space="preserve">
+    <value>Identificación API</value>
+  </data>
+  <data name="ClientPhoneNumber.Text" xml:space="preserve">
+    <value>Número de teléfono</value>
+  </data>
+  <data name="ClientProxy.Text" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="ClientPassword.Text" xml:space="preserve">
+    <value>Contraseña</value>
+  </data>
+  <data name="ClientVerificationCode.Text" xml:space="preserve">
+    <value>Código de verificación</value>
+  </data>
+  <data name="ClientLoginCode.Text" xml:space="preserve">
+    <value>código de inicio de sesión</value>
+  </data>
+  <data name="ClientFirstName.Text" xml:space="preserve">
+    <value>nombre</value>
+  </data>
+  <data name="ClientLastName.Text" xml:space="preserve">
+    <value>apellido</value>
+  </data>
+  <data name="ClientServerMessage.Text" xml:space="preserve">
+    <value>Mensaje del servidor</value>
+  </data>
+  <data name="ClientSettingsAreNotValid" xml:space="preserve">
+    <value>La configuración del cliente no es válida</value>
+  </data>
+  <data name="ClientIsConnected" xml:space="preserve">
+    <value>El cliente está conectado</value>
+  </data>
+  <data name="ClientIsDisconnected" xml:space="preserve">
+    <value>El cliente está desconectado</value>
+  </data>
+  <data name="ClientEnterLoginCode" xml:space="preserve">
+    <value>Ingrese el código de inicio de sesión del mensaje de Telegram</value>
+  </data>
+  <data name="ClientEnterPassword" xml:space="preserve">
+    <value>Ingrese la contraseña de inicio de sesión</value>
+  </data>
+  <data name="ClientFloodWait" xml:space="preserve">
+    <value>La defensa contra inundaciones ha entrado en acción, prepárense</value>
+  </data>
+  <data name="ClientConnectionState.Text" xml:space="preserve">
+    <value>Estado de conexión</value>
+  </data>
+  <data name="ClientConnectionDt.Text" xml:space="preserve">
+    <value>Fecha y hora de conexión</value>
+  </data>
+  <data name="ClientDataRequest.Text" xml:space="preserve">
+    <value>Solicitud de datos</value>
+  </data>
+  <data name="ClientConnectionException.Text" xml:space="preserve">
+    <value>Excepción de conexión</value>
+  </data>
+  <data name="ClientUserName.Text" xml:space="preserve">
+    <value>Nombre de usuario</value>
+  </data>
+  <data name="ClientMtProxyUrl.Text" xml:space="preserve">
+    <value>URL del proxy MT</value>
+  </data>
+  <data name="ClientMaxAutoReconnects.Text" xml:space="preserve">
+    <value>Reconexión automática máxima</value>
+  </data>
+  <data name="ClientFloodRetryThreshold.Text" xml:space="preserve">
+    <value>Umbral de reintento de inundación</value>
+  </data>
+  <data name="ClientPingInterval.Text" xml:space="preserve">
+    <value>Intervalo de ping</value>
+  </data>
+  <data name="ClientMaxCodePwdAttempts.Text" xml:space="preserve">
+    <value>Intentos máximos de contraseña de código</value>
+  </data>
+  <data name="ClientDataRequestEmptyResponse" xml:space="preserve">
+    <value>vacio</value>
+  </data>
+  <data name="LicenseNoDescription" xml:space="preserve">
+    <value>Sin licencia</value>
+  </data>
+  <data name="LicensePaidDescription" xml:space="preserve">
+    <value>licencia paga</value>
+  </data>
+  <data name="LicenseCommunityDescription" xml:space="preserve">
+    <value>licencia comunitaria</value>
+  </data>
+  <data name="LicenseGiftDescription" xml:space="preserve">
+    <value>Licencia de regalo</value>
+  </data>
+  <data name="LicensePremiumDescription" xml:space="preserve">
+    <value>licencia premium</value>
+  </data>
+  <data name="AppStorageNeedToCreate.Text" xml:space="preserve">
+    <value>Necesidad de conectar el almacenamiento</value>
+  </data>
+  <data name="AppOnlineNeedToConnet.Text" xml:space="preserve">
+    <value>Necesito conectar Telegram</value>
+  </data>
+  <data name="ProductAssignment.Text" xml:space="preserve">
+    <value>Asignación de producto</value>
+  </data>
+  <data name="ProductAssignmentDescription.Text" xml:space="preserve">
+    <value>Herramienta de investigación y búsqueda de código abierto para Telegram
+- Descargue los archivos multimedia de los chats a su disco
+- Guarde los mensajes de los chats en el almacenamiento local
+- Consulte información detallada sobre los participantes
+- Consulte las estadísticas de los chats
+- Realice análisis de inteligencia de fuentes abiertas (OSINT)
+- Analice chats</value>
+  </data>
+  <data name="ColumnEditTemplate.Header" xml:space="preserve">
+    <value>Editar</value>
+  </data>
+  <data name="ColumnUpdateTemplate.Header" xml:space="preserve">
+    <value>Actualización de TG</value>
+  </data>
+  <data name="ColumnUpdTemplate.Header" xml:space="preserve">
+    <value>Actualizar</value>
+  </data>
+  <data name="ColumnAutoUpdTemplate.Header" xml:space="preserve">
+    <value>Actualización automática</value>
+  </data>
+  <data name="ColumnDownloadTemplate.Header" xml:space="preserve">
+    <value>Descargar</value>
+  </data>
+  <data name="ColumnCompleteTemplate.Header" xml:space="preserve">
+    <value>completo</value>
+  </data>
+  <data name="ColumnIdTemplate.Header" xml:space="preserve">
+    <value>identificación</value>
+  </data>
+  <data name="ColumnChangedTemplate.Header" xml:space="preserve">
+    <value>Cambió</value>
+  </data>
+  <data name="ColumnUpdatedTemplate.Header" xml:space="preserve">
+    <value>Actualizado</value>
+  </data>
+  <data name="ColumnDateTemplate.Header" xml:space="preserve">
+    <value>Fecha</value>
+  </data>
+  <data name="ColumnExpireDateTemplate.Header" xml:space="preserve">
+    <value>Vence</value>
+  </data>
+  <data name="ColumnUserNameTemplate.Header" xml:space="preserve">
+    <value>Nombre de usuario</value>
+  </data>
+  <data name="ColumnTitleTemplate.Header" xml:space="preserve">
+    <value>Título</value>
+  </data>
+  <data name="ColumnFirstIdTemplate.Header" xml:space="preserve">
+    <value>Primera identificación</value>
+  </data>
+  <data name="ColumnCountTemplate.Header" xml:space="preserve">
+    <value>contar</value>
+  </data>
+  <data name="ColumnRecordsCountTemplate.Header" xml:space="preserve">
+    <value>recuento de registros</value>
+  </data>
+  <data name="ColumnProgressTemplate.Header" xml:space="preserve">
+    <value>Progreso</value>
+  </data>
+  <data name="ColumnParticipantsTemplate.Header" xml:space="preserve">
+    <value>Participantes</value>
+  </data>
+  <data name="ColumnIsActiveTemplate.Header" xml:space="preserve">
+    <value>Activo</value>
+  </data>
+  <data name="ColumnIsAccessTemplate.Header" xml:space="preserve">
+    <value>Acceso</value>
+  </data>
+  <data name="ColumnIsSubscribeTemplate.Header" xml:space="preserve">
+    <value>Suscríbete</value>
+  </data>
+  <data name="ColumnIsBotTemplate.Header" xml:space="preserve">
+    <value>robot</value>
+  </data>
+  <data name="ColumnFirstNameTemplate.Header" xml:space="preserve">
+    <value>nombre</value>
+  </data>
+  <data name="ColumnLastNameTemplate.Header" xml:space="preserve">
+    <value>apellido</value>
+  </data>
+  <data name="ColumnPhoneTemplate.Header" xml:space="preserve">
+    <value>Teléfono</value>
+  </data>
+  <data name="ColumnStatusTemplate.Header" xml:space="preserve">
+    <value>Estado</value>
+  </data>
+  <data name="ColumnIsEnabledTemplate.Header" xml:space="preserve">
+    <value>Habilitado</value>
+  </data>
+  <data name="ColumnTypeTemplate.Header" xml:space="preserve">
+    <value>Tipo</value>
+  </data>
+  <data name="ColumnNameTemplate.Header" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="ColumnMaskTemplate.Header" xml:space="preserve">
+    <value>máscara</value>
+  </data>
+  <data name="ColumnSizeTemplate.Header" xml:space="preserve">
+    <value>Tamaño</value>
+  </data>
+  <data name="ColumnTableNameTemplate.Header" xml:space="preserve">
+    <value>Nombre de la tabla</value>
+  </data>
+  <data name="ColumnFileNameTemplate.Header" xml:space="preserve">
+    <value>Nombre de archivo</value>
+  </data>
+  <data name="ColumnFileSizeTemplate.Header" xml:space="preserve">
+    <value>Tamaño del archivo</value>
+  </data>
+  <data name="ColumnCaptionTemplate.Header" xml:space="preserve">
+    <value>Subtítulo</value>
+  </data>
+  <data name="ColumnHostNameTemplate.Header" xml:space="preserve">
+    <value>Nombre de host</value>
+  </data>
+  <data name="ColumnPortTemplate.Header" xml:space="preserve">
+    <value>Puerto</value>
+  </data>
+  <data name="ColumnDisplayNameTemplate.Header" xml:space="preserve">
+    <value>Nombre para mostrar</value>
+  </data>
+  <data name="ColumnPasswordTemplate.Header" xml:space="preserve">
+    <value>Contraseña</value>
+  </data>
+  <data name="ColumnBotTokenTemplate.Header" xml:space="preserve">
+    <value>ficha de robot</value>
+  </data>
+  <data name="ColumnMessagesTemplate.Header" xml:space="preserve">
+    <value>Mensajes</value>
+  </data>
+  <data name="FieldOnline.Text" xml:space="preserve">
+    <value>En línea</value>
+  </data>
+  <data name="FieldNetwork.Text" xml:space="preserve">
+    <value>Red</value>
+  </data>
+  <data name="FieldSettingsFileWarning1.Text" xml:space="preserve">
+    <value>¡Es mejor almacenar los archivos de almacenamiento y las sesiones en un directorio separado!</value>
+  </data>
+  <data name="FieldSettingsFileWarning2.Text" xml:space="preserve">
+    <value>Después de actualizar el programa a una nueva versión, el instalador eliminará automáticamente los archivos en el directorio de la aplicación.</value>
+  </data>
+  <data name="FieldSettingsFileWarning3.Text" xml:space="preserve">
+    <value>La aplicación de una base de datos o sesión diferente detiene las operaciones actuales y reinicia la aplicación automáticamente.</value>
+  </data>
+  <data name="DataStorage.Text" xml:space="preserve">
+    <value>Almacenamiento</value>
+  </data>
+  <data name="DataWaitStorageProcessing.Text" xml:space="preserve">
+    <value>Espere hasta que los datos hayan terminado de cargarse desde el Almacenamiento</value>
+  </data>
+  <data name="DataWaitOnlineProcessing.Text" xml:space="preserve">
+    <value>Espera hasta que los datos hayan terminado de cargarse desde Telegram</value>
+  </data>
+  <data name="TextBlockCount.Text" xml:space="preserve">
+    <value>contar</value>
+  </data>
+  <data name="TextBlockLoad.Text" xml:space="preserve">
+    <value>Cargar</value>
+  </data>
+  <data name="TextBlockLoaded" xml:space="preserve">
+    <value>cargado</value>
+  </data>
+  <data name="TextBlockSubscribed" xml:space="preserve">
+    <value>suscrito</value>
+  </data>
+  <data name="TextBlockFiltered" xml:space="preserve">
+    <value>Filtrado</value>
+  </data>
+  <data name="TextBlockTotalAmount" xml:space="preserve">
+    <value>Monto total</value>
+  </data>
+  <data name="TextBlockFrom.Text" xml:space="preserve">
+    <value>de</value>
+  </data>
+  <data name="TextBlockClear.Text" xml:space="preserve">
+    <value>Borrar</value>
+  </data>
+  <data name="TextBlockSort.Text" xml:space="preserve">
+    <value>ordenar</value>
+  </data>
+  <data name="TextBlockDefaultSort.Text" xml:space="preserve">
+    <value>Orden predeterminado</value>
+  </data>
+  <data name="TextBlockSave.Text" xml:space="preserve">
+    <value>Guardar</value>
+  </data>
+  <data name="TextBlockUpdate.Text" xml:space="preserve">
+    <value>Actualizar</value>
+  </data>
+  <data name="TextBlockUpdateOnline.Text" xml:space="preserve">
+    <value>Actualización en línea</value>
+  </data>
+  <data name="TextBlockOpenDiscussion.Text" xml:space="preserve">
+    <value>Abrir chat con comentarios</value>
+  </data>
+  <data name="TextBlockUpdateChatDetails.Text" xml:space="preserve">
+    <value>Actualizar detalles del chat</value>
+  </data>
+  <data name="TextBlockSaveChatSettings.Text" xml:space="preserve">
+    <value>Guardar configuración de chat</value>
+  </data>
+  <data name="TextBlockSaveProxySettings.Text" xml:space="preserve">
+    <value>Guardar configuración de proxy</value>
+  </data>
+  <data name="TextBlockLoadParticipants.Text" xml:space="preserve">
+    <value>Cargar participantes desde el almacenamiento</value>
+  </data>
+  <data name="TextBlockLoadMyMessages.Text" xml:space="preserve">
+    <value>Cargar estadísticas de mensajes desde el repositorio</value>
+  </data>
+  <data name="TextBlockStopParticipants.Text" xml:space="preserve">
+    <value>Dejar de descargar desde el almacenamiento</value>
+  </data>
+  <data name="TextBlockStopMyMessages.Text" xml:space="preserve">
+    <value>Dejar de cargar estadísticas desde el almacenamiento</value>
+  </data>
+  <data name="TextBlockGetParticipants.Text" xml:space="preserve">
+    <value>Consigue participantes de TG</value>
+  </data>
+  <data name="TextBlockGetParticipantsFromMessages.Text" xml:space="preserve">
+    <value>Obtener participantes a partir de mensajes</value>
+  </data>
+  <data name="TextBlockClearParticipants.Text" xml:space="preserve">
+    <value>Borrar vista de participantes</value>
+  </data>
+  <data name="TextBlockCalcChatStatistics.Text" xml:space="preserve">
+    <value>Calcular estadísticas de chat</value>
+  </data>
+  <data name="AskCalcChatStatistics" xml:space="preserve">
+    <value>¿Calcular estadísticas de chat?</value>
+  </data>
+  <data name="TextBlockCalcContentStatistics.Text" xml:space="preserve">
+    <value>Calcular estadísticas de contenido</value>
+  </data>
+  <data name="AskCalcContentStatistics" xml:space="preserve">
+    <value>¿Calcular estadísticas de contenido?</value>
+  </data>
+  <data name="TextBlockStopDownloading.Text" xml:space="preserve">
+    <value>dejar de descargar</value>
+  </data>
+  <data name="TextBlockStartParseTelegram.Text" xml:space="preserve">
+    <value>Iniciar análisis de chat</value>
+  </data>
+  <data name="AskStartParseTelegram" xml:space="preserve">
+    <value>Comience a analizar Telegram</value>
+  </data>
+  <data name="TextBlockStopParseTelegram.Text" xml:space="preserve">
+    <value>Detener el análisis del chat</value>
+  </data>
+  <data name="AskStopParseTelegram" xml:space="preserve">
+    <value>Deja de analizar Telegram</value>
+  </data>
+  <data name="TextBlockGet.Text" xml:space="preserve">
+    <value>Obtener</value>
+  </data>
+  <data name="TextBlockMark.Text" xml:space="preserve">
+    <value>marca</value>
+  </data>
+  <data name="TextBlockLoadingVelopack.Text" xml:space="preserve">
+    <value>Cargando instalador</value>
+  </data>
+  <data name="TextBlockLoadingNotifications.Text" xml:space="preserve">
+    <value>Cargando notificaciones</value>
+  </data>
+  <data name="TextBlockLoadingHardwareResourceMonitoring.Text" xml:space="preserve">
+    <value>Monitoreo de recursos de hardware</value>
+  </data>
+  <data name="TextBlockLoadingLogging.Text" xml:space="preserve">
+    <value>Cargando registro</value>
+  </data>
+  <data name="TextBlockLoadingSettings.Text" xml:space="preserve">
+    <value>Cargando configuración</value>
+  </data>
+  <data name="TextBlockLoadingStorage.Text" xml:space="preserve">
+    <value>Cargando almacenamiento</value>
+  </data>
+  <data name="TextBlockLoadingLicense.Text" xml:space="preserve">
+    <value>licencia de carga</value>
+  </data>
+  <data name="TextBlockLoadMore.Text" xml:space="preserve">
+    <value>Cargar más</value>
+  </data>
+  <data name="TextBlockMessageDeleted.Text" xml:space="preserve">
+    <value>Mensaje eliminado</value>
+  </data>
+  <data name="TextBlockSender.Text" xml:space="preserve">
+    <value>Remitente</value>
+  </data>
+  <data name="TextBlockMessage.Text" xml:space="preserve">
+    <value>Mensaje</value>
+  </data>
+  <data name="TextBlockId.Text" xml:space="preserve">
+    <value>identificación</value>
+  </data>
+  <data name="TextBlockCreated.Text" xml:space="preserve">
+    <value>Creado</value>
+  </data>
+  <data name="TextBlockChanged.Text" xml:space="preserve">
+    <value>Cambió</value>
+  </data>
+  <data name="TextBlockDtStart.Text" xml:space="preserve">
+    <value>Fecha de inicio</value>
+  </data>
+  <data name="TextBlockDtEnd.Text" xml:space="preserve">
+    <value>Fecha de finalización</value>
+  </data>
+  <data name="TextBlockUsers.Text" xml:space="preserve">
+    <value>Usuarios</value>
+  </data>
+  <data name="TextBlockBots.Text" xml:space="preserve">
+    <value>robots</value>
+  </data>
+  <data name="TextBlockImages.Text" xml:space="preserve">
+    <value>Imágenes</value>
+  </data>
+  <data name="TextBlockAudios.Text" xml:space="preserve">
+    <value>Audios</value>
+  </data>
+  <data name="TextBlockVideos.Text" xml:space="preserve">
+    <value>Vídeos</value>
+  </data>
+  <data name="TextBlockLink.Text" xml:space="preserve">
+    <value>Enlace</value>
+  </data>
+  <data name="TextBlockChat.Text" xml:space="preserve">
+    <value>Charla</value>
+  </data>
+  <data name="TextBlockUserName.Text" xml:space="preserve">
+    <value>Nombre de usuario</value>
+  </data>
+  <data name="TextBlockName.Text" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="TextBlockCpuUsage.Text" xml:space="preserve">
+    <value>uso de CPU</value>
+  </data>
+  <data name="TextBlockCpuAppUsage.Text" xml:space="preserve">
+    <value>Uso de CPU por parte de la aplicación</value>
+  </data>
+  <data name="TextBlockCpuTotalUsage.Text" xml:space="preserve">
+    <value>Uso total de CPU</value>
+  </data>
+  <data name="TextBlockMemoryUsage.Text" xml:space="preserve">
+    <value>Uso de memoria</value>
+  </data>
+  <data name="TextBlockMemoryAppUsage.Text" xml:space="preserve">
+    <value>Uso de memoria por parte de la aplicación.</value>
+  </data>
+  <data name="TextBlockMemoryTotalUsage.Text" xml:space="preserve">
+    <value>Uso total de memoria</value>
+  </data>
+  <data name="Clipboard" xml:space="preserve">
+    <value>portapapeles</value>
+  </data>
+  <data name="RpcErrorPhonePasswordFlood" xml:space="preserve">
+    <value>Has intentado iniciar sesión demasiadas veces.</value>
+  </data>
+  <data name="RpcErrorPhoneCodeInvalid" xml:space="preserve">
+    <value>Se requiere un código de inicio de sesión de Telegram válido. Copie el código de inicio de sesión de una aplicación de Telegram en la que ya haya iniciado sesión (por ejemplo, en su dispositivo móvil), péguelo en el Código de verificación y haga clic en Conectar nuevamente. Si ya ingresó un código, use el código más reciente que recibió.</value>
+  </data>
+  <data name="RpcErrorPasswordHashInvalid" xml:space="preserve">
+    <value>La contraseña (y por lo tanto su valor hash) que ingresó no es válida</value>
+  </data>
+  <data name="RpcErrorFloodWait" xml:space="preserve">
+    <value>se requiere una espera</value>
+  </data>
+  <data name="FieldUid.Text" xml:space="preserve">
+    <value>UID</value>
+  </data>
+  <data name="FieldId.Text" xml:space="preserve">
+    <value>identificación</value>
+  </data>
+  <data name="ButtonId.Content" xml:space="preserve">
+    <value>identificación</value>
+  </data>
+  <data name="FieldDtChanged.Text" xml:space="preserve">
+    <value>Cambió</value>
+  </data>
+  <data name="FieldIsAccess.Text" xml:space="preserve">
+    <value>Acceso</value>
+  </data>
+  <data name="FieldAccessHash.Text" xml:space="preserve">
+    <value>hash de acceso</value>
+  </data>
+  <data name="FieldIsActive.Text" xml:space="preserve">
+    <value>Activo</value>
+  </data>
+  <data name="FieldIsContact.Text" xml:space="preserve">
+    <value>Contacto</value>
+  </data>
+  <data name="FieldIsDownloading.Text" xml:space="preserve">
+    <value>Descarga en curso</value>
+  </data>
+  <data name="FieldIsBanned.Text" xml:space="preserve">
+    <value>Prohibido</value>
+  </data>
+  <data name="FieldIsBot.Text" xml:space="preserve">
+    <value>robot</value>
+  </data>
+  <data name="FieldIsChannel.Text" xml:space="preserve">
+    <value>canal</value>
+  </data>
+  <data name="FieldIsGroup.Text" xml:space="preserve">
+    <value>grupo</value>
+  </data>
+  <data name="FieldIsForum.Text" xml:space="preserve">
+    <value>Foro</value>
+  </data>
+  <data name="FieldUseBot.Text" xml:space="preserve">
+    <value>usar robot</value>
+  </data>
+  <data name="FieldUseClient.Text" xml:space="preserve">
+    <value>Usar cliente</value>
+  </data>
+  <data name="FieldIsAutoUpdate.Text" xml:space="preserve">
+    <value>Actualización automática</value>
+  </data>
+  <data name="FieldIsRestrictSavingContent.Text" xml:space="preserve">
+    <value>Restringir el contenido guardado</value>
+  </data>
+  <data name="FieldFirstName.Text" xml:space="preserve">
+    <value>nombre</value>
+  </data>
+  <data name="FieldLastName.Text" xml:space="preserve">
+    <value>apellido</value>
+  </data>
+  <data name="FieldDisplayName.Text" xml:space="preserve">
+    <value>Nombre para mostrar</value>
+  </data>
+  <data name="FieldUserName.Text" xml:space="preserve">
+    <value>Nombre de usuario</value>
+  </data>
+  <data name="FieldUserNames.Text" xml:space="preserve">
+    <value>Nombres de usuario</value>
+  </data>
+  <data name="FieldDiscussion.Text" xml:space="preserve">
+    <value>Comentarios</value>
+  </data>
+  <data name="FieldLink.Text" xml:space="preserve">
+    <value>Enlace</value>
+  </data>
+  <data name="FieldPassword.Text" xml:space="preserve">
+    <value>Contraseña</value>
+  </data>
+  <data name="FieldPort.Text" xml:space="preserve">
+    <value>Puerto</value>
+  </data>
+  <data name="FieldPhoneNumber.Text" xml:space="preserve">
+    <value>Número de teléfono</value>
+  </data>
+  <data name="FieldSecret.Text" xml:space="preserve">
+    <value>secreto</value>
+  </data>
+  <data name="FieldStatus.Text" xml:space="preserve">
+    <value>Estado</value>
+  </data>
+  <data name="FieldRestrictionReason.Text" xml:space="preserve">
+    <value>Motivo de restricción</value>
+  </data>
+  <data name="FieldLangCode.Text" xml:space="preserve">
+    <value>código de idioma</value>
+  </data>
+  <data name="FieldStoriesMaxId.Text" xml:space="preserve">
+    <value>Historial de identificación máxima</value>
+  </data>
+  <data name="FieldTitle.Text" xml:space="preserve">
+    <value>Título</value>
+  </data>
+  <data name="FieldHostName.Text" xml:space="preserve">
+    <value>Nombre de host</value>
+  </data>
+  <data name="FieldType.Text" xml:space="preserve">
+    <value>Tipo</value>
+  </data>
+  <data name="FieldAbout.Text" xml:space="preserve">
+    <value>Acerca de</value>
+  </data>
+  <data name="FieldDirectory.Text" xml:space="preserve">
+    <value>Directorio</value>
+  </data>
+  <data name="FieldFirstId.Text" xml:space="preserve">
+    <value>Primera identificación</value>
+  </data>
+  <data name="FieldCount.Text" xml:space="preserve">
+    <value>contar</value>
+  </data>
+  <data name="FieldMessagesCount.Text" xml:space="preserve">
+    <value>Los mensajes cuentan</value>
+  </data>
+  <data name="FieldEmptyData.Text" xml:space="preserve">
+    <value>datos vacios</value>
+  </data>
+  <data name="FieldMessage.Text" xml:space="preserve">
+    <value>Mensaje</value>
+  </data>
+  <data name="FieldMedia.Text" xml:space="preserve">
+    <value>Medios</value>
+  </data>
+  <data name="FieldMediaParsingStreams.Text" xml:space="preserve">
+    <value>Flujos de medios</value>
+  </data>
+  <data name="FieldMessageParsingStreams.Text" xml:space="preserve">
+    <value>Flujos de mensajes</value>
+  </data>
+  <data name="FieldActiveTasks.Text" xml:space="preserve">
+    <value>Tareas activas</value>
+  </data>
+  <data name="FieldProgress.Text" xml:space="preserve">
+    <value>Progreso</value>
+  </data>
+  <data name="FieldPercent.Text" xml:space="preserve">
+    <value>Porcentaje</value>
+  </data>
+  <data name="FieldPercentOfChatParsing.Text" xml:space="preserve">
+    <value>Porcentaje de análisis de chat</value>
+  </data>
+  <data name="FieldSize.Text" xml:space="preserve">
+    <value>Tamaño</value>
+  </data>
+  <data name="FieldBotToken.Text" xml:space="preserve">
+    <value>ficha de robot</value>
+  </data>
+  <data name="FieldCountThreads.Text" xml:space="preserve">
+    <value>Los hilos cuentan</value>
+  </data>
+  <data name="FieldIsRewriteFiles.Text" xml:space="preserve">
+    <value>Sobrescribir archivos</value>
+  </data>
+  <data name="FieldIsSaveFiles.Text" xml:space="preserve">
+    <value>guardar archivos</value>
+  </data>
+  <data name="FieldIsDownloadFiles.Text" xml:space="preserve">
+    <value>Descargar archivos</value>
+  </data>
+  <data name="FieldIsSaveMessages.Text" xml:space="preserve">
+    <value>guardar mensajes</value>
+  </data>
+  <data name="FieldIsParseMessages.Text" xml:space="preserve">
+    <value>Analizar mensajes</value>
+  </data>
+  <data name="FieldIsRewriteMessages.Text" xml:space="preserve">
+    <value>Sobrescribir mensajes</value>
+  </data>
+  <data name="FieldIsJoinFileNameWithMessageId.Text" xml:space="preserve">
+    <value>Adjuntar ID al archivo</value>
+  </data>
+  <data name="FieldIsCreateSubdirectories.Text" xml:space="preserve">
+    <value>Crear subdirectorios (para temas de chat)</value>
+  </data>
+  <data name="FieldIsFileNameByMessage.Text" xml:space="preserve">
+    <value>Nombrar archivos multimedia por mensaje</value>
+  </data>
+  <data name="FieldIsDownloadThumbnail.Text" xml:space="preserve">
+    <value>Descargar miniaturas (portadas)</value>
+  </data>
+  <data name="FieldIsParseComments.Text" xml:space="preserve">
+    <value>Analizar comentarios</value>
+  </data>
+  <data name="FieldIsSubscribe.Text" xml:space="preserve">
+    <value>Suscríbete</value>
+  </data>
+  <data name="FieldFilterBySubscribe.Text" xml:space="preserve">
+    <value>Filtrar por suscribirse</value>
+  </data>
+  <data name="FieldFilterById.Text" xml:space="preserve">
+    <value>Filtrar por ID</value>
+  </data>
+  <data name="FieldFilterByName.Text" xml:space="preserve">
+    <value>Filtrar por nombre</value>
+  </data>
+  <data name="FieldFilterByUserName.Text" xml:space="preserve">
+    <value>Filtrar por nombre de usuario</value>
+  </data>
+  <data name="FieldFilterByFirstName.Text" xml:space="preserve">
+    <value>Filtrar por nombre</value>
+  </data>
+  <data name="FieldFilterByLastName.Text" xml:space="preserve">
+    <value>Filtrar por apellido</value>
+  </data>
+  <data name="FieldFilterByDisplayName.Text" xml:space="preserve">
+    <value>Filtrar por nombre para mostrar</value>
+  </data>
+  <data name="FieldFilterByPhone.Text" xml:space="preserve">
+    <value>Filtrar por teléfono</value>
+  </data>
+  <data name="FieldFilterByTitle.Text" xml:space="preserve">
+    <value>Filtrar por título</value>
+  </data>
+  <data name="FieldFilterByContacts.Text" xml:space="preserve">
+    <value>Filtrar por contactos</value>
+  </data>
+  <data name="FieldFilterByUsers.Text" xml:space="preserve">
+    <value>Filtrar por usuarios</value>
+  </data>
+  <data name="FieldInviteLink.Text" xml:space="preserve">
+    <value>Enlace de invitación</value>
+  </data>
+  <data name="FieldDefaultSettings.Text" xml:space="preserve">
+    <value>Configuración predeterminada</value>
+  </data>
+  <data name="FieldDescription.Text" xml:space="preserve">
+    <value>Descripción</value>
+  </data>
+  <data name="FieldPermissions.Text" xml:space="preserve">
+    <value>Permisos</value>
+  </data>
+  <data name="FieldParticipantsCount.Text" xml:space="preserve">
+    <value>Los participantes cuentan</value>
+  </data>
+  <data name="FieldOnlineCount.Text" xml:space="preserve">
+    <value>Número de en línea</value>
+  </data>
+  <data name="FieldSlowMode.Text" xml:space="preserve">
+    <value>modo lento</value>
+  </data>
+  <data name="FieldAvailableReactions.Text" xml:space="preserve">
+    <value>Reacciones disponibles</value>
+  </data>
+  <data name="FieldTtlPeriod.Text" xml:space="preserve">
+    <value>período TTL</value>
+  </data>
+  <data name="FieldFilter.PlaceholderText" xml:space="preserve">
+    <value>Introduce el texto a filtrar</value>
+  </data>
+  <data name="FieldTextForFilter.Text" xml:space="preserve">
+    <value>Texto para filtro</value>
+  </data>
+  <data name="FieldLastSeenAgo.Text" xml:space="preserve">
+    <value>Visto por última vez hace</value>
+  </data>
+  <data name="FieldNotFound.Text" xml:space="preserve">
+    <value>No encontrado</value>
+  </data>
+  <data name="FieldCountMessages.Text" xml:space="preserve">
+    <value>Número de mensajes</value>
+  </data>
+  <data name="ButtonFilter.Content" xml:space="preserve">
+    <value>Filtrar</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>error</value>
+  </data>
+  <data name="InDevelopment" xml:space="preserve">
+    <value>En desarrollo</value>
+  </data>
+  <data name="ErrorOccurredWhileLoadingLogs" xml:space="preserve">
+    <value>Se produjo un error al cargar los registros.</value>
+  </data>
+  <data name="AppLoading" xml:space="preserve">
+    <value>Cargando aplicaciones</value>
+  </data>
+  <data name="StorageLoading" xml:space="preserve">
+    <value>Cargando almacenamiento</value>
+  </data>
+  <data name="LoggerLoading" xml:space="preserve">
+    <value>Carga del registrador</value>
+  </data>
+  <data name="NotificationLoading" xml:space="preserve">
+    <value>Carga de notificaciones</value>
+  </data>
+  <data name="TgClientLoading" xml:space="preserve">
+    <value>Cargando cliente de Telegram</value>
+  </data>
+  <data name="InstallerLoading" xml:space="preserve">
+    <value>Cargando instalador</value>
+  </data>
+  <data name="Storage" xml:space="preserve">
+    <value>Almacenamiento</value>
+  </data>
+  <data name="AskUpdatePage" xml:space="preserve">
+    <value>¿Actualizar la página?</value>
+  </data>
+  <data name="TableNameApps" xml:space="preserve">
+    <value>Aplicaciones</value>
+  </data>
+  <data name="TableNameChats" xml:space="preserve">
+    <value>Charlas</value>
+  </data>
+  <data name="TableNameUsers" xml:space="preserve">
+    <value>Usuarios</value>
+  </data>
+  <data name="TableNameChatUsers" xml:space="preserve">
+    <value>Usuarios de chat</value>
+  </data>
+  <data name="TableNameDocuments" xml:space="preserve">
+    <value>Documentos</value>
+  </data>
+  <data name="TableNameFilters" xml:space="preserve">
+    <value>Filtros</value>
+  </data>
+  <data name="TableNameMessages" xml:space="preserve">
+    <value>Mensajes</value>
+  </data>
+  <data name="TableNameProxies" xml:space="preserve">
+    <value>Proxies</value>
+  </data>
+  <data name="TableNameStories" xml:space="preserve">
+    <value>Historias</value>
+  </data>
+  <data name="TableNameVersions" xml:space="preserve">
+    <value>Versiones</value>
+  </data>
+  <data name="GetManualDeleteFile" xml:space="preserve">
+    <value>Eliminar el archivo manualmente</value>
+  </data>
+  <data name="ViewImage" xml:space="preserve">
+    <value>Ver imagen</value>
+  </data>
+  <data name="Transmitted" xml:space="preserve">
+    <value>transmitido</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>Velocidad</value>
+  </data>
+  <data name="CloseButton" xml:space="preserve">
+    <value>Cerrar</value>
+  </data>
+  <data name="SelectorBarItemChatInfoPage.Text" xml:space="preserve">
+    <value>Información</value>
+  </data>
+  <data name="SelectorBarItemChatParticipantsPage.Text" xml:space="preserve">
+    <value>Participantes</value>
+  </data>
+  <data name="SelectorBarItemChatMyMessagesPage.Text" xml:space="preserve">
+    <value>Mis mensajes</value>
+  </data>
+  <data name="SelectorBarItemChatStatisticsPage.Text" xml:space="preserve">
+    <value>Estadísticas</value>
+  </data>
+  <data name="SelectorBarItemContentPage.Text" xml:space="preserve">
+    <value>Contenido</value>
+  </data>
+  <data name="SelectorBarItemPageContentStatistics.Text" xml:space="preserve">
+    <value>Estadísticas de contenido</value>
+  </data>
+  <data name="SelectorBarItemPageStorageTables.Text" xml:space="preserve">
+    <value>Mesas de almacenamiento</value>
+  </data>
+  <data name="SelectorBarItemPageStorageConfiguration.Text" xml:space="preserve">
+    <value>Configuración de almacenamiento</value>
+  </data>
+  <data name="SelectorBarItemPageStorageAdvancedSettings.Text" xml:space="preserve">
+    <value>Configuración de almacenamiento avanzada</value>
+  </data>
+  <data name="SelectorBarItemChatSettingsPage.Text" xml:space="preserve">
+    <value>Configuración</value>
+  </data>
+  <data name="SelectorBarItemChatCommentsPage.Text" xml:space="preserve">
+    <value>Comentarios</value>
+  </data>
+  <data name="SelectorBarItemChatDownloadPage.Text" xml:space="preserve">
+    <value>Descargar</value>
+  </data>
+  <data name="From" xml:space="preserve">
+    <value>de</value>
+  </data>
+  <data name="FloodControl.Text" xml:space="preserve">
+    <value>Control de inundaciones</value>
+  </data>
+  <data name="RunWait.Text" xml:space="preserve">
+    <value>Espera: </value>
+  </data>
+  <data name="RunSeconds.Text" xml:space="preserve">
+    <value> segundos</value>
+  </data>
+  <data name="RadioButtonAll.Content" xml:space="preserve">
+    <value>Todos</value>
+  </data>
+  <data name="RadioButtonContacts.Content" xml:space="preserve">
+    <value>Contactos</value>
+  </data>
+  <data name="RadioButtonUsers.Content" xml:space="preserve">
+    <value>Usuarios</value>
+  </data>
+  <data name="Navigation" xml:space="preserve">
+    <value>Navegación</value>
+  </data>
+  <data name="DiscussionChatNotFound" xml:space="preserve">
+    <value>No se encontró ningún chat con comentarios.</value>
+  </data>
+  <!--  Chats scan   -->
+  <data name="StartScan" xml:space="preserve">
+    <value>Análisis iniciado</value>
+  </data>
+  <data name="StopScan" xml:space="preserve">
+    <value>Análisis detenido</value>
+  </data>
+  <data name="ProcessingChats" xml:space="preserve">
+    <value>Analizando chats</value>
+  </data>
+  <data name="ProcessingGroups" xml:space="preserve">
+    <value>Grupos de análisis</value>
+  </data>
+  <data name="ProcessingDialogs" xml:space="preserve">
+    <value>Analizando diálogos</value>
+  </data>
+  <!--  License  -->
+  <data name="TextBlockIsConfirmed.Text" xml:space="preserve">
+    <value>Confirmado</value>
+  </data>
+  <data name="TextBlockLicenseKey.Text" xml:space="preserve">
+    <value>Clave de licencia</value>
+  </data>
+  <data name="TextBlockLicenseDescription.Text" xml:space="preserve">
+    <value>Descripción</value>
+  </data>
+  <data name="TextBlockUserId.Text" xml:space="preserve">
+    <value>ID de usuario</value>
+  </data>
+  <data name="TextBlockExpiration.Text" xml:space="preserve">
+    <value>Caducidad</value>
+  </data>
+  <data name="MenuLicenseCheckServer" xml:space="preserve">
+    <value>Verificar servidor de licencias</value>
+  </data>
+  <data name="MenuLicenseResponseStatusCode" xml:space="preserve">
+    <value>Código de estado</value>
+  </data>
+  <data name="MenuLicense" xml:space="preserve">
+    <value>Licencia</value>
+  </data>
+  <data name="MenuLicenseIsNotConfirmed" xml:space="preserve">
+    <value>no esta confirmado</value>
+  </data>
+  <data name="MenuLicenseUpdatedSuccessfully" xml:space="preserve">
+    <value>Licencia actualizada exitosamente</value>
+  </data>
+  <data name="MenuLicenseUserNotLoggedIn" xml:space="preserve">
+    <value>El usuario no está autorizado, intente conectarse nuevamente</value>
+  </data>
+  <data name="LicenseLoading" xml:space="preserve">
+    <value>Carga de licencia</value>
+  </data>
+  <data name="AskLicenseClear" xml:space="preserve">
+    <value>¿Quitar licencia?</value>
+  </data>
+  <data name="AskLicenseCheck" xml:space="preserve">
+    <value>Para verificar la licencia, se transmite la identificación del usuario. ¿Continuar?</value>
+  </data>
+  <data name="AskLicenseRequestCommunity" xml:space="preserve">
+    <value>Solicitar licencia comunitaria. ¿Continuar?</value>
+  </data>
+  <data name="FeatureRequiresLicense" xml:space="preserve">
+    <value>Esta función requiere una licencia '{0}'</value>
+  </data>
+  <data name="FeatureSucessLicense" xml:space="preserve">
+    <value>Licencia '{0}' verificada exitosamente</value>
+  </data>
+  <data name="FeatureLicenseManager" xml:space="preserve">
+    <value>Administrador de licencias</value>
+  </data>
+  <data name="FeatureLicensePurchase" xml:space="preserve">
+    <value>Para utilizar esta función, debe comprar la licencia especificada</value>
+  </data>
+  <data name="ActionBackToList.Text" xml:space="preserve"><value>volver a la lista</value></data>
+  <data name="ClientApiSettingsHelp" xml:space="preserve">
+    <value>No se puede conectar a Telegram: Falta el ID de API o el hash API o Telegram lo rechazó.
+Obra la conexión del cliente e ingrese el ID de API (un entero positivo), el hash de API (32 caracteres hexadecimales) y el número de teléfono (incluido el código de país). Obtenga sus api_id y api_hash compatibles de https://my.telegram.org en las herramientas de desarrollo API. Luego haga clic en Conectar; el perfil se guardará después de iniciar sesión correctamente.
+Si se conectó antes, abra Configuración → Perfil, seleccione un perfil o haga clic en Editar e ingrese la base de datos anterior en Almacenamiento. Haga clic en Aplicar perfil: cambiar archivos reinicia la aplicación.</value>
+  </data>
+  <data name="ClientSessionReadHelp" xml:space="preserve">
+    <value>No se puede leer la sesión guardada de Telegram: {0}
+. Es posible que el archivo se haya creado con un par hash API ID / API diferente o que esté dañado. Este error ocurre antes de contactar con Telegram.
+Verifique el ID de API y el hash de API en la conexión del Cliente. En Configuración → Perfil, haga clic en Editar, ingrese el archivo de sesión anterior para ese par de hash API ID / API en Sesión y haga clic en Aplicar perfil.
+ Para un nuevo inicio de sesión, haga clic en Restablecer sesión en esta página y confirme la eliminación del archivo especificado. Se conservan las credenciales, el número de teléfono y el proxy de API. Haga clic en Conectar, ingrese el código recibido de Telegram en Código de verificación y su Contraseña de verificación de dos pasos si es necesario, conectándose nuevamente cuando se le solicite.
+ Para conservar el archivo anterior, ingrese una nueva ruta de archivo que aún no exista en Sesión y guarde la configuración en lugar de restablecerla. Eliminar elimina tanto el perfil como el archivo de sesión.</value>
+  </data>
+  <data name="ClientSessionReset.Text" xml:space="preserve">
+    <value>Restablecer sesión</value>
+  </data>
+  <data name="AskClientSessionReset" xml:space="preserve">
+    <value>¿Restablecer la sesión de Telegram?
+ Este archivo local se eliminará: {0}
+Se conservarán las credenciales de API, el número de teléfono y el proxy. Un nuevo inicio de sesión requiere un código de Telegram y su contraseña de verificación en dos pasos, si está habilitada.</value>
+  </data>
+  <data name="AskClientProfileDelete" xml:space="preserve">
+    <value>¿Eliminar el perfil de conexión y la sesión local de Telegram?
+Este archivo se eliminará: {0}
+Las credenciales de API, el número de teléfono y el proxy seleccionado se eliminarán del perfil. Ingreselos nuevamente para iniciar sesion.</value>
+  </data>
+  <data name="ClientSessionResetDone" xml:space="preserve">
+    <value>La sesión local se ha restablecido. Se conservaron las credenciales API. Haga clic en Conectar para iniciar sesión nuevamente con un código de Telegram y su contraseña de verificación en dos pasos, si está habilitada.</value>
+  </data>
+  <data name="TelegramProxyImportAction.Text" xml:space="preserve">
+    <value>Importar desde Telegram Desktop</value>
+  </data>
+  <data name="TelegramDataDirectory.Header" xml:space="preserve">
+    <value>Carpeta Telegram Desktop tdata</value>
+  </data>
+  <data name="TelegramProxyImportHelp.Text" xml:space="preserve">
+    <value>Cierre Telegram Desktop e ingrese a su carpeta tdata. Para una instalación portátil, está al lado de Telegram.exe. La importación agrega proxies SOCKS5, HTTP y MTProto guardados, preservando los registros existentes y la configuración de Telegram. Elija un proxy en la página de conexión del Cliente para usarlo.</value>
+  </data>
+  <data name="AskImportTelegramProxies" xml:space="preserve">
+    <value>¿Agregar proxies desde la carpeta de Telegram Desktop seleccionada? Se omitirán las entradas con el mismo tipo, dirección y puerto, preservando las credenciales guardadas.</value>
+  </data>
+  <data name="TelegramProxyImportResult" xml:space="preserve">
+    <value>Proxies agregados: {0}. Entradas coincidentes omitidas: {1}. Se omitieron los servidores proxy web no compatibles: {2}.</value>
+  </data>
+  <data name="ProxyColumnType" xml:space="preserve"><value>Tipo</value></data>
+  <data name="ProxyColumnHost" xml:space="preserve"><value>Servidor</value></data>
+  <data name="ProxyColumnPort" xml:space="preserve"><value>Puerto</value></data>
+  <data name="ProxyColumnUser" xml:space="preserve"><value>Usuario</value></data>
+  <data name="ProxyColumnPassword" xml:space="preserve"><value>Contraseña</value></data>
+  <data name="ProxyColumnAvailability" xml:space="preserve"><value>Disponibilidad de TCP</value></data>
+  <data name="ProxyCheckAllAction.Text" xml:space="preserve"><value>Comprobar todos los proxies</value></data>
+  <data name="ProxyApplyAction.Text" xml:space="preserve"><value>Aplicar proxy</value></data>
+  <data name="ProxyCheckHelp.Text" xml:space="preserve">
+    <value>Comprueba el acceso TCP a cada servidor y puerto, esperando hasta 5 segundos por entrada. La autenticación de proxy y el acceso a Telegram no se prueban.</value>
+  </data>
+  <data name="ProxyAvailabilityNotChecked" xml:space="preserve"><value>No comprobado</value></data>
+  <data name="ProxyAvailabilityChecking" xml:space="preserve"><value>Comprobando…</value></data>
+  <data name="ProxyAvailabilityDirect" xml:space="preserve"><value>Sin proxy</value></data>
+  <data name="ProxyAvailabilityAvailable" xml:space="preserve"><value>Disponible (TCP, {0} ms)</value></data>
+  <data name="ProxyAvailabilityUnavailable" xml:space="preserve"><value>No disponible</value></data>
+  <data name="ProxyApplied" xml:space="preserve"><value>El proxy se guardó en su perfil. Se utilizará la próxima vez que te conectes a Telegram.</value></data>
+  <data name="ProxySelectedNewProfile" xml:space="preserve"><value>Proxy seleccionado. Ingrese su ID de API, el hash de API y su número de teléfono, luego guarde la configuración de conexión.</value></data>
+  <data name="ChatColumnAccess" xml:space="preserve"><value>Acceso</value></data>
+  <data name="ChatColumnActive" xml:space="preserve"><value>Activo</value></data>
+  <data name="ChatColumnCount" xml:space="preserve"><value>contar</value></data>
+  <data name="ChatColumnId" xml:space="preserve"><value>identificación</value></data>
+  <data name="ChatColumnParticipants" xml:space="preserve"><value>Participantes</value></data>
+  <data name="ChatColumnProgress" xml:space="preserve"><value>Progreso</value></data>
+  <data name="ChatColumnSubscribe" xml:space="preserve"><value>suscrito</value></data>
+  <data name="ChatColumnTitle" xml:space="preserve"><value>Título</value></data>
+  <data name="ChatColumnUserName" xml:space="preserve"><value>Nombre de usuario</value></data>
+  <data name="UserColumnId" xml:space="preserve">
+    <value>identificación</value>
+  </data>
+  <data name="UserColumnIsActive" xml:space="preserve">
+    <value>Activo</value>
+  </data>
+  <data name="UserColumnUserName" xml:space="preserve">
+    <value>Nombre de usuario</value>
+  </data>
+  <data name="UserColumnFirstName" xml:space="preserve">
+    <value>nombre</value>
+  </data>
+  <data name="UserColumnLastName" xml:space="preserve">
+    <value>apellido</value>
+  </data>
+  <data name="UserColumnPhone" xml:space="preserve">
+    <value>Teléfono</value>
+  </data>
+  <data name="UserColumnMessages" xml:space="preserve">
+    <value>Mensajes</value>
+  </data>
+  <data name="Shell_Settings.Content" xml:space="preserve">
+    <value>Configuración</value>
+  </data>
+  <data name="ActionCancelUpdate.Content" xml:space="preserve">
+    <value>Cancelar descarga</value>
+  </data>
+  <data name="UpdateLogCaption.Text" xml:space="preserve">
+    <value>Registro de actualización</value>
+  </data>
+  <data name="UpdateStarted" xml:space="preserve">
+    <value>Comprobando actualizaciones para OpenTgResearcherDesktop. Versión instalada: {0}</value>
+  </data>
+  <data name="UpdateCheckingRelease" xml:space="preserve">
+    <value>Comprobando versiones estables en GitHub...</value>
+  </data>
+  <data name="UpdateCheckingPreview" xml:space="preserve">
+    <value>Comprobando versiones estables y preliminares en GitHub...</value>
+  </data>
+  <data name="UpdateAlreadyLatest" xml:space="preserve">
+    <value>Tiene la última versión disponible para el tipo de versión seleccionado.</value>
+  </data>
+  <data name="UpdateNotInstalled" xml:space="preserve">
+    <value>Las actualizaciones integradas están disponibles en la versión instalada con Velopack. Descargue OpenTgResearcherDesktop-win-x64-Setup.exe de GitHub Releases e instale la aplicación. Cuando se ejecuta desde Visual Studio o una carpeta de publicación normal, reemplace la compilación manualmente.</value>
+  </data>
+  <data name="UpdateDownloading" xml:space="preserve">
+    <value>Descargando la actualización {0}…</value>
+  </data>
+  <data name="UpdateDownloaded" xml:space="preserve">
+    <value>Actualización {0} descargada. Detener el análisis y desconectar Telegram antes de reiniciar automáticamente.</value>
+  </data>
+  <data name="UpdateCancelled" xml:space="preserve">
+    <value>La descarga de la actualización fue cancelada. Puede buscar actualizaciones nuevamente.</value>
+  </data>
+  <data name="UpdateFailed" xml:space="preserve">
+    <value>No se pudo buscar ni descargar una actualización. Verifique el acceso a GitHub e inténtelo nuevamente. Detalles: {0}</value>
+  </data>
+  <data name="ToolbarLanguage.Text" xml:space="preserve">
+    <value>Idioma</value>
+  </data>
+  <data name="ToolbarTheme.Text" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="ToolbarSensitiveData.Text" xml:space="preserve">
+    <value>Datos</value>
+  </data>
+  <data name="ToolbarSensitiveDataToolTip" xml:space="preserve">
+    <value>Mostrar datos confidenciales en todas las páginas</value>
+  </data>
+  <data name="ToolbarUpdate.Text" xml:space="preserve">
+    <value>Buscar actualizaciones</value>
+  </data>
+  <data name="ToolbarSystemLanguage.Text" xml:space="preserve">
+    <value>Idioma del sistema</value>
+  </data>
+  <data name="ToolbarSystemTheme.Text" xml:space="preserve">
+    <value>Tema del sistema</value>
+  </data>
+  <data name="ToolbarLightTheme.Text" xml:space="preserve">
+    <value>Luz</value>
+  </data>
+  <data name="ToolbarDarkTheme.Text" xml:space="preserve">
+    <value>oscuro</value>
+  </data>
+  <data name="HardwareOverview.Text" xml:space="preserve">
+    <value>Descripción general de recursos</value>
+  </data>
+  <data name="HardwareHistory.Text" xml:space="preserve">
+    <value>Historial de carga</value>
+  </data>
+  <data name="HardwareSubtitle.Text" xml:space="preserve">
+    <value>Uso de recursos informáticos</value>
+  </data>
+  <data name="HardwareCpu.Text" xml:space="preserve">
+    <value>CPU</value>
+  </data>
+  <data name="HardwareMemory.Text" xml:space="preserve">
+    <value>Memoria</value>
+  </data>
+  <data name="HardwareApplication.Text" xml:space="preserve">
+    <value>OpenTgResearcher</value>
+  </data>
+  <data name="HardwareSystem.Text" xml:space="preserve">
+    <value>Todo el sistema, incluida esta aplicación.</value>
+  </data>
+  <data name="HardwareSystemShort.Text" xml:space="preserve">
+    <value>Todo el sistema</value>
+  </data>
+  <data name="HardwareNote.Text" xml:space="preserve">
+    <value>El uso del sistema ya incluye OpenTgResearcher. No agregue valores de aplicación y sistema juntos.</value>
+  </data>
+  <data name="HardwareHistoryNote.Text" xml:space="preserve">
+    <value>Las líneas muestran un porcentaje de los recursos de la computadora. Los valores anteriores son lecturas actuales. La historia cubre el último minuto.</value>
+  </data>
+  <data name="HardwarePause" xml:space="preserve">
+    <value>Pausa</value>
+  </data>
+  <data name="HardwareResume" xml:space="preserve">
+    <value>Currículum</value>
+  </data>
+  <data name="HardwareWaiting" xml:space="preserve">
+    <value>Esperando la primera lectura</value>
+  </data>
+  <data name="HardwareActive" xml:space="preserve">
+    <value>Monitoreo activo</value>
+  </data>
+  <data name="HardwarePaused" xml:space="preserve">
+    <value>En pausa · últimas lecturas</value>
+  </data>
+  <data name="HardwareUnavailable" xml:space="preserve">
+    <value>Algunos sensores no están disponibles</value>
+  </data>
+  <data name="HardwareNoSensors" xml:space="preserve">
+    <value>Sin datos de sensores</value>
+  </data>
+  <data name="HardwareMinuteAgo" xml:space="preserve">
+    <value>−60 s</value>
+  </data>
+  <data name="HardwareNow" xml:space="preserve">
+    <value>Ahora</value>
+  </data>
+  <data name="ToolbarSensitiveDataShow" xml:space="preserve">
+    <value>Mostrar datos confidenciales</value>
+  </data>
+  <data name="ToolbarSensitiveDataHide" xml:space="preserve">
+    <value>Ocultar datos confidenciales</value>
+  </data>
+  <data name="HardwareLastReading.Text" xml:space="preserve"><value>Actualizado:</value></data>
+  <data name="NetworkActiveCount" xml:space="preserve">
+    <value>Operaciones activas: {0}</value>
+  </data>
+  <data name="NetworkActiveTitle.Text" xml:space="preserve">
+    <value>En progreso</value>
+  </data>
+  <data name="NetworkClear.Content" xml:space="preserve">
+    <value>Borrar historial</value>
+  </data>
+  <data name="NetworkConnected" xml:space="preserve">
+    <value>Conectado a Telegram</value>
+  </data>
+  <data name="NetworkDisconnected" xml:space="preserve">
+    <value>Desconectado de Telegram</value>
+  </data>
+  <data name="NetworkEmpty.Text" xml:space="preserve">
+    <value>Aún no hay operaciones. Conéctese a Telegram, comience a analizar un chat o descargue archivos: las acciones aparecerán aquí automáticamente.</value>
+  </data>
+  <data name="NetworkHistoryCount" xml:space="preserve">
+    <value>Operaciones terminadas: {0} de 100</value>
+  </data>
+  <data name="NetworkHistoryNote.Text" xml:space="preserve">
+    <value>Todas las operaciones se agrupan aquí, incluidas las acciones completadas, canceladas y fallidas. Las últimas 100 operaciones finalizadas se guardan únicamente en la memoria. Borrar el historial sigue ejecutando acciones.</value>
+  </data>
+  <data name="NetworkKindConnection" xml:space="preserve">
+    <value>Conectando a Telegram</value>
+  </data>
+  <data name="NetworkKindDisconnection" xml:space="preserve">
+    <value>Desconectando de Telegram</value>
+  </data>
+  <data name="NetworkKindDownload" xml:space="preserve">
+    <value>Descarga de archivos</value>
+  </data>
+  <data name="NetworkKindParsing" xml:space="preserve">
+    <value>análisis de chat</value>
+  </data>
+  <data name="NetworkKindProxies" xml:space="preserve">
+    <value>verificación de poder</value>
+  </data>
+  <data name="NetworkKindRequest" xml:space="preserve">
+    <value>Solicitud de red</value>
+  </data>
+  <data name="NetworkKindUpdates" xml:space="preserve">
+    <value>Comprobar y descargar actualizaciones</value>
+  </data>
+  <data name="NetworkScope.Text" xml:space="preserve">
+    <value>Conexión de Telegram, análisis de chat y descargas de archivos en esta sesión.</value>
+  </data>
+  <data name="NetworkStateCanceled" xml:space="preserve">
+    <value>Cancelado</value>
+  </data>
+  <data name="NetworkStateCompleted" xml:space="preserve">
+    <value>Completado</value>
+  </data>
+  <data name="NetworkStateFailed" xml:space="preserve">
+    <value>Error: consulte el registro de la aplicación</value>
+  </data>
+  <data name="NetworkStateRunning" xml:space="preserve">
+    <value>corriendo</value>
+  </data>
+  <data name="NetworkTitle.Text" xml:space="preserve">
+    <value>Operaciones OpenTgResearcher</value>
+  </data>
+  <data name="Shell_Network.Content" xml:space="preserve">
+    <value>Actividad de red</value>
+  </data>
+  <data name="ToolbarUpdatesShort.Text" xml:space="preserve">
+    <value>Actualizar</value>
+  </data>
+  <data name="ToolbarRefresh" xml:space="preserve">
+    <value>Actualizar la página actual</value>
+  </data>
+  <data name="ToolbarRefreshShort.Text" xml:space="preserve">
+    <value>Página</value>
+  </data>
+  <data name="ToolbarUpdateApplication" xml:space="preserve">
+    <value>Buscar actualizaciones de la aplicación</value>
+  </data>
+  <data name="NetworkStopParsing.Content" xml:space="preserve">
+    <value>dejar de analizar</value>
+  </data>
+  <data name="NetworkStateStopping" xml:space="preserve">
+    <value>Parando…</value>
+  </data>
+  <data name="NetworkDownloadProgress" xml:space="preserve">
+    <value>Descargado: {0:0.00} % · {1} / {2}</value>
+  </data>
+  <data name="NetworkParsingProgress" xml:space="preserve">
+    <value>Procesamiento de mensajes: {0:0.00} %</value>
+  </data>
+  <data name="NetworkParsingMessageIds" xml:space="preserve">
+    <value>Leyendo ID {0} de {1}</value>
+  </data>
+  <data name="NetworkParsingMessageId" xml:space="preserve">
+    <value>ID de lectura {0}</value>
+  </data>
+  <data name="NetworkPause" xml:space="preserve">
+    <value>Pausa</value>
+  </data>
+  <data name="NetworkResume" xml:space="preserve">
+    <value>Currículum</value>
+  </data>
+  <data name="NetworkStatePaused" xml:space="preserve">
+    <value>En pausa</value>
+  </data>
+  <data name="NetworkStopQuestion" xml:space="preserve">
+    <value>¿Dejar de analizar el chat?</value>
+  </data>
+  <data name="NetworkPauseParsing.ToolTipService.ToolTip" xml:space="preserve">
+    <value>Pausar nuevas solicitudes y archivos. Las transferencias que ya están en curso pueden finalizar.</value>
+  </data>
+  <data name="NetworkGroupsTitle.Text" xml:space="preserve">
+    <value>Actividad</value>
+  </data>
+  <data name="NetworkGeneralGroup" xml:space="preserve">
+    <value>Operaciones generales</value>
+  </data>
+  <data name="NetworkChatGroupFallback" xml:space="preserve">
+    <value>Chat {0}</value>
+  </data>
+  <data name="NetworkChatGroupSummary" xml:space="preserve">
+    <value>En ejecución: {0} · Terminado: {1}</value>
+  </data>
+  <data name="ChatDashboardTitle.Text" xml:space="preserve">
+    <value>Panel de chat</value>
+  </data>
+  <data name="ChatOverviewTab.Text" xml:space="preserve">
+    <value>Descripción general</value>
+  </data>
+  <data name="ChatAllContentTab.Text" xml:space="preserve">
+    <value>Todos los mensajes</value>
+  </data>
+  <data name="ChatMyProfileTab.Text" xml:space="preserve">
+    <value>mi perfil de chat</value>
+  </data>
+  <data name="ChatParsingTitle.Text" xml:space="preserve">
+    <value>Análisis y descargas</value>
+  </data>
+  <data name="ChatDownloadSettings.Text" xml:space="preserve">
+    <value>Descargar configuración</value>
+  </data>
+  <data name="ChatAdvancedTitle.Text" xml:space="preserve">
+    <value>Opciones avanzadas</value>
+  </data>
+  <data name="ChatCollectTitle.Text" xml:space="preserve">
+    <value>Que coleccionar</value>
+  </data>
+  <data name="ChatMessagesHint.Text" xml:space="preserve">
+    <value>Texto del mensaje y metadatos</value>
+  </data>
+  <data name="ChatFilesHint.Text" xml:space="preserve">
+    <value>Medios y documentos en la carpeta de chat.</value>
+  </data>
+  <data name="ChatCommentsHint.Text" xml:space="preserve">
+    <value>Hilos de discusión</value>
+  </data>
+  <data name="ChatJoinIdLabel.Text" xml:space="preserve">
+    <value>ID de mensaje en el nombre del archivo</value>
+  </data>
+  <data name="ChatJoinIdHint.Text" xml:space="preserve">
+    <value>Relacionar un archivo con su mensaje</value>
+  </data>
+  <data name="ChatThumbnailsHint.Text" xml:space="preserve">
+    <value>Vistas previas de fotos y videos</value>
+  </data>
+  <data name="ChatFoldersHint.Text" xml:space="preserve">
+    <value>Carpeta separada para cada tema.</value>
+  </data>
+  <data name="ChatAutoUpdateHint.Text" xml:space="preserve">
+    <value>Sigue recopilando nuevos mensajes</value>
+  </data>
+  <data name="ChatSaveBeforeStart.Text" xml:space="preserve">
+    <value>La configuración se guarda antes de que comience el análisis.</value>
+  </data>
+  <data name="ChatStart.Text" xml:space="preserve">
+    <value>Iniciar análisis de chat</value>
+  </data>
+  <data name="ChatStop.Text" xml:space="preserve">
+    <value>Detener el análisis del chat</value>
+  </data>
+  <data name="ChatCurrentFile.Text" xml:space="preserve">
+    <value>Descargando ahora</value>
+  </data>
+  <data name="ChatDetailsTitle.Text" xml:space="preserve">
+    <value>Detalles del chat y la discusión</value>
+  </data>
+  <data name="ChatOnlineHint.Text" xml:space="preserve">
+    <value>Conéctese a Telegram para cargar detalles de chat adicionales</value>
+  </data>
+  <data name="ChatReady" xml:space="preserve">
+    <value>Listo para empezar</value>
+  </data>
+  <data name="ChatDetailsFailed" xml:space="preserve">
+    <value>No se pueden actualizar los detalles del chat. Comprueba tu conexión y vuelve a intentarlo. Razón: {0}</value>
+  </data>
+  <data name="ChatMessageDetails.Header" xml:space="preserve">
+    <value>Detalles del mensaje</value>
+  </data>
+  <data name="ChatMessageSize.Text" xml:space="preserve">
+    <value>Tamaño, bytes</value>
+  </data>
+  <data name="ChatProfileStorageHint.Text" xml:space="preserve">
+    <value>Detalles de la base de datos local; El estado de Telegram puede haber cambiado</value>
+  </data>
+  <data name="ChatProfileReload.Text" xml:space="preserve">
+    <value>Recargar perfil</value>
+  </data>
+  <data name="ChatProfileContacts.Text" xml:space="preserve">
+    <value>Detalles de contacto</value>
+  </data>
+  <data name="ChatProfileInChat.Text" xml:space="preserve">
+    <value>en esta charla</value>
+  </data>
+  <data name="ChatProfileTechnical.Header" xml:space="preserve">
+    <value>Estado y detalles técnicos</value>
+  </data>
+  <data name="ChatAccountActive.Text" xml:space="preserve">
+    <value>cuenta activa</value>
+  </data>
+  <data name="ChatYes.Text" xml:space="preserve">
+    <value>si</value>
+  </data>
+  <data name="ChatNo.Text" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="ChatParticipantsLoad.Text" xml:space="preserve">
+    <value>Cargar más</value>
+  </data>
+  <data name="ChatParticipantsStop.Text" xml:space="preserve">
+    <value>dejar de cargar</value>
+  </data>
+  <data name="ChatParticipantsFilter.PlaceholderText" xml:space="preserve">
+    <value>Buscar por ID, nombre o @nombre de usuario</value>
+  </data>
+  <data name="ChatFilterId.Content" xml:space="preserve">
+    <value>identificación</value>
+  </data>
+  <data name="ChatFilterName.Content" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="ChatParticipantsActions.Content" xml:space="preserve">
+    <value>Acciones</value>
+  </data>
+  <data name="ChatParticipantsFromTelegram.Text" xml:space="preserve">
+    <value>Obtener de Telegram</value>
+  </data>
+  <data name="ChatParticipantsFromMessages.Text" xml:space="preserve">
+    <value>Obtener de mensajes almacenados</value>
+  </data>
+  <data name="ChatParticipantsClear.Text" xml:space="preserve">
+    <value>Vista clara</value>
+  </data>
+  <data name="ChatParticipantsEmpty.Text" xml:space="preserve">
+    <value>Seleccione Cargar más para abrir participantes desde la base de datos.</value>
+  </data>
+  <data name="ChatParticipantsSelect.Text" xml:space="preserve">
+    <value>Seleccione un participante de la lista</value>
+  </data>
+  <data name="ChatOpenUser.Text" xml:space="preserve">
+    <value>Abrir perfil</value>
+  </data>
+  <data name="ChatStatisticsTitle.Text" xml:space="preserve">
+    <value>Actividad del autor</value>
+  </data>
+  <data name="ChatStatisticsCalculate.Text" xml:space="preserve">
+    <value>Calcular estadísticas</value>
+  </data>
+  <data name="ChatStatisticsHint.Text" xml:space="preserve">
+    <value>Los mensajes se cuentan desde la base de datos local para el período seleccionado. Los detalles del autor se actualizan a través de Telegram; se requiere una conexión.</value>
+  </data>
+  <data name="ChatStatisticsMessages.Text" xml:space="preserve">
+    <value>Mensajes contados</value>
+  </data>
+  <data name="ChatStatisticsAuthors.Text" xml:space="preserve">
+    <value>Autores activos</value>
+  </data>
+  <data name="ChatStatisticsBots.Text" xml:space="preserve">
+    <value>robots</value>
+  </data>
+  <data name="ChatStatisticsRanking.Text" xml:space="preserve">
+    <value>Mensajes por autor</value>
+  </data>
+  <data name="ChatStatisticsEmpty.Text" xml:space="preserve">
+    <value>Seleccione un período y calcule las estadísticas.</value>
+  </data>
+  <data name="ChatStatisticsNoResults.Text" xml:space="preserve">
+    <value>No hay mensajes en el periodo seleccionado</value>
+  </data>
+  <data name="ChatStatisticsInvalidDates" xml:space="preserve">
+    <value>La fecha de inicio no debe ser posterior a la fecha de finalización. Consulta las fechas seleccionadas.</value>
+  </data>
+  <data name="ChatStatisticsPeriod.Header" xml:space="preserve">
+    <value>Período y cálculo</value>
+  </data>
+  <data name="RegistryChat" xml:space="preserve">
+    <value>Charla</value>
+  </data>
+  <data name="RegistryMessages" xml:space="preserve">
+    <value>Mensajes</value>
+  </data>
+  <data name="RegistryFiles" xml:space="preserve">
+    <value>Medios</value>
+  </data>
+  <data name="RegistryParsing" xml:space="preserve">
+    <value>Analizando</value>
+  </data>
+  <data name="RegistryUpdated" xml:space="preserve">
+    <value>Actualizado</value>
+  </data>
+  <data name="RegistryLoaded" xml:space="preserve">
+    <value>Mostrando {0:N0} de los chats {1:N0}</value>
+  </data>
+  <data name="RegistrySelectionDetails" xml:space="preserve">
+    <value>Participantes: {0:N0} · {1} · {2}</value>
+  </data>
+  <data name="RegistrySubscribed" xml:space="preserve">
+    <value>suscrito</value>
+  </data>
+  <data name="RegistryNotSubscribed" xml:space="preserve">
+    <value>No suscrito</value>
+  </data>
+  <data name="RegistryHasAccess" xml:space="preserve">
+    <value>Accesible</value>
+  </data>
+  <data name="RegistryNoAccess" xml:space="preserve">
+    <value>Sin acceso</value>
+  </data>
+  <data name="RegistrySelectChat" xml:space="preserve">
+    <value>Selecciona un chat para ver sus detalles y acciones disponibles</value>
+  </data>
+  <data name="RegistrySearch.PlaceholderText" xml:space="preserve">
+    <value>Título del chat, nombre de usuario o ID</value>
+  </data>
+  <data name="RegistrySearch.AutomationProperties.Name" xml:space="preserve">
+    <value>Buscar chats</value>
+  </data>
+  <data name="RegistryActions.ToolTipService.ToolTip" xml:space="preserve">
+    <value>Acciones y campos de búsqueda</value>
+  </data>
+  <data name="RegistryActions.AutomationProperties.Name" xml:space="preserve">
+    <value>Acciones</value>
+  </data>
+  <data name="RegistrySync.Text" xml:space="preserve">
+    <value>Actualizar lista desde Telegram</value>
+  </data>
+  <data name="RegistryClear.Text" xml:space="preserve">
+    <value>Vista clara</value>
+  </data>
+  <data name="RegistryFilterId.Text" xml:space="preserve">
+    <value>Buscar por identificación</value>
+  </data>
+  <data name="RegistryFilterName.Text" xml:space="preserve">
+    <value>Buscar por nombre de usuario</value>
+  </data>
+  <data name="RegistryFilterTitle.Text" xml:space="preserve">
+    <value>Buscar por título</value>
+  </data>
+  <data name="RegistryAll.Text" xml:space="preserve">
+    <value>Todos</value>
+  </data>
+  <data name="RegistryWorking.Text" xml:space="preserve">
+    <value>En progreso</value>
+  </data>
+  <data name="RegistrySubscriptions.Text" xml:space="preserve">
+    <value>suscrito</value>
+  </data>
+  <data name="RegistrySortActivity.Content" xml:space="preserve">
+    <value>Por actividad</value>
+  </data>
+  <data name="RegistrySortName.Content" xml:space="preserve">
+    <value>Por título</value>
+  </data>
+  <data name="RegistrySortMessages.Content" xml:space="preserve">
+    <value>Por recuento de mensajes</value>
+  </data>
+  <data name="RegistryEmpty.Text" xml:space="preserve">
+    <value>No se encontraron chats. Cambiar la búsqueda o filtrar.</value>
+  </data>
+  <data name="RegistryHint.Text" xml:space="preserve">
+    <value>Haz doble clic para abrir un chat</value>
+  </data>
+  <data name="RegistryOpenChat.Text" xml:space="preserve">
+    <value>abrir chat</value>
+  </data>
+  <data name="RegistryDetails.Header" xml:space="preserve">
+    <value>Detalles</value>
+  </data>
+  <data name="RegistryDelete.ToolTipService.ToolTip" xml:space="preserve">
+    <value>Eliminar el chat seleccionado del almacenamiento</value>
+  </data>
+  <data name="RegistryDelete.AutomationProperties.Name" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
+  <data name="RegistryStart" xml:space="preserve">
+    <value>analizar</value>
+  </data>
+  <data name="RegistryStop" xml:space="preserve">
+    <value>Detener</value>
+  </data>
+  <data name="StatusActivityDownloading" xml:space="preserve">
+    <value>Descargando</value>
+  </data>
+  <data name="StatusActivityEmpty" xml:space="preserve">
+    <value>Sin operaciones</value>
+  </data>
+  <data name="StatusActivityEmptyDetail.Text" xml:space="preserve">
+    <value>No hay operaciones de red activas.</value>
+  </data>
+  <data name="StatusActivityParsing" xml:space="preserve">
+    <value>Analizando</value>
+  </data>
+  <data name="StatusActivityTitle.Text" xml:space="preserve">
+    <value>Actividad por chat</value>
+  </data>
+  <data name="StatusActivityWorking" xml:space="preserve">
+    <value>Actividad de red</value>
+  </data>
+  <data name="StatusChatCount" xml:space="preserve">
+    <value>Charlas: {0}</value>
+  </data>
+  <data name="StatusConnectionTitle.Text" xml:space="preserve">
+    <value>Conexión a Telegram</value>
+  </data>
+  <data name="StatusFloodReady" xml:space="preserve">
+    <value>Sin restricciones</value>
+  </data>
+  <data name="StatusFloodReadyDetail" xml:space="preserve">
+    <value>No hay restricciones activas de Telegram. Si las solicitudes tienen una tarifa limitada, el tiempo de espera aparecerá aquí.</value>
+  </data>
+  <data name="StatusFloodTitle.Text" xml:space="preserve">
+    <value>Límites de Telegram</value>
+  </data>
+  <data name="StatusFloodWaiting" xml:space="preserve">
+    <value>Esperando · {0} s</value>
+  </data>
+  <data name="StatusFloodWaitingDetail" xml:space="preserve">
+    <value>Telegram te pide que esperes {0} s. Las solicitudes se reanudarán automáticamente.</value>
+  </data>
+  <data name="StatusOpenActivity.Content" xml:space="preserve">
+    <value>Actividad de red</value>
+  </data>
+  <data name="StatusOpenConnection.Content" xml:space="preserve">
+    <value>Conexión de cliente</value>
+  </data>
+  <data name="StatusOpenSettings.Content" xml:space="preserve">
+    <value>Abrir configuración</value>
+  </data>
+  <data name="StatusStorageMissing" xml:space="preserve">
+    <value>Sin base de datos</value>
+  </data>
+  <data name="StatusStorageMissingDetail" xml:space="preserve">
+    <value>La base de datos no está disponible. Seleccione o cree un perfil en Configuración → Perfil, especifique el archivo de almacenamiento y haga clic en Aplicar perfil.</value>
+  </data>
+  <data name="StatusStorageReady" xml:space="preserve">
+    <value>Base de datos lista</value>
+  </data>
+  <data name="StatusStorageReadyDetail" xml:space="preserve">
+    <value>La base de datos seleccionada está disponible.</value>
+  </data>
+  <data name="StatusStorageTitle.Text" xml:space="preserve">
+    <value>Almacenamiento</value>
+  </data>
+  <data name="StatusStorageWriting" xml:space="preserve">
+    <value>Base de datos ocupada…</value>
+  </data>
+  <data name="StatusStorageWritingDetail" xml:space="preserve">
+    <value>Hay una operación de base de datos en curso. Espere a que termine.</value>
+  </data>
+  <data name="StatusTelegramOffline" xml:space="preserve">
+    <value>desconectado</value>
+  </data>
+  <data name="StatusTelegramOfflineDetail" xml:space="preserve">
+    <value>Telegram está desconectado. Verifique su red y la configuración en la página de conexión del Cliente.</value>
+  </data>
+  <data name="StatusTelegramReady" xml:space="preserve">
+    <value>Telegram</value>
+  </data>
+  <data name="StatusTelegramReadyDetail" xml:space="preserve">
+    <value>Telegram está conectado. La sesión está autorizada.</value>
+  </data>
+  <data name="StatusOperationCount" xml:space="preserve">
+    <value>Operaciones: {0}</value>
+  </data>
+  <data name="AskStopChatParsing" xml:space="preserve">
+    <value>Detener el análisis del chat</value>
+  </data>
+  <data name="RegistryDirectorySize" xml:space="preserve">
+    <value>Tamaño</value>
+  </data>
+  <data name="RegistryBytes" xml:space="preserve">
+    <value>B</value>
+  </data>
+  <data name="RegistryKilobytes" xml:space="preserve">
+    <value>KB</value>
+  </data>
+  <data name="RegistryMegabytes" xml:space="preserve">
+    <value>MB</value>
+  </data>
+  <data name="RegistryGigabytes" xml:space="preserve">
+    <value>ES</value>
+  </data>
+  <data name="PublicChatExpander.Header" xml:space="preserve">
+    <value>Agregar un chat público sin unirse</value>
+  </data>
+  <data name="PublicChatReference.Header" xml:space="preserve">
+    <value>Nombre de usuario o enlace público</value>
+  </data>
+  <data name="PublicChatReference.PlaceholderText" xml:space="preserve">
+    <value>@durov o https://t.me/durov</value>
+  </data>
+  <data name="PublicChatAdd.Content" xml:space="preserve">
+    <value>Agregar / abrir</value>
+  </data>
+  <data name="PublicChatHint.Text" xml:space="preserve">
+    <value>El acceso al historial se comprobará sin unirse. Una vez abierto, elija la carpeta y las opciones de análisis. Una identificación por sí sola no es suficiente para una fuente desconocida.</value>
+  </data>
+  <data name="ChatOpenMediaLabel.Text" xml:space="preserve"><value>Abrir archivo</value></data>
+  <data name="ChatPlayMedia.Content" xml:space="preserve"><value>Jugar</value></data>
+  <data name="ChatInlineMediaFailed" xml:space="preserve"><value>El reproductor integrado no pudo reproducir este archivo. Intente abrir archivo.</value></data>
+  <data name="ChatOpenMedia.ToolTipService.ToolTip" xml:space="preserve"><value>Abra el original en la aplicación predeterminada</value></data>
+  <data name="ChatOpenMediaFailed" xml:space="preserve"><value>No se pudo abrir el archivo. Compruebe que exista y que Windows tenga una aplicación predeterminada para este tipo de archivo.</value></data>
+  <data name="GlobalSearchLocal.Text" xml:space="preserve"><value>mis chats</value></data>
+  <data name="GlobalSearchTelegram.Text" xml:space="preserve"><value>En Telegram</value></data>
+  <data name="GlobalSearchField.PlaceholderText" xml:space="preserve"><value>Título, @nombredeusuario o enlace t.me</value></data>
+  <data name="GlobalSearchField.AutomationProperties.Name" xml:space="preserve"><value>Buscar chats en el ámbito seleccionado</value></data>
+  <data name="GlobalSearchChannels.Text" xml:space="preserve"><value>Canales</value></data>
+  <data name="GlobalSearchGroups.Text" xml:space="preserve"><value>Grupos</value></data>
+  <data name="GlobalSearchHintLabel.Text" xml:space="preserve"><value>Canales y grupos públicos · no es necesario unirse · hasta 30 resultados de Telegram</value></data>
+  <data name="GlobalSearchHint" xml:space="preserve"><value>Ingrese un título, @nombre de usuario o enlace y seleccione Buscar</value></data>
+  <data name="GlobalSearchCount" xml:space="preserve"><value>Encontrado: {0}</value></data>
+  <data name="GlobalSearchEmpty" xml:space="preserve"><value>No se encontraron fuentes públicas. Cambiar la consulta o filtro; Pruebe con un enlace @nombredeusuario o t.me exacto</value></data>
+  <data name="GlobalSearchChannel" xml:space="preserve"><value>canal publico</value></data>
+  <data name="GlobalSearchGroup" xml:space="preserve"><value>grupo publico</value></data>
+  <data name="GlobalSearchSaved.Text" xml:space="preserve"><value>en mis chats</value></data>
+  <data name="GlobalSearchAdd" xml:space="preserve"><value>Añadir a mis chats</value></data>
+  <data name="GlobalSearchPreviewHint.Text" xml:space="preserve"><value>Agregar guarda la fuente en su base de datos sin unirse a ella. Luego abre el chat, elige una carpeta y comienza a analizar el historial disponible.</value></data>
+  <data name="GlobalProfileTitle.Text" xml:space="preserve"><value>Información de chat</value></data>
+  <data name="GlobalProfileClose.AutomationProperties.Name" xml:space="preserve"><value>Cerrar información del chat</value></data>
+  <data name="GlobalProfileClose.ToolTipService.ToolTip" xml:space="preserve"><value>Cerrar</value></data>
+  <data name="GlobalProfileInformation.Header" xml:space="preserve"><value>Información</value></data>
+  <data name="GlobalProfileMembers" xml:space="preserve"><value>Miembros de {0:N0}</value></data>
+  <data name="GlobalProfileSubscribers" xml:space="preserve"><value>Suscriptores de {0:N0}</value></data>
+  <data name="GlobalProfileCountUnknown" xml:space="preserve"><value>Recuento de miembros no disponible</value></data>
+  <data name="GlobalProfileVerified.Text" xml:space="preserve"><value>Verificado por Telegram</value></data>
+  <data name="GlobalProfileOpenTelegram.Content" xml:space="preserve"><value>Abrir en Telegram</value></data>
+  <data name="GlobalProfileDiscussion.Content" xml:space="preserve"><value>Discusión</value></data>
+  <data name="GlobalProfileReload.Content" xml:space="preserve"><value>Actualizar información</value></data>
+  <data name="GlobalProfileMedia.Header" xml:space="preserve"><value>Medios y enlaces</value></data>
+  <data name="GlobalProfileMediaHint.Text" xml:space="preserve"><value>Cuenta desde el historial de Telegram disponible; ≈ indica un valor aproximado</value></data>
+  <data name="GlobalProfileReloadMedia.Content" xml:space="preserve"><value>Actualizar recuentos</value></data>
+  <data name="GlobalProfilePhotos" xml:space="preserve"><value>Fotos</value></data>
+  <data name="GlobalProfileVideos" xml:space="preserve"><value>Vídeos</value></data>
+  <data name="GlobalProfileDocuments" xml:space="preserve"><value>Archivos</value></data>
+  <data name="GlobalProfileLinks" xml:space="preserve"><value>Enlaces</value></data>
+  <data name="GlobalProfileMusic" xml:space="preserve"><value>musica</value></data>
+  <data name="GlobalProfileVoice" xml:space="preserve"><value>Mensajes de voz</value></data>
+  <data name="GlobalProfileGifs" xml:space="preserve"><value>GIF</value></data>
+  <data name="GlobalProfilePolls" xml:space="preserve"><value>Encuestas</value></data>
+  <data name="ProgramTitle.Text" xml:space="preserve">
+    <value>Programa</value>
+  </data>
+  <data name="ProgramAppearance.Text" xml:space="preserve">
+    <value>Apariencia y puesta en marcha.</value>
+  </data>
+  <data name="ProgramLanguage.Text" xml:space="preserve">
+    <value>Idioma</value>
+  </data>
+  <data name="ProgramSystemLanguage.Content" xml:space="preserve">
+    <value>Valor predeterminado del sistema</value>
+  </data>
+  <data name="ProgramAutoStart.Content" xml:space="preserve">
+    <value>Iniciar cuando inicio sesión en Windows</value>
+  </data>
+  <data name="ProgramAutoStart.ToolTipService.ToolTip" xml:space="preserve">
+    <value>El inicio de la aplicación instalada aparece en Administrador de tareas → Aplicaciones de inicio.</value>
+  </data>
+  <data name="ProgramSystemTheme.Content" xml:space="preserve">
+    <value>Usar tema del sistema</value>
+  </data>
+  <data name="ProgramDefaultTheme.Content" xml:space="preserve">
+    <value>Tema del sistema</value>
+  </data>
+  <data name="ProgramTheme.Text" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="ProgramLightTheme.Content" xml:space="preserve">
+    <value>Luz</value>
+  </data>
+  <data name="ProgramDarkTheme.Content" xml:space="preserve">
+    <value>oscuro</value>
+  </data>
+  <data name="ProgramSystemAccent.Content" xml:space="preserve">
+    <value>Usar color de acento del sistema</value>
+  </data>
+  <data name="ProgramAccent.Text" xml:space="preserve">
+    <value>Color de acento</value>
+  </data>
+  <data name="ProgramPickAccent.Content" xml:space="preserve">
+    <value>Elige un color</value>
+  </data>
+  <data name="ProgramSave.Content" xml:space="preserve">
+    <value>Guardar configuración</value>
+  </data>
+  <data name="ProgramUpdates.Text" xml:space="preserve">
+    <value>Actualizaciones</value>
+  </data>
+  <data name="ProgramUpdateHint.Text" xml:space="preserve">
+    <value>Después de descargar una actualización, la aplicación deja de analizarse, libera la sesión de Telegram y se reinicia automáticamente. Las descargas de vista previa requieren una confirmación por separado. Después de guardar la configuración, la preferencia de vista previa se aplica al botón de verificación en la barra de herramientas superior.</value>
+  </data>
+  <data name="ProgramSettingsSaved" xml:space="preserve">
+    <value>Se guardaron los ajustes del programa.</value>
+  </data>
+  <data name="ProgramSetupWelcome" xml:space="preserve">
+    <value>Ha instalado una nueva versión de OpenTgResearcher. Revise la configuración de la aplicación y seleccione Guardar. Se han conservado sus configuraciones anteriores.</value>
+  </data>
+  <data name="ProgramPreviewWarning" xml:space="preserve">
+    <value>La versión preliminar {0} está disponible. Esta no es una versión estable y puede contener errores. ¿Descargar la actualización y reiniciar la aplicación automáticamente?</value>
+  </data>
+  <data name="ProgramPreviewTitle" xml:space="preserve">
+    <value>Versión preliminar {0}</value>
+  </data>
+  <data name="ProgramSettingsFailed" xml:space="preserve">
+    <value>No se pudo guardar la configuración del programa: {0}</value>
+  </data>
+  <data name="SplashLanguage.AutomationProperties.Name" xml:space="preserve">
+    <value>Elige idioma</value>
+  </data>
+  <data name="SplashLanguage.ToolTipService.ToolTip" xml:space="preserve">
+    <value>Elige idioma</value>
+  </data>
+  <data name="SplashTheme.AutomationProperties.Name" xml:space="preserve">
+    <value>Elige tema</value>
+  </data>
+  <data name="SplashTheme.ToolTipService.ToolTip" xml:space="preserve">
+    <value>Elige tema</value>
+  </data>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>Configuración</value>
+  </data>
+  <data name="SettingsReset.Content" xml:space="preserve">
+    <value>Reiniciar</value>
+  </data>
+  <data name="SettingsUpdates.Header" xml:space="preserve">
+    <value>Actualizaciones</value>
+  </data>
+  <data name="SettingsDetails.Header" xml:space="preserve">
+    <value>Detalles de la aplicación</value>
+  </data>
+  <data name="SettingsFileWarning.Header" xml:space="preserve">
+    <value>Acerca de los archivos de configuración</value>
+  </data>
+  <data name="ProfileLabel.Text" xml:space="preserve"><value>Perfil</value></data>
+  <data name="ProfileDefaultName" xml:space="preserve"><value>Perfil predeterminado</value></data>
+  <data name="ProfileStartupHint.Text" xml:space="preserve"><value>El perfil contiene cadenas de conexión para almacenamiento y sesión.</value></data>
+  <data name="ProfileNewName" xml:space="preserve"><value>Perfil {0}</value></data>
+  <data name="ProfileCreate.Content" xml:space="preserve"><value>crear</value></data>
+  <data name="ProfileEdit.Content" xml:space="preserve"><value>Editar</value></data>
+  <data name="ProfileDelete.Content" xml:space="preserve"><value>Eliminar</value></data>
+  <data name="ProfileApply.Content" xml:space="preserve"><value>Aplicar perfil</value></data>
+  <data name="ProfileName.Header" xml:space="preserve"><value>Nombre del perfil</value></data>
+  <data name="ProfileUsageHint.Text" xml:space="preserve"><value>Guardar un perfil inactivo mantiene la cuenta actual y no reinicia la aplicación. Aplicar perfil cambia de cuenta con un reinicio. Cambiar las rutas del perfil activo también requiere un reinicio. Eliminar un perfil conserva sus archivos.</value></data>
+  <data name="ProfileViewMode.Text" xml:space="preserve"><value>Modo de visualización · los campos están protegidos</value></data>
+  <data name="ProfileViewHint.Text" xml:space="preserve"><value>Haga clic en Editar para cambiar el nombre, el almacenamiento o la sesión del perfil seleccionado.</value></data>
+  <data name="ProfileEditMode.Text" xml:space="preserve"><value>Editando perfil</value></data>
+  <data name="ProfileEditHint.Text" xml:space="preserve"><value>Guardar cambios escribe el perfil. Los perfiles inactivos se guardan sin reiniciar; Haga clic en Aplicar perfil después para cambiar de cuenta. Cancelar cambios restaura los valores anteriores.</value></data>
+  <data name="ProfileSensitiveEditHint.Text" xml:space="preserve"><value>Para editar rutas, habilite los datos confidenciales usando el botón del ojo en la barra de herramientas superior.</value></data>
+  <data name="ProfileCancelEdit.Content" xml:space="preserve"><value>Cancelar cambios</value></data>
+  <data name="ProfileSave.Content" xml:space="preserve"><value>Guardar cambios</value></data>
+  <data name="ProfileRestartHint" xml:space="preserve"><value>¿Aplicar el perfil seleccionado? La aplicación dejará de analizar todos los chats, se desconectará de Telegram, liberará la sesión y se reiniciará con la base de datos y la sesión seleccionadas. Conéctese a Telegram después del inicio.</value></data>
+  <data name="ProfileSaveHint" xml:space="preserve"><value>¿Guardar configuración y cambios de perfil? La base de datos y la sesión actuales seguirán siendo las mismas.</value></data>
+  <data name="ProfileDeleteTitle" xml:space="preserve"><value>Eliminar perfil</value></data>
+  <data name="ProfileDeleteHint" xml:space="preserve"><value>¿Eliminar el perfil “{0}” de la lista? Su base de datos y archivo de sesión permanecerán en el disco. Haga clic en Guardar o Aplicar perfil para guardar el cambio.</value></data>
+  <data name="ProfileDeletedDraft" xml:space="preserve"><value>Perfil eliminado de la lista. Guarde los cambios o cargue la configuración para deshacer la eliminación.</value></data>
+  <data name="ProfileSaved" xml:space="preserve"><value>Perfil guardado</value></data>
+  <data name="HomeEyebrow.Text" xml:space="preserve"><value>Tu archivo local de Telegram</value></data>
+  <data name="HomeDescription.Text" xml:space="preserve"><value>Guarde conversaciones y medios, explore chats y regrese a los mensajes que necesita.</value></data>
+  <data name="HomeConnected" xml:space="preserve"><value>Conectado a Telegram</value></data>
+  <data name="HomeDisconnected" xml:space="preserve"><value>Telegram desconectado · tu archivo local está disponible sin conexión</value></data>
+  <data name="HomeOpenChats" xml:space="preserve"><value>abrir chats</value></data>
+  <data name="HomeConnectTelegram" xml:space="preserve"><value>Conectar a Telegram</value></data>
+  <data name="HomeHowToStart.Content" xml:space="preserve"><value>empezar</value></data>
+  <data name="HomeChatsTitle.Text" xml:space="preserve"><value>Chats y mensajes</value></data>
+  <data name="HomeChatsDetail.Text" xml:space="preserve"><value>Archivar, buscar y analizar</value></data>
+  <data name="HomeNetworkTitle.Text" xml:space="preserve"><value>Actividad de red</value></data>
+  <data name="HomeNetworkDetail.Text" xml:space="preserve"><value>Descargas y su estado</value></data>
+  <data name="HomeSettingsTitle.Text" xml:space="preserve"><value>Configuración</value></data>
+  <data name="HomeSettingsDetail.Text" xml:space="preserve"><value>Perfil y apariencia</value></data>
+  <data name="HomeRecentTitle.Text" xml:space="preserve"><value>Continuar trabajando</value></data>
+  <data name="HomeAllChats.Content" xml:space="preserve"><value>Todos los chats</value></data>
+  <data name="HomeRecentEmpty.Text" xml:space="preserve"><value>Abra un chat desde Chats y aparecerá aquí para un acceso rápido.</value></data>
+  <data name="HomeLastOpened" xml:space="preserve"><value>Último chat abierto</value></data>
+  <data name="HomeLocalArchive" xml:space="preserve"><value>Archivo local</value></data>
+  <data name="HomeChatFallback" xml:space="preserve"><value>Chat {0}</value></data>
+  <data name="HomeGuideTitle.Text" xml:space="preserve"><value>Todo para tu primer lanzamiento</value></data>
+  <data name="HomeGuideDescription.Text" xml:space="preserve"><value>API ID y hash API, conectando Telegram y tu primera descarga.</value></data>
+  <data name="HomeGuideAction.Content" xml:space="preserve"><value>Guía</value></data>
+  <data name="HomeConnectAction.Content" xml:space="preserve"><value>Abrir configuración de conexión</value></data>
+  <data name="HomeGuideSteps.Text" xml:space="preserve"><value>En Configuración, seleccione el archivo de almacenamiento y sesión para su perfil.
+ En la conexión del cliente, ingrese su ID de API y el hash API de my.telegram.org/apps, ingrese su número de teléfono y conéctese. Obtenga el código de inicio de sesión de una aplicación Telegram autorizada.
+Obra Chats, seleccione un chat, elija una carpeta de descarga y comience a analizar.</value></data>
+  <data name="HomeAbout.Content" xml:space="preserve"><value>Acerca de</value></data>
+  <data name="HomeSupport.Content" xml:space="preserve"><value>Apoyo y comunidad</value></data>
+  <data name="StoragePassport.Text" xml:space="preserve"><value>Pasaporte de almacenamiento</value></data>
+  <data name="StorageCreateBackup.Content" xml:space="preserve"><value>Crear copia de seguridad</value></data>
+  <data name="StorageSize.Text" xml:space="preserve"><value>Base de datos y diario SQLite</value></data>
+  <data name="StorageChats.Text" xml:space="preserve"><value>Charlas</value></data>
+  <data name="StorageMessages.Text" xml:space="preserve"><value>Mensajes</value></data>
+  <data name="StorageLastBackup.Text" xml:space="preserve"><value>Última copia de seguridad</value></data>
+  <data name="StorageOverview.Text" xml:space="preserve"><value>Descripción general</value></data>
+  <data name="StorageData.Text" xml:space="preserve"><value>Datos</value></data>
+  <data name="StorageBackups.Text" xml:space="preserve"><value>Copias de seguridad</value></data>
+  <data name="StorageMaintenance.Text" xml:space="preserve"><value>Mantenimiento</value></data>
+  <data name="StorageComposition.Text" xml:space="preserve"><value>Contenido de almacenamiento</value></data>
+  <data name="StorageMediaHint.Text" xml:space="preserve"><value>Las fotos, vídeos y otros archivos descargados se almacenan en carpetas de chat. El tamaño anterior incluye sólo la base de datos y su revista, excluyendo los medios.</value></data>
+  <data name="StorageExplorerHint.Text" xml:space="preserve"><value>Vista de solo lectura. Elija una tabla, busque un registro e inspeccione sus campos a la derecha. Se excluyen contraseñas, claves y detalles de autorización.</value></data>
+  <data name="StoragePrivacyHint.Text" xml:space="preserve"><value>Habilite la visibilidad de los datos usando el botón del ojo en la barra de herramientas superior para ver los registros.</value></data>
+  <data name="StorageSearch.PlaceholderText" xml:space="preserve"><value>Buscar en esta tabla · Entrar</value></data>
+  <data name="StorageNoRecords.Text" xml:space="preserve"><value>No se encontraron registros</value></data>
+  <data name="StorageRecordDetails.Text" xml:space="preserve"><value>Detalles del registro</value></data>
+  <data name="StoragePrevious.Content" xml:space="preserve"><value>← Anterior</value></data>
+  <data name="StorageNext.Content" xml:space="preserve"><value>Siguiente →</value></data>
+  <data name="StorageBackupHint.Text" xml:space="preserve"><value>Las copias de seguridad se almacenan junto a la base de datos. Puede crear una copia de seguridad durante el análisis: SQLite guarda una instantánea coherente.</value></data>
+  <data name="StorageNoBackups.Text" xml:space="preserve"><value>Aún no hay copias de seguridad. Seleccione Crear copia de seguridad.</value></data>
+  <data name="StorageRestore.Content" xml:space="preserve"><value>Restaurar y reiniciar</value></data>
+  <data name="StorageRestoreTitle" xml:space="preserve"><value>Restaurar y reiniciar</value></data>
+  <data name="StorageRestoreHint.Text" xml:space="preserve"><value>La copia de seguridad se comprobará y se restaurará en un nuevo archivo junto a la base de datos actual. La aplicación se reiniciará usando este archivo en el perfil actual. Se conservarán la base de datos original y la sesión de Telegram.</value></data>
+  <data name="StorageRestoreExplanation" xml:space="preserve"><value>La copia de seguridad se comprobará y se restaurará en un nuevo archivo junto a la base de datos actual. La aplicación se reiniciará usando este archivo en el perfil actual. Se conservarán la base de datos original y la sesión de Telegram.</value></data>
+  <data name="StorageMaintenanceIntro.Text" xml:space="preserve"><value>Termine el análisis y otras descargas antes de modificar la base de datos. La navegación y la copia de seguridad permanecen disponibles durante las operaciones.</value></data>
+  <data name="StorageBackupBefore.Content" xml:space="preserve"><value>Copia de seguridad antes del mantenimiento</value></data>
+  <data name="StorageIntegrityDescription.Text" xml:space="preserve"><value>Verifique la estructura SQLite e informe de corrupción. Los datos no se modifican.</value></data>
+  <data name="StorageCheck.Content" xml:space="preserve"><value>comprobar la integridad</value></data>
+  <data name="StorageCompactDescription.Text" xml:space="preserve"><value>Recuperar espacio después de eliminar registros. VACUUM puede tardar un poco en bases de datos grandes.</value></data>
+  <data name="StorageCompact.Content" xml:space="preserve"><value>Base de datos compacta</value></data>
+  <data name="StorageCompactTitle" xml:space="preserve"><value>Base de datos compacta</value></data>
+  <data name="StorageDisableDescription.Text" xml:space="preserve"><value>Desactive las actualizaciones automáticas para todos los chats guardados. Se conservarán los mensajes y archivos.</value></data>
+  <data name="StorageDisableAuto.Content" xml:space="preserve"><value>Deshabilitar la actualización automática del chat</value></data>
+  <data name="StorageDisableAutoTitle" xml:space="preserve"><value>Deshabilitar la actualización automática del chat</value></data>
+  <data name="StorageNoBackup" xml:space="preserve"><value>Aún no hay copias de seguridad</value></data>
+  <data name="StoragePageRange" xml:space="preserve"><value>{0}–{1} de {2}</value></data>
+  <data name="StorageOperationError" xml:space="preserve"><value>La operación de almacenamiento falló.</value></data>
+  <data name="StorageBackupCreated" xml:space="preserve"><value>Copia de seguridad creada.</value></data>
+  <data name="StorageIntegrityOk" xml:space="preserve"><value>Verificación completa: la integridad del SQLite es válida.</value></data>
+  <data name="StorageStopOperations" xml:space="preserve"><value>Termine el análisis y otras operaciones de carga antes de ejecutar el mantenimiento del almacenamiento.</value></data>
+  <data name="StorageMaintenanceHint" xml:space="preserve"><value>La base de datos actual será modificada. Si está habilitado Realizar copia de seguridad antes del mantenimiento, primero se guardará una copia de seguridad. ¿Continuar?</value></data>
+  <data name="StorageMaintenanceDone" xml:space="preserve"><value>Mantenimiento completo.</value></data>
+  <data name="StorageTable_APPS" xml:space="preserve"><value>Aplicaciones</value></data>
+  <data name="StorageTable_CHAT_USERS" xml:space="preserve"><value>Miembros del chat</value></data>
+  <data name="StorageTable_DOCUMENTS" xml:space="preserve"><value>Documentos</value></data>
+  <data name="StorageTable_FILTERS" xml:space="preserve"><value>Filtros</value></data>
+  <data name="StorageTable_LICENSES" xml:space="preserve"><value>Licencias</value></data>
+  <data name="StorageTable_MESSAGES" xml:space="preserve"><value>Mensajes</value></data>
+  <data name="StorageTable_MESSAGES_RELATIONS" xml:space="preserve"><value>Relaciones de mensajes</value></data>
+  <data name="StorageTable_PROXIES" xml:space="preserve"><value>Proxies</value></data>
+  <data name="StorageTable_SOURCES" xml:space="preserve"><value>Charlas</value></data>
+  <data name="StorageTable_STORIES" xml:space="preserve"><value>Historias</value></data>
+  <data name="StorageTable_USERS" xml:space="preserve"><value>Usuarios</value></data>
+  <data name="StorageTable_VERSIONS" xml:space="preserve"><value>Versiones de bases de datos</value></data>
+  <data name="StorageProfileMissing" xml:space="preserve"><value>No se encontró el perfil activo. Abra Configuración y seleccione un perfil de almacenamiento.</value></data>
+  <data name="StorageDeleteBackup.Content" xml:space="preserve"><value>Eliminar copia de seguridad</value></data>
+  <data name="StorageDeleteBackupTitle" xml:space="preserve"><value>Eliminar copia de seguridad</value></data>
+  <data name="StorageDeleteBackupHint" xml:space="preserve"><value>¿Eliminar la copia de seguridad “{0}”? El archivo se eliminará del disco y no se podrá recuperar a través de la aplicación. Se mantendrán la base de datos actual y otras copias de seguridad.</value></data>
+  <data name="StorageBackupDeleted" xml:space="preserve"><value>Copia de seguridad eliminada.</value></data>
+  <data name="HomeStorageTitle.Text" xml:space="preserve"><value>Almacenamiento</value></data>
+  <data name="HomeStorageMissing" xml:space="preserve"><value>Archivo no encontrado</value></data>
+  <data name="HomeStorageUnavailable" xml:space="preserve"><value>Tamaño no disponible</value></data>
+  <data name="ConnectionApiIdField.Header" xml:space="preserve"><value>Identificación API</value></data>
+  <data name="ConnectionApiIdField.PlaceholderText" xml:space="preserve"><value>Ingrese el ID de API</value></data>
+  <data name="ConnectionApiHashField.Header" xml:space="preserve"><value>hash API</value></data>
+  <data name="ConnectionApiHashField.PlaceholderText" xml:space="preserve"><value>Ingrese el hash API</value></data>
+  <data name="ConnectionPhoneField.Header" xml:space="preserve"><value>Número de teléfono con código de país</value></data>
+  <data name="ConnectionPhoneField.PlaceholderText" xml:space="preserve"><value>+_ ___ ___-__-__</value></data>
+  <data name="ConnectionProxyField.Header" xml:space="preserve"><value>Proxy</value></data>
+  <data name="ConnectionCodeField.Header" xml:space="preserve"><value>Código de verificación</value></data>
+  <data name="ConnectionPasswordField.Header" xml:space="preserve"><value>Contraseña de verificación en dos pasos</value></data>
+  <data name="ConnectionFirstNameField.Header" xml:space="preserve"><value>nombre</value></data>
+  <data name="ConnectionLastNameField.Header" xml:space="preserve"><value>apellido</value></data>
+  <data name="ConnectionEmailField.Header" xml:space="preserve"><value>Dirección de correo electrónico</value></data>
+  <data name="ConnectionApiHelp.Text" xml:space="preserve"><value>Telegram proporciona el ID API y el hash API para su aplicación. Copie ambos valores de las herramientas de desarrollo API.</value></data>
+  <data name="ConnectionMyTelegram.Content" xml:space="preserve"><value>Obtenga credenciales en my.telegram.org ↗</value></data>
+  <data name="ConnectionSecretsHelp.Text" xml:space="preserve"><value>El código y la contraseña se utilizan únicamente para iniciar sesión y no se guardan en la configuración.</value></data>
+  <data name="ConnectionAppTitle.Text" xml:space="preserve"><value>Aplicación de Telegram</value></data>
+  <data name="ConnectionConnectButton.Content" xml:space="preserve"><value>Conectar</value></data>
+  <data name="ConnectionSaveButton.Content" xml:space="preserve"><value>Guardar</value></data>
+  <data name="ConnectionAdvanced.Header" xml:space="preserve"><value>Avanzado</value></data>
+  <data name="ConnectionUseClient.Header" xml:space="preserve"><value>Usar cliente de Telegram</value></data>
+  <data name="ConnectionClearButton.Content" xml:space="preserve"><value>Borrar campos…</value></data>
+  <data name="ConnectionAuthTitle.Text" xml:space="preserve"><value>Confirmar inicio de sesión</value></data>
+  <data name="ConnectionConfirmButton.Content" xml:space="preserve"><value>Confirmar</value></data>
+  <data name="ConnectionSessionTitle.Text" xml:space="preserve"><value>Cuenta y sesión</value></data>
+  <data name="ConnectionSessionFileLabel.Text" xml:space="preserve"><value>archivo de sesión</value></data>
+  <data name="ConnectionWizardButton.Content" xml:space="preserve"><value>Asistente de inicio de sesión</value></data>
+  <data name="ConnectionDisconnectButton.Content" xml:space="preserve"><value>Desconectar</value></data>
+  <data name="ConnectionSessionActions.Header" xml:space="preserve"><value>Administrar sesión</value></data>
+  <data name="ConnectionResetHelp.Text" xml:space="preserve"><value>Para restablecer la sesión es necesario iniciar sesión nuevamente. Al eliminar las credenciales también se elimina el archivo de sesión seleccionado; ambas acciones requieren confirmación.</value></data>
+  <data name="ConnectionProfileSettingsButton.Content" xml:space="preserve"><value>Configuración de perfil</value></data>
+  <data name="ConnectionResetButton.Content" xml:space="preserve"><value>Restablecer sesión…</value></data>
+  <data name="ConnectionDeleteButton.Content" xml:space="preserve"><value>Eliminar credenciales y sesión…</value></data>
+  <data name="ConnectionDiagnostics.Header" xml:space="preserve"><value>Diagnóstico de conexión</value></data>
+  <data name="ConnectionLastConnectedField.Header" xml:space="preserve"><value>Última conexión</value></data>
+  <data name="ConnectionUsernameField.Header" xml:space="preserve"><value>Nombre de usuario</value></data>
+  <data name="ConnectionProxyUrlField.Header" xml:space="preserve"><value>MTProxy URL</value></data>
+  <data name="ConnectionReconnectsField.Header" xml:space="preserve"><value>Reconexiones máximas</value></data>
+  <data name="ConnectionAttemptsField.Header" xml:space="preserve"><value>Máximo de intentos de código y contraseña</value></data>
+  <data name="ConnectionFloodField.Header" xml:space="preserve"><value>Umbral de espera de inundación</value></data>
+  <data name="ConnectionPingField.Header" xml:space="preserve"><value>Intervalo de ping de conexión</value></data>
+  <data name="ConnectionRequestsField.Header" xml:space="preserve"><value>Campos solicitados sin valores</value></data>
+  <data name="ConnectionWizardTitle.Text" xml:space="preserve"><value>Asistente de inicio de sesión</value></data>
+  <data name="ConnectionCenterButton.Content" xml:space="preserve"><value>Centro de conexión</value></data>
+  <data name="ConnectionApiStepTitle.Text" xml:space="preserve"><value>Comience con el ID API y el hash API</value></data>
+  <data name="ConnectionTooManyTitle.Header" xml:space="preserve"><value>¿”Demasiados intentos” en el sitio web?</value></data>
+  <data name="ConnectionTooManyHelp.Text" xml:space="preserve"><value>Telegram ha limitado temporalmente los intentos. Haga una pausa y vuelva a intentarlo más tarde; Telegram no especifica un período de espera exacto. Si su aplicación ya existe, utilice su ID API y su hash API existentes.</value></data>
+  <data name="ConnectionPhoneStepTitle.Text" xml:space="preserve"><value>Introduzca su número de teléfono</value></data>
+  <data name="ConnectionExistingSessionHelp.Text" xml:space="preserve"><value>La aplicación primero probará la sesión guardada. Solo se requiere un código si Telegram lo solicita.</value></data>
+  <data name="ConnectionDoneTitle.Text" xml:space="preserve"><value>Conectado a Telegram</value></data>
+  <data name="ConnectionDoneHelp.Text" xml:space="preserve"><value>Ahora puedes buscar chats, analizar mensajes y descargar archivos. La aplicación intentará la sesión guardada la próxima vez.</value></data>
+  <data name="ConnectionBackButton.Content" xml:space="preserve"><value>Atrás</value></data>
+  <data name="ConnectionPhoneRequired" xml:space="preserve"><value>Ingrese el número de teléfono de la cuenta con su código de país.</value></data>
+  <data name="ConnectionInputRequired" xml:space="preserve"><value>Rellena el campo solicitado por Telegram y confirma nuevamente.</value></data>
+  <data name="ConnectionAccountPending" xml:space="preserve"><value>El inicio de sesión no está completo</value></data>
+  <data name="ConnectionWaiting" xml:space="preserve"><value>Esperando confirmación</value></data>
+  <data name="ConnectionStepCaption" xml:space="preserve"><value>Paso {0} de 4 · Aplicación → Teléfono → Verificación → Listo</value></data>
+  <data name="ConnectionNext" xml:space="preserve"><value>Siguiente</value></data>
+  <data name="ConnectionConnect" xml:space="preserve"><value>Conectar</value></data>
+  <data name="ConnectionConfirm" xml:space="preserve"><value>Confirmar</value></data>
+  <data name="ConnectionPasswordHelp" xml:space="preserve"><value>Ingrese la contraseña de verificación en dos pasos para su cuenta de Telegram.</value></data>
+  <data name="ConnectionNameHelp" xml:space="preserve"><value>Los nombres y apellidos solo son necesarios al registrar una nueva cuenta de Telegram.</value></data>
+  <data name="ConnectionEmailHelp" xml:space="preserve"><value>Telegram solicitó su dirección de correo electrónico para continuar con el inicio de sesión.</value></data>
+  <data name="ConnectionEmailCodeHelp" xml:space="preserve"><value>Ingresa el código de verificación del correo electrónico de Telegram.</value></data>
+  <data name="ConnectionCodeHelp" xml:space="preserve"><value>Copie el código de una aplicación de Telegram autorizada, por ejemplo en su dispositivo móvil.</value></data>
+  <data name="ConnectionCenterTitle.Text" xml:space="preserve"><value>Centro de conexión</value></data>
+  <data name="ConnectionCenterHelp.Text" xml:space="preserve"><value>Cuenta de Telegram, credenciales de la aplicación y sesión guardada para el perfil seleccionado.</value></data>
+  <data name="ConnectionPendingCredentials" xml:space="preserve"><value>Para cambiar el teléfono, las credenciales API o el proxy, complete el inicio de sesión actual o haga clic en Desconectar.</value></data>
+  <data name="ConnectionConnected" xml:space="preserve"><value>Conectado</value></data>
+  <data name="ConnectionDisconnected" xml:space="preserve"><value>desconectado</value></data>
+  <data name="ConnectionDirectProxy.Text" xml:space="preserve"><value>Sin proxy</value></data>
+  <data name="StoriesSearch.PlaceholderText" xml:space="preserve"><value>Buscar por autor o título</value></data>
+  <data name="StoriesSearch.AutomationProperties.Name" xml:space="preserve"><value>Buscar por autor o título</value></data>
+  <data name="StoriesLoad.Text" xml:space="preserve"><value>Cargar desde almacenamiento</value></data>
+  <data name="StoriesUpdateTelegram.Text" xml:space="preserve"><value>Descargar historias activas</value></data>
+  <data name="StoriesFilter.AutomationProperties.Name" xml:space="preserve"><value>Caducidad de la historia</value></data>
+  <data name="StoriesFilterAll.Content" xml:space="preserve"><value>Todas las historias</value></data>
+  <data name="StoriesFilterActive.Content" xml:space="preserve"><value>Activo</value></data>
+  <data name="StoriesFilterExpired.Content" xml:space="preserve"><value>Caducado</value></data>
+  <data name="StoriesJournal.Text" xml:space="preserve"><value>diario de historia</value></data>
+  <data name="StoriesDetails.Text" xml:space="preserve"><value>Detalles de la historia</value></data>
+  <data name="StoriesSelect.Text" xml:space="preserve"><value>Seleccione una historia en el diario para ver sus detalles.</value></data>
+  <data name="StoriesNoResults.Text" xml:space="preserve"><value>No hay historias para mostrar</value></data>
+  <data name="StoriesPrivate.Text" xml:space="preserve"><value>Los datos de la historia están ocultos. Utilice la barra superior para mostrarlo.</value></data>
+  <data name="StoriesPublished.Text" xml:space="preserve"><value>Publicado</value></data>
+  <data name="StoriesExpires.Text" xml:space="preserve"><value>Vence</value></data>
+  <data name="StoriesId.Text" xml:space="preserve"><value>ID de historia</value></data>
+  <data name="StoriesShown" xml:space="preserve"><value>{0:N0} de {1:N0}</value></data>
+  <data name="StoriesActive" xml:space="preserve"><value>Activo</value></data>
+  <data name="StoriesExpired" xml:space="preserve"><value>Caducado</value></data>
+  <data name="StoriesUnknownExpiry" xml:space="preserve"><value>Caducidad desconocida</value></data>
+  <data name="StoriesNoCaption" xml:space="preserve"><value>Sin título</value></data>
+  <data name="StoriesUnknownAuthor" xml:space="preserve"><value>Autor desconocido</value></data>
+  <data name="StoriesChooseFolder.Content" xml:space="preserve"><value>Explorar…</value></data>
+  <data name="StoriesDirectory.Header" xml:space="preserve"><value>Carpeta de historias</value></data>
+  <data name="StoriesClearArchive.Text" xml:space="preserve"><value>Borrar todas las historias</value></data>
+  <data name="StoriesClearTitle" xml:space="preserve"><value>¿Borrar todas las historias?</value></data>
+  <data name="StoriesClearConfirm" xml:space="preserve"><value>Todos los registros de historias se eliminarán de la base de datos actual. Seleccione la casilla de verificación para eliminar también los archivos correspondientes de la carpeta de historias guardadas.</value></data>
+  <data name="StoriesClearIncludeFiles" xml:space="preserve"><value>¿Incluir archivos en el disco?</value></data>
+  <data name="StoriesClearConfirmButton" xml:space="preserve"><value>Borrar</value></data>
+  <data name="StoriesCleared" xml:space="preserve"><value>Se eliminaron los registros de la historia. Los archivos se guardaban en el disco.</value></data>
+  <data name="StoriesClearedWithFiles" xml:space="preserve"><value>Se eliminaron los registros de historias y sus archivos.</value></data>
+  <data name="StoriesClearError" xml:space="preserve"><value>No se pueden borrar los registros de la historia. Consulte el registro de la aplicación para obtener más detalles.</value></data>
+  <data name="StoriesClearWithFilesError" xml:space="preserve"><value>No se puede terminar de borrar historias. Es posible que algunos archivos ya se hayan eliminado. Consulte el registro de la aplicación para obtener más detalles.</value></data>
+  <data name="StoriesCopyDirectory.AutomationProperties.Name" xml:space="preserve"><value>Copiar ruta de la carpeta de historias</value></data>
+  <data name="StoriesCopyDirectory.ToolTipService.ToolTip" xml:space="preserve"><value>Copiar ruta</value></data>
+  <data name="StoriesSaveDirectory.Content" xml:space="preserve"><value>Guardar carpeta</value></data>
+  <data name="StoriesDirectoryInvalid" xml:space="preserve"><value>Ingrese la ruta completa a la carpeta de historias.</value></data>
+  <data name="StoriesDirectoryIsFile" xml:space="preserve"><value>La ruta apunta a un archivo. Seleccione una carpeta.</value></data>
+  <data name="StoriesDirectorySaved" xml:space="preserve"><value>Carpeta de historias guardada.</value></data>
+  <data name="StoriesDirectorySaveError" xml:space="preserve"><value>No se pudo guardar la carpeta de historias. Consulte el registro de la aplicación para obtener más detalles.</value></data>
+  <data name="StoriesCancelArchive.Content" xml:space="preserve"><value>Cancelar descarga</value></data>
+  <data name="StoriesFilterDeleted.Content" xml:space="preserve"><value>Eliminado</value></data>
+  <data name="StoriesDeleted" xml:space="preserve"><value>Eliminado en Telegram</value></data>
+  <data name="StoriesSort.AutomationProperties.Name" xml:space="preserve"><value>Orden de clasificación de la historia</value></data>
+  <data name="StoriesSortDate.Content" xml:space="preserve"><value>Por fecha</value></data>
+  <data name="StoriesSortName.Content" xml:space="preserve"><value>Por nombre</value></data>
+  <data name="StoriesSortId.Content" xml:space="preserve"><value>Por ID de historia</value></data>
+  <data name="StoriesAuthorUsername.PlaceholderText" xml:space="preserve"><value>@nombredeusuario o selecciona una historia del autor a continuación</value></data>
+  <data name="StoriesDownloadAuthor.Content" xml:space="preserve"><value>Descargar cuentos del autor</value></data>
+  <data name="StoriesChooseAuthor" xml:space="preserve"><value>Seleccione una historia del autor o ingrese su @nombre de usuario.</value></data>
+  <data name="StoriesConnectFirst" xml:space="preserve"><value>Conéctate a Telegram para descargar historias.</value></data>
+  <data name="StoriesSyncResult" xml:space="preserve"><value>Historias procesadas: {0}. Archivos descargados: {1}. Errores: {2}.</value></data>
+  <data name="StoriesSyncCancelled" xml:space="preserve"><value>Descarga cancelada. Se conservaron los archivos completos.</value></data>
+  <data name="StoriesSyncError" xml:space="preserve"><value>No se pueden descargar historias. Consulte el registro de la aplicación para obtener más detalles.</value></data>
+  <data name="StoriesOpenMedia.Content" xml:space="preserve"><value>Abrir archivo</value></data>
+  <data name="StoriesMissingMedia" xml:space="preserve"><value>Archivo no encontrado en la carpeta de historias seleccionadas.</value></data>
+  <data name="StoriesMediaError" xml:space="preserve"><value>No se pudo abrir el archivo multimedia.</value></data>
+  <data name="StoriesPhoto.AutomationProperties.Name" xml:space="preserve"><value>Foto de la historia</value></data>
+  <data name="StoriesUnsupportedMedia" xml:space="preserve"><value>El archivo se guardó en la carpeta. No se puede obtener una vista previa de este formato.</value></data>
+  <data name="FilterRegistryRules.Text" xml:space="preserve"><value>Descargar reglas</value></data>
+  <data name="FilterRegistryDetails.Text" xml:space="preserve"><value>Detalles de la regla</value></data>
+  <data name="FilterRegistrySelect.Text" xml:space="preserve"><value>Seleccione una regla de la lista</value></data>
+  <data name="FilterRegistryType.Text" xml:space="preserve"><value>Tipo de regla</value></data>
+  <data name="FilterRegistryCondition.Text" xml:space="preserve"><value>Condición</value></data>
+  <data name="FilterRegistryState.Text" xml:space="preserve"><value>Estado</value></data>
+  <data name="FilterRegistryEmpty.Text" xml:space="preserve"><value>No hay reglas para mostrar</value></data>
+  <data name="FilterRegistryPrivate.Text" xml:space="preserve"><value>Las reglas están ocultas por la configuración de privacidad</value></data>
+  <data name="FilterRegistryCount" xml:space="preserve"><value>Reglas: {0} · Habilitadas: {1}</value></data>
+  <data name="FilterRegistryEnabled" xml:space="preserve"><value>Habilitado</value></data>
+  <data name="FilterRegistryDisabled" xml:space="preserve"><value>Discapacitado</value></data>
+  <data name="FilterRegistryMin" xml:space="preserve"><value>Al menos {0}</value></data>
+  <data name="FilterRegistryMax" xml:space="preserve"><value>Hasta {0}</value></data>
+  <data name="FilterRegistryNoCondition" xml:space="preserve"><value>—</value></data>
+  <data name="FilterRegistryTypeNone" xml:space="preserve"><value>Tipo no establecido</value></data>
+  <data name="FilterRegistryTypeSingleName" xml:space="preserve"><value>Máscara de nombre de archivo</value></data>
+  <data name="FilterRegistryTypeSingleExtension" xml:space="preserve"><value>Máscara de extensión</value></data>
+  <data name="FilterRegistryTypeMultiName" xml:space="preserve"><value>Máscaras de nombre de archivo</value></data>
+  <data name="FilterRegistryTypeMultiExtension" xml:space="preserve"><value>Máscaras de extensión</value></data>
+  <data name="FilterRegistryTypeMinSize" xml:space="preserve"><value>Tamaño mínimo</value></data>
+  <data name="FilterRegistryTypeMaxSize" xml:space="preserve"><value>Tamaño máximo</value></data>
+  <data name="FilterRegistryUnitBytes" xml:space="preserve"><value>B</value></data>
+  <data name="FilterRegistryUnitKBytes" xml:space="preserve"><value>KB</value></data>
+  <data name="FilterRegistryUnitMBytes" xml:space="preserve"><value>MB</value></data>
+  <data name="FilterRegistryUnitGBytes" xml:space="preserve"><value>ES</value></data>
+  <data name="FilterRegistryUnitTBytes" xml:space="preserve"><value>tuberculosis</value></data>
+  <data name="FilterRegistryStandard.Text" xml:space="preserve"><value>Filtros estándar</value></data>
+  <data name="FilterRegistryAddStandardConfirm" xml:space="preserve"><value>¿Aplicar filtros estándar? El conjunto incluye fotografías, libros y texto de hasta 1 GB y un bloque de animación y GIF independiente.</value></data>
+  <data name="FilterRegistryStandardMaximum" xml:space="preserve"><value>Máximo 1GB</value></data>
+  <data name="FilterRegistryStandardPhotos" xml:space="preserve"><value>Fotos</value></data>
+  <data name="FilterRegistryStandardBooks" xml:space="preserve"><value>Libros</value></data>
+  <data name="FilterRegistryStandardText" xml:space="preserve"><value>Texto</value></data>
+  <data name="FilterRegistryStandardBlockAnimations" xml:space="preserve"><value>Bloquear animaciones y GIF</value></data>
+  <data name="FilterRegistryTypeMediaCategory" xml:space="preserve"><value>Categoría de archivo</value></data>
+  <data name="FilterRegistryTypeBlockAnimations" xml:space="preserve"><value>bloque de animacion</value></data>
+  <data name="FilterRegistryRuleBlockedExtensions" xml:space="preserve"><value>Extensiones bloqueadas (separadas por comas)</value></data>
+  <data name="FilterRegistryAnimationCondition" xml:space="preserve"><value>Animaciones y extensiones de Telegram: {0}</value></data>
+  <data name="FilterRegistryTypeAllowedExtensions" xml:space="preserve"><value>Extensiones permitidas</value></data>
+  <data name="FilterRegistryAddRule.Text" xml:space="preserve"><value>Crear filtro</value></data>
+  <data name="FilterRegistryEditRule.Text" xml:space="preserve"><value>Editar filtro</value></data>
+  <data name="FilterRegistryDeleteRule.Text" xml:space="preserve"><value>Eliminar filtro</value></data>
+  <data name="FilterRegistryRuleMaskError" xml:space="preserve"><value>Introduzca una condición de hasta 128 caracteres.</value></data>
+  <data name="FilterRegistryTypeCustom" xml:space="preserve"><value>Filtro personalizado</value></data>
+  <data name="FilterRegistryRuleName" xml:space="preserve"><value>Nombre del filtro</value></data>
+  <data name="FilterRegistryRuleExtensions" xml:space="preserve"><value>Extensiones permitidas (separadas por comas)</value></data>
+  <data name="FilterRegistryRuleMaxSize" xml:space="preserve"><value>Tamaño máximo (dejar en blanco para no tener límite)</value></data>
+  <data name="FilterRegistryRuleSizeUnit" xml:space="preserve"><value>Unidad de tamaño</value></data>
+  <data name="FilterRegistryRuleEnabled" xml:space="preserve"><value>Filtro habilitado</value></data>
+  <data name="FilterRegistryDeleteConfirm" xml:space="preserve"><value>¿Eliminar el filtro “{0}”?</value></data>
+  <data name="FilterRegistryRuleNameError" xml:space="preserve"><value>Introduzca un nombre de hasta 128 caracteres.</value></data>
+  <data name="FilterRegistryRuleExtensionsError" xml:space="preserve"><value>Ingrese extensiones sin comodines, como .jpg, .pdf. La lista puede contener hasta 128 caracteres.</value></data>
+  <data name="FilterRegistryRuleSizeError" xml:space="preserve"><value>Ingrese un número entero dentro del rango para la unidad seleccionada o deje el campo en blanco.</value></data>
+  <data name="FilterRegistryRuleConditionError" xml:space="preserve"><value>Introduzca al menos una extensión o un tamaño máximo mayor que cero.</value></data>
+  <data name="FilterRegistryRuleSaveError" xml:space="preserve"><value>No se pudo guardar el filtro. Compruebe que la base de datos esté disponible y vuelva a intentarlo.</value></data>
+</root>

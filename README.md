@@ -1,6 +1,14 @@
 <h1 align="center">OpenTgResearcher</h1>
 
 <p align="center">
+  <a href="README.md">Русский</a> ·
+  <a href="README-ENG.md">English</a> ·
+  <a href="README-ZH-HANS.md">简体中文</a> ·
+  <a href="README-ZH-HANT.md">繁體中文</a> ·
+  <a href="README-ES.md">Español</a>
+</p>
+
+<p align="center">
   <strong>Ваш локальный архив Telegram</strong><br>
   Сообщения, медиафайлы и исследование чатов в одном приложении с открытым исходным кодом
 </p>
@@ -30,9 +38,9 @@
 Продукт подходит для личного архива, исследования сообществ и OSINT-анализа доступных данных Telegram. Для работы доступны графическое приложение Desktop для Windows и консольное приложение Console.
 
 <p align="center">
-  <a href="SCREENSHOTS.md"><img src="Assets/v0.8.900/OpenTgResearcherDesktop_02_Main.png" alt="Главная страница OpenTgResearcher Desktop: профиль, подключение и быстрый доступ к архиву" width="900"></a>
+  <a href="SCREENSHOTS.md"><img src="Assets/v0.8.1000/OpenTgResearcherDesktop_02_Main.png" alt="Главная страница OpenTgResearcher Desktop: профиль, подключение и быстрый доступ к архиву" width="900"></a>
 </p>
-<p align="center"><sub>Desktop 0.8.900 · Демонстрационные данные · <a href="SCREENSHOTS.md">Все скриншоты</a></sub></p>
+<p align="center"><sub>Desktop 0.8.1000 · Демонстрационные данные · <a href="SCREENSHOTS.md">Все скриншоты</a></sub></p>
 
 ## Документация
 

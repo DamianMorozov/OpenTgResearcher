@@ -67,7 +67,7 @@ public sealed partial class TgSettingsService : ObservableRecipient, ITgSettings
         try
         {
             AppThemes = [TgEnumTheme.Default, TgEnumTheme.Light, TgEnumTheme.Dark];
-            AppLanguages = [TgEnumLanguage.Default, TgEnumLanguage.English, TgEnumLanguage.Russian];
+            AppLanguages = [.. Enum.GetValues<TgEnumLanguage>()];
         }
         catch (Exception ex)
         {
@@ -696,8 +696,8 @@ public sealed partial class TgSettingsService : ObservableRecipient, ITgSettings
             var stringsFolder = await localFolder.CreateFolderAsync("Strings", CreationCollisionOption.OpenIfExists);
 
             var resourceFileName = "Resources.resw";
-            await CreateStringResourceFileIfNotExists(stringsFolder, "en-US", resourceFileName);
-            await CreateStringResourceFileIfNotExists(stringsFolder, "ru-RU", resourceFileName);
+            foreach (var language in AppLanguages.Where(language => language != TgEnumLanguage.Default))
+                await CreateStringResourceFileIfNotExists(stringsFolder, TgEnumUtils.GetLanguageAsString(language), resourceFileName);
 
             _ = await new LocalizerBuilder()
                 .AddStringResourcesFolderForLanguageDictionaries(stringsFolder.Path)

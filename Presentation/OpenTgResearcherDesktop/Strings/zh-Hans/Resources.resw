@@ -1,0 +1,2873 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppDisplayName" xml:space="preserve">
+    <value>OpenTgResearcherDesktop</value>
+  </data>
+  <data name="AppTitle" xml:space="preserve">
+    <value>OpenTgResearcher</value>
+  </data>
+	<data name="AppDescription" xml:space="preserve">
+		<value>OpenTgResearcher</value>
+  </data>
+  <data name="Shell_Main.Content" xml:space="preserve">
+    <value>主要</value>
+  </data>
+  <data name="Shell_Home.Content" xml:space="preserve">
+    <value>首页</value>
+  </data>
+  <data name="Shell_Dashboard.Content" xml:space="preserve">
+    <value>仪表板</value>
+  </data>
+  <data name="Shell_BotConnection.Content" xml:space="preserve">
+    <value>机器人连接</value>
+  </data>
+  <data name="Shell_ClientConnection.Content" xml:space="preserve">
+    <value>客户端连接</value>
+  </data>
+  <data name="Shell_ContactDetails.Content" xml:space="preserve">
+    <value>编辑联系人</value>
+  </data>
+  <data name="Shell_UsersAndContacts.Content" xml:space="preserve">
+    <value>用户和联系人</value>
+  </data>
+  <data name="Shell_SavedMessages.Content" xml:space="preserve">
+    <value>已保存的消息</value>
+  </data>
+  <data name="Shell_UserDetails.Content" xml:space="preserve">
+    <value>编辑用户</value>
+  </data>
+  <data name="Shell_Filters.Content" xml:space="preserve">
+    <value>过滤器</value>
+  </data>
+  <data name="Shell_Proxies.Content" xml:space="preserve">
+    <value>代理</value>
+  </data>
+  <data name="Shell_Sources.Content" xml:space="preserve">
+    <value>来源</value>
+  </data>
+  <data name="Shell_Storage.Content" xml:space="preserve">
+    <value>存储</value>
+  </data>
+  <data name="Shell_Stories.Content" xml:space="preserve">
+    <value>故事</value>
+  </data>
+  <data name="Shell_Chats.Content" xml:space="preserve">
+    <value>聊天记录</value>
+  </data>
+  <data name="Shell_Update.Content" xml:space="preserve">
+    <value>节目</value>
+  </data>
+  <data name="Shell_Bots.Content" xml:space="preserve">
+    <value>机器人</value>
+  </data>
+  <data name="Shell_License.Content" xml:space="preserve">
+    <value>许可证</value>
+  </data>
+  <data name="Shell_ErrorsLogs.Content" xml:space="preserve">
+    <value>错误日志</value>
+  </data>
+  <data name="Shell_Logs.Content" xml:space="preserve">
+    <value>日志</value>
+  </data>
+  <data name="Shell_Equipment.Content" xml:space="preserve">
+    <value>设备</value>
+  </data>
+  <data name="WebView_Loading.Text" xml:space="preserve">
+    <value>正在加载...</value>
+  </data>
+  <data name="WebView_FailedMessage.Text" xml:space="preserve">
+    <value>页面加载失败。检查连接并重新加载。</value>
+  </data>
+  <data name="BrowserBackButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>浏览器返回</value>
+  </data>
+  <data name="BrowserBackButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>浏览器返回</value>
+  </data>
+  <data name="BrowserForwardButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>浏览器转发</value>
+  </data>
+  <data name="BrowserForwardButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>浏览器转发</value>
+  </data>
+  <data name="WebView_Reload.Content" xml:space="preserve">
+    <value>重新加载</value>
+  </data>
+  <data name="ReloadButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>重新加载</value>
+  </data>
+  <data name="ReloadButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>重新加载</value>
+  </data>
+  <data name="OpenInBrowserButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>在浏览器中打开</value>
+  </data>
+  <data name="OpenInBrowserButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>在浏览器中打开</value>
+  </data>
+  <data name="Shell_WebView.Content" xml:space="preserve">
+    <value>网页视图</value>
+  </data>
+  <data name="ListDetails_NoSelection.Text" xml:space="preserve">
+    <value>从列表中选择一个项目。</value>
+  </data>
+  <data name="Shell_ListDetails.Content" xml:space="preserve">
+    <value>列表详情</value>
+  </data>
+  <data name="Shell_ContentGrid.Content" xml:space="preserve">
+    <value>内容网格</value>
+  </data>
+  <data name="Shell_DataGrid.Content" xml:space="preserve">
+    <value>数据网格</value>
+  </data>
+  <data name="Settings_Personalization.Text" xml:space="preserve">
+    <value>个性化</value>
+  </data>
+  <data name="Settings_Theme.Text" xml:space="preserve">
+    <value>主题</value>
+  </data>
+  <data name="Settings_Theme_Light.Content" xml:space="preserve">
+    <value>光</value>
+  </data>
+  <data name="SettingsThemeLight" xml:space="preserve">
+    <value>光</value>
+  </data>
+  <data name="Settings_Theme_Dark.Content" xml:space="preserve">
+    <value>黑暗</value>
+  </data>
+  <data name="SettingsThemeDark" xml:space="preserve">
+    <value>黑暗</value>
+  </data>
+  <data name="Settings_Theme_Default.Content" xml:space="preserve">
+    <value>默认</value>
+  </data>
+  <data name="SettingsThemeDefault" xml:space="preserve">
+    <value>默认</value>
+  </data>
+  <data name="ExpanderAbout.Header" xml:space="preserve">
+    <value>OpenTgResearcher — 用于分析 Telegram 聊天并下载其内容的工具</value>
+  </data>
+  <data name="ExpanderLicense.Header" xml:space="preserve">
+    <value>许可证</value>
+  </data>
+  <data name="ExpanderUpdate.Header" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="SettingsPage_GitHub_Link.Content" xml:space="preserve">
+    <value>GitHub 存储库</value>
+  </data>
+  <data name="SettingsPage_GitHub_Link.Tag" xml:space="preserve">
+    <value>https://github.com/DamianMorozov/OpenTgResearcher/</value>
+  </data>
+  <data name="SettingsPage_GitHub_IssueTemplate.Content" xml:space="preserve">
+    <value>问题模板</value>
+  </data>
+  <data name="SettingsPage_GitHub_IssueTemplate.Tag" xml:space="preserve">
+    <value>https://github.com/DamianMorozov/OpenTgResearcher/issues</value>
+  </data>
+  <data name="SettingsPage_GitHub_ReportBug.Content" xml:space="preserve">
+    <value>报告错误</value>
+  </data>
+  <data name="SettingsPage_GitHub_ReportBug.Tag" xml:space="preserve">
+    <value>https://github.com/DamianMorozov/OpenTgResearcher/issues</value>
+  </data>
+  <data name="SettingsPage_GitHub_Discussions.Content" xml:space="preserve">
+    <value>讨论</value>
+  </data>
+  <data name="SettingsPage_GitHub_Discussions.Tag" xml:space="preserve">
+    <value>https://github.com/DamianMorozov/OpenTgResearcher/discussions</value>
+  </data>
+  <data name="SettingsPage_GitHub_Ideas.Content" xml:space="preserve">
+    <value>想法</value>
+  </data>
+  <data name="SettingsPage_GitHub_Ideas.Tag" xml:space="preserve">
+    <value>https://github.com/DamianMorozov/OpenTgResearcher/discussions/categories/ideas</value>
+  </data>
+  <data name="SettingsPage_GitHub_OpenTgResearcher.Content" xml:space="preserve">
+    <value>OpenTgResearcher</value>
+  </data>
+  <data name="SettingsPage_GitHub_OpenTgResearcher.Tag" xml:space="preserve">
+    <value>https://t.me/OpenTgResearcher</value>
+  </data>
+  <data name="ClientPage_MyTelegram.Content" xml:space="preserve">
+    <value>my.telegram.org</value>
+  </data>
+  <data name="ClientPage_MyTelegram.Tag" xml:space="preserve">
+    <value>“https://my.telegram.org/auth?to=apps"</value>
+  </data>
+  <data name="SettingsPage_OfficialSite_OpenTgResearcher.Content" xml:space="preserve">
+    <value>github.com</value>
+  </data>
+  <data name="SettingsPage_OfficialSite_OpenTgResearcher.Tag" xml:space="preserve">
+    <value>“https://github.com/DamianMorozov/OpenTgResearcher"</value>
+  </data>
+  <data name="SettingsPage_Releases_Latest.Content" xml:space="preserve">
+    <value>发布</value>
+  </data>
+  <data name="SettingsPage_Releases_Latest.Tag" xml:space="preserve">
+    <value>“https://github.com/DamianMorozov/OpenTgResearcher/releases"</value>
+  </data>
+  <data name="SettingsPage_DownloadStatistics.Content" xml:space="preserve">
+    <value>下载统计数据</value>
+  </data>
+  <data name="SettingsPage_DownloadStatistics.Tag" xml:space="preserve">
+    <value>“https://github.com/DamianMorozov/OpenTgResearcher/blob/main/RELEASES.md"</value>
+  </data>
+  <data name="SettingsPage_GitHub_DockerConsole.Content" xml:space="preserve">
+    <value>Docker镜像</value>
+  </data>
+  <data name="SettingsPage_GitHub_DockerConsole.Tag" xml:space="preserve">
+    <value>“https://hub.docker.com/repository/docker/damianmorozov/opentgresearcher-console"</value>
+  </data>
+  <data name="SettingsPage_GitHub_InstallRequirementsNet8.Content" xml:space="preserve">
+    <value>下载.NET 8.0</value>
+  </data>
+  <data name="SettingsPage_GitHub_InstallRequirementsNet8.Tag" xml:space="preserve">
+    <value>“https://dotnet.microsoft.com/en-us/download/dotnet/8.0"</value>
+  </data>
+  <data name="SettingsPage_GitHub_InstallRequirementsNet10.Content" xml:space="preserve">
+    <value>下载.NET 10.0</value>
+  </data>
+  <data name="SettingsPage_GitHub_InstallRequirementsNet10.Tag" xml:space="preserve">
+    <value>“https://dotnet.microsoft.com/en-us/download/dotnet/10.0"</value>
+  </data>
+  <data name="SettingsPage_GitHub_InstallRequirementsRegisterTelegram.Content" xml:space="preserve">
+    <value>注册 Telegram 应用程序（打开网站）</value>
+  </data>
+  <data name="SettingsPage_GitHub_InstallRequirementsRegisterTelegram.Tag" xml:space="preserve">
+    <value>“https://my.telegram.org/apps"</value>
+  </data>
+  <data name="SettingsPage_GitHub_ProjectSupportGitHubStar.Content" xml:space="preserve">
+    <value>GitHub 之星</value>
+  </data>
+  <data name="SettingsPage_GitHub_ProjectSupportGitHubStar.Tag" xml:space="preserve">
+    <value>“https://github.com/DamianMorozov/OpenTgResearcher"</value>
+  </data>
+  <data name="AppNotificationSamplePayload" xml:space="preserve">
+    <value>&lt;toast launch="action=ToastClick"&gt;
+  &lt;visual&gt;
+    &lt;binding template="ToastGeneric"&gt;
+      &lt;text&gt;OpenTgResearcher 已启动&lt;/text&gt;
+      &lt;text&gt;&lt;/text&gt;
+      &lt;image placement="appLogoOverride" hint-crop="circle" src="{0}Assets/applicationIcon.ico"/&gt;
+    &lt;/binding&gt;
+  &lt;/visual&gt;
+  &lt;actions&gt;
+    &lt;action content="设置" arguments="action=Settings"/&gt;
+  &lt;/actions&gt;
+&lt;/toast&gt;</value>
+  </data>
+  <data name="ActionResetToDefault.Text" xml:space="preserve">
+    <value>重置为默认值</value>
+  </data>
+  <data name="ActionResetChatSettings.Text" xml:space="preserve">
+    <value>重置设置</value>
+  </data>
+  <data name="ActionOpenNetworkActivity.Text" xml:space="preserve">
+    <value>网络活动</value>
+  </data>
+  <data name="ActionSave.Text" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="ActionLoad.Text" xml:space="preserve">
+    <value>负载</value>
+  </data>
+  <data name="ActionLoadFromStorage.Text" xml:space="preserve">
+    <value>装载存储</value>
+  </data>
+  <data name="ActionUpdateFromFile.Text" xml:space="preserve">
+    <value>从文件更新</value>
+  </data>
+  <data name="ActionLogsLoading.Text" xml:space="preserve">
+    <value>日志加载</value>
+  </data>
+  <data name="ActionDeleteFile.Content" xml:space="preserve">
+    <value>删除文件</value>
+  </data>
+  <data name="ActionCopy.Content" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="ActionAddRecordToStorage.Text" xml:space="preserve">
+    <value>添加记录</value>
+  </data>
+  <data name="ActionCreate.Text" xml:space="preserve">
+    <value>创建</value>
+  </data>
+  <data name="ActionCreateDefault.Text" xml:space="preserve">
+    <value>创建默认值</value>
+  </data>
+  <data name="ActionClear.Text" xml:space="preserve">
+    <value>清除</value>
+  </data>
+  <data name="ActionClearView.Text" xml:space="preserve">
+    <value>清晰观看</value>
+  </data>
+  <data name="ActionDelete.Text" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="ActionDeleteAll.Text" xml:space="preserve">
+    <value>全部删除</value>
+  </data>
+  <data name="ActionSearch.Text" xml:space="preserve">
+    <value>搜索</value>
+  </data>
+  <data name="ActionOpen.Text" xml:space="preserve">
+    <value>打开</value>
+  </data>
+  <data name="ActionOpenOrEdit.Text" xml:space="preserve">
+    <value>打开/编辑</value>
+  </data>
+  <data name="ActionUpdateReleaseApp.Text" xml:space="preserve">
+    <value>检查更新</value>
+  </data>
+  <data name="ActionUpdatePreviewApp.Text" xml:space="preserve">
+    <value>检查预览版</value>
+  </data>
+  <data name="ActionLicenseClear.Text" xml:space="preserve">
+    <value>清除当前许可证</value>
+  </data>
+  <data name="ActionLicenseCheck.Text" xml:space="preserve">
+    <value>检查当前许可证</value>
+  </data>
+  <data name="ActionLicenseCheckMsg" xml:space="preserve">
+    <value>检查当前许可证</value>
+  </data>
+  <data name="ActionLicenseRequestCommunity.Text" xml:space="preserve">
+    <value>申请社区许可证</value>
+  </data>
+  <data name="ActionLicenseRequestCommunityMsg" xml:space="preserve">
+    <value>申请社区许可证</value>
+  </data>
+  <data name="ActionLicenseBuy.Text" xml:space="preserve">
+    <value>购买许可证</value>
+  </data>
+  <data name="ActionLicenseBuyMsg" xml:space="preserve">
+    <value>购买许可证</value>
+  </data>
+  <data name="ActionContinue.Text" xml:space="preserve">
+    <value>继续</value>
+  </data>
+  <data name="ActionUpdatePage.Text" xml:space="preserve">
+    <value>更新页面</value>
+  </data>
+  <data name="ActionStorageSetup.Text" xml:space="preserve">
+    <value>存储设置</value>
+  </data>
+  <data name="ActionStorageCreateBackup.Text" xml:space="preserve">
+    <value>备份存储</value>
+  </data>
+  <data name="AskActionStorageBackup" xml:space="preserve">
+    <value>备份存储？</value>
+  </data>
+  <data name="ActionStorageCreateBackupFile" xml:space="preserve">
+    <value>备份文件</value>
+  </data>
+  <data name="ActionStorageCreateBackupSuccess" xml:space="preserve">
+    <value>备份存储成功</value>
+  </data>
+  <data name="ActionStorageCreateBackupFailed" xml:space="preserve">
+    <value>备份因错误而失败</value>
+  </data>
+  <data name="ActionStorageResetAutoUpdateSuccess" xml:space="preserve">
+    <value>重置自动更新字段成功</value>
+  </data>
+  <data name="ActionStorageResetAutoUpdateFailed" xml:space="preserve">
+    <value>重置自动更新字段失败并出现错误</value>
+  </data>
+  <data name="ActionStorageShrink.Text" xml:space="preserve">
+    <value>收缩存储</value>
+  </data>
+  <data name="AskActionStorageShrink" xml:space="preserve">
+    <value>缩小存储空间？</value>
+  </data>
+  <data name="ActionStorageClear.Text" xml:space="preserve">
+    <value>清除存储</value>
+  </data>
+  <data name="AskActionStorageClear" xml:space="preserve">
+    <value>清除存储？</value>
+  </data>
+  <data name="ActionStorageResetAutoUpdate.Text" xml:space="preserve">
+    <value>重置自动更新字段</value>
+  </data>
+  <data name="AskActionStorageResetAutoUpdate" xml:space="preserve">
+    <value>重置自动更新字段？</value>
+  </data>
+  <data name="ActionStorageAdvancedSettings.Text" xml:space="preserve">
+    <value>存储高级设置</value>
+  </data>
+  <data name="ActionStorageClearing.Text" xml:space="preserve">
+    <value>存储清理</value>
+  </data>
+  <data name="ActionLoadMessages.Content" xml:space="preserve">
+    <value>加载消息</value>
+  </data>
+  <data name="ExpanderGitHub.Header" xml:space="preserve">
+    <value>GitHub 社区</value>
+  </data>
+  <data name="ExpanderOfficialSite.Header" xml:space="preserve">
+    <value>官方网站</value>
+  </data>
+  <data name="TextOfficialWebsiteGlobal.Text" xml:space="preserve">
+    <value>官方网站（全球版）</value>
+  </data>
+  <data name="TextOfficialWebsiteRu.Text" xml:space="preserve">
+    <value>官方网站（俄语版）</value>
+  </data>
+  <data name="ExpanderDownload.Header" xml:space="preserve">
+    <value>下载</value>
+  </data>
+  <data name="ExpanderUserSupport.Header" xml:space="preserve">
+    <value>用户支持</value>
+  </data>
+  <data name="ExpanderProjectSupport.Header" xml:space="preserve">
+    <value>项目支持</value>
+  </data>
+  <data name="ExpanderDocker.Header" xml:space="preserve">
+    <value>码头工人</value>
+  </data>
+  <data name="ExpanderInstallRequirements.Header" xml:space="preserve">
+    <value>安装要求</value>
+  </data>
+  <data name="ExpanderBugBounty.Header" xml:space="preserve">
+    <value>错误赏金计划</value>
+  </data>
+  <data name="SettingsPage_GitHub_InstallRequirementsSaveValues.Text" xml:space="preserve">
+    <value>按应用程序配置部分保存字段的值：`App api_id` / `App api_hash`</value>
+  </data>
+  <data name="SettingName.Text" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="SettingInStorage.Text" xml:space="preserve">
+    <value>存储中的设置</value>
+  </data>
+  <data name="SettingWithoutSaving.Text" xml:space="preserve">
+    <value>设置不保存</value>
+  </data>
+  <data name="SettingCheck.Text" xml:space="preserve">
+    <value>检查</value>
+  </data>
+  <data name="SettingValue.Text" xml:space="preserve">
+    <value>价值</value>
+  </data>
+  <data name="SettingEfStorage.Text" xml:space="preserve">
+    <value>EF存储</value>
+  </data>
+  <data name="SettingStorage.Text" xml:space="preserve">
+    <value>存储</value>
+  </data>
+  <data name="SettingTgSession.Text" xml:space="preserve">
+    <value>TG会议</value>
+  </data>
+  <data name="SettingSession.Text" xml:space="preserve">
+    <value>会议</value>
+  </data>
+  <data name="ExpanderSettingApp.Header" xml:space="preserve">
+    <value>应用程序</value>
+  </data>
+  <data name="ExpanderSettingInStorage.Header" xml:space="preserve">
+    <value>存储中的设置</value>
+  </data>
+  <data name="ExpanderDataInStorage.Header" xml:space="preserve">
+    <value>存储中的数据</value>
+  </data>
+  <data name="ExpanderStorageSetup.Header" xml:space="preserve">
+    <value>存储设置</value>
+  </data>
+  <data name="ExpanderStorageAdvancedSettings.Header" xml:space="preserve">
+    <value>存储高级设置</value>
+  </data>
+  <data name="ExpanderStorageClearing.Header" xml:space="preserve">
+    <value>存储清理</value>
+  </data>
+  <data name="ExpanderSettingWithoutSaving.Header" xml:space="preserve">
+    <value>设置不保存</value>
+  </data>
+  <data name="ExpanderContent.Header" xml:space="preserve">
+    <value>内容</value>
+  </data>
+  <data name="ExpanderContentStatistics.Header" xml:space="preserve">
+    <value>内容统计</value>
+  </data>
+  <data name="ExpanderDownloading.Header" xml:space="preserve">
+    <value>正在下载</value>
+  </data>
+  <data name="ExpanderChatParticipants.Header" xml:space="preserve">
+    <value>聊天参与者</value>
+  </data>
+  <data name="ExpanderChatStatistics.Header" xml:space="preserve">
+    <value>聊天统计</value>
+  </data>
+  <data name="ExpanderComments.Header" xml:space="preserve">
+    <value>评论</value>
+  </data>
+  <data name="ExpanderChats.Header" xml:space="preserve">
+    <value>聊天记录</value>
+  </data>
+  <data name="ExpanderMessages.Header" xml:space="preserve">
+    <value>留言</value>
+  </data>
+  <data name="ExpanderExtra.Header" xml:space="preserve">
+    <value>额外</value>
+  </data>
+  <data name="SettingAppFiles.Header" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="SettingReadOnly.Header" xml:space="preserve">
+    <value>只读设置</value>
+  </data>
+  <data name="SettingRecording.Header" xml:space="preserve">
+    <value>公司简介</value>
+  </data>
+  <data name="ExpanderActions.Header" xml:space="preserve">
+    <value>行动</value>
+  </data>
+  <data name="ExpanderChatDetails.Header" xml:space="preserve">
+    <value>聊天详情</value>
+  </data>
+  <data name="SettingAppTheme.Text" xml:space="preserve">
+    <value>主题</value>
+  </data>
+  <data name="SettingAppThemeTooltip" xml:space="preserve">
+    <value>选择应用程序的主题。</value>
+  </data>
+  <data name="SettingAppLanguage.Text" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="SettingAppLanguageTooltip" xml:space="preserve">
+    <value>选择应用程序的语言。</value>
+  </data>
+  <data name="SettingDirectory.Text" xml:space="preserve">
+    <value>目录</value>
+  </data>
+  <data name="SettingAppDirectory.Text" xml:space="preserve">
+    <value>应用程序目录</value>
+  </data>
+  <data name="SettingLogDirectory.Text" xml:space="preserve">
+    <value>日志目录</value>
+  </data>
+  <data name="SettingUserDirectory.Text" xml:space="preserve">
+    <value>用户目录</value>
+  </data>
+  <data name="SettingFile.Text" xml:space="preserve">
+    <value>设置文件</value>
+  </data>
+  <data name="AskSettingsDefault" xml:space="preserve">
+    <value>将设置重置为默认值？</value>
+  </data>
+  <data name="AskSettingsSave" xml:space="preserve">
+    <value>保存设置？</value>
+  </data>
+  <data name="AskSettingsLoad" xml:space="preserve">
+    <value>加载设置？</value>
+  </data>
+  <data name="AskSettingsClear" xml:space="preserve">
+    <value>清除设置吗？</value>
+  </data>
+  <data name="AskSettingsDelete" xml:space="preserve">
+    <value>删除设置？</value>
+  </data>
+  <data name="AskDeleteFile" xml:space="preserve">
+    <value>删除文件？</value>
+  </data>
+  <data name="AskClientConnect" xml:space="preserve">
+    <value>连接客户端？</value>
+  </data>
+  <data name="AskClientDisconnect" xml:space="preserve">
+    <value>断开客户端连接？</value>
+  </data>
+  <data name="AskDataClear" xml:space="preserve">
+    <value>清除数据？</value>
+  </data>
+  <data name="AskDefaultSettings" xml:space="preserve">
+    <value>重置为默认设置？</value>
+  </data>
+  <data name="AskLoading" xml:space="preserve">
+    <value>加载数据？</value>
+  </data>
+  <data name="AskAddRecord" xml:space="preserve">
+    <value>添加记录？</value>
+  </data>
+  <data name="AskUpdateOnline" xml:space="preserve">
+    <value>在线更新？</value>
+  </data>
+  <data name="AskCreateDefault" xml:space="preserve">
+    <value>创建默认值？</value>
+  </data>
+  <data name="AskDeleteAll" xml:space="preserve">
+    <value>全部删除？</value>
+  </data>
+  <data name="AskDeleteAllRecords" xml:space="preserve">
+    <value>删除所有记录？</value>
+  </data>
+  <data name="AskDelete" xml:space="preserve">
+    <value>删除？</value>
+  </data>
+  <data name="AskDeleteRecord" xml:space="preserve">
+    <value>删除记录？</value>
+  </data>
+  <data name="AskOpen" xml:space="preserve">
+    <value>打开？</value>
+  </data>
+  <data name="AskOpenOrEdit" xml:space="preserve">
+    <value>打开/编辑？</value>
+  </data>
+  <data name="AskStartMonitoring" xml:space="preserve">
+    <value>开始监控？</value>
+  </data>
+  <data name="AskStopMonitoring" xml:space="preserve">
+    <value>停止监控？</value>
+  </data>
+  <data name="AskUpdateChatDetails" xml:space="preserve">
+    <value>更新聊天详细信息？</value>
+  </data>
+  <data name="AskStopLoading" xml:space="preserve">
+    <value>停止加载？</value>
+  </data>
+  <data name="AskRestartApp" xml:space="preserve">
+    <value>重新启动应用程序？</value>
+  </data>
+  <data name="AskUpdateReleaseApp" xml:space="preserve">
+    <value>检查应用程序的发布更新？</value>
+  </data>
+  <data name="AskUpdatePreviewApp" xml:space="preserve">
+    <value>检查应用程序的预览更新？</value>
+  </data>
+  <data name="AskGetParticipants" xml:space="preserve">
+    <value>获得参与者？</value>
+  </data>
+  <data name="AskGetParticipantsFromMessages" xml:space="preserve">
+    <value>从消息中获取聊天参与者？</value>
+  </data>
+  <data name="AskClearParticipants" xml:space="preserve">
+    <value>清晰的参与者视图？</value>
+  </data>
+  <data name="AssertionRestartApp" xml:space="preserve">
+    <value>重新启动应用程序。</value>
+  </data>
+  <data name="RecordNotSelected" xml:space="preserve">
+    <value>要继续，您必须选择一个条目</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="YesButton" xml:space="preserve">
+    <value>是的</value>
+  </data>
+  <data name="NoButton" xml:space="preserve">
+    <value>否</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="OkButton" xml:space="preserve">
+    <value>好的</value>
+  </data>
+  <data name="ClientConnect.Text" xml:space="preserve">
+    <value>连接电报</value>
+  </data>
+  <data name="ButtonConnect.Content" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="ButtonDisconnect.Content" xml:space="preserve">
+    <value>断开连接</value>
+  </data>
+  <data name="ClientDisconnect.Text" xml:space="preserve">
+    <value>断开电报</value>
+  </data>
+  <data name="MenuClientIsQuery" xml:space="preserve">
+    <value>客户端请求数据</value>
+  </data>
+  <data name="AppVersion" xml:space="preserve">
+    <value>应用程序版本</value>
+  </data>
+  <data name="ClientTgSession.Content" xml:space="preserve">
+    <value>TG会议</value>
+  </data>
+  <data name="ClientApiHash.Text" xml:space="preserve">
+    <value>API 哈希值</value>
+  </data>
+  <data name="ClientApiId.Text" xml:space="preserve">
+    <value>API ID</value>
+  </data>
+  <data name="ClientPhoneNumber.Text" xml:space="preserve">
+    <value>电话号码</value>
+  </data>
+  <data name="ClientProxy.Text" xml:space="preserve">
+    <value>代理</value>
+  </data>
+  <data name="ClientPassword.Text" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="ClientVerificationCode.Text" xml:space="preserve">
+    <value>验证码</value>
+  </data>
+  <data name="ClientLoginCode.Text" xml:space="preserve">
+    <value>登录码</value>
+  </data>
+  <data name="ClientFirstName.Text" xml:space="preserve">
+    <value>名字</value>
+  </data>
+  <data name="ClientLastName.Text" xml:space="preserve">
+    <value>姓氏</value>
+  </data>
+  <data name="ClientServerMessage.Text" xml:space="preserve">
+    <value>服务器消息</value>
+  </data>
+  <data name="ClientSettingsAreNotValid" xml:space="preserve">
+    <value>客户端设置无效</value>
+  </data>
+  <data name="ClientIsConnected" xml:space="preserve">
+    <value>客户端已连接</value>
+  </data>
+  <data name="ClientIsDisconnected" xml:space="preserve">
+    <value>客户端已断开连接</value>
+  </data>
+  <data name="ClientEnterLoginCode" xml:space="preserve">
+    <value>输入 Telegram 消息中的登录代码</value>
+  </data>
+  <data name="ClientEnterPassword" xml:space="preserve">
+    <value>输入登录密码</value>
+  </data>
+  <data name="ClientFloodWait" xml:space="preserve">
+    <value>防洪已启动，严阵以待</value>
+  </data>
+  <data name="ClientConnectionState.Text" xml:space="preserve">
+    <value>连接状态</value>
+  </data>
+  <data name="ClientConnectionDt.Text" xml:space="preserve">
+    <value>连接日期时间</value>
+  </data>
+  <data name="ClientDataRequest.Text" xml:space="preserve">
+    <value>数据请求</value>
+  </data>
+  <data name="ClientConnectionException.Text" xml:space="preserve">
+    <value>连接异常</value>
+  </data>
+  <data name="ClientUserName.Text" xml:space="preserve">
+    <value>用户名</value>
+  </data>
+  <data name="ClientMtProxyUrl.Text" xml:space="preserve">
+    <value>MT 代理网址</value>
+  </data>
+  <data name="ClientMaxAutoReconnects.Text" xml:space="preserve">
+    <value>最大自动重新连接次数</value>
+  </data>
+  <data name="ClientFloodRetryThreshold.Text" xml:space="preserve">
+    <value>洪水重试阈值</value>
+  </data>
+  <data name="ClientPingInterval.Text" xml:space="preserve">
+    <value>Ping 间隔</value>
+  </data>
+  <data name="ClientMaxCodePwdAttempts.Text" xml:space="preserve">
+    <value>最大代码密码尝试次数</value>
+  </data>
+  <data name="ClientDataRequestEmptyResponse" xml:space="preserve">
+    <value>空</value>
+  </data>
+  <data name="LicenseNoDescription" xml:space="preserve">
+    <value>无许可证</value>
+  </data>
+  <data name="LicensePaidDescription" xml:space="preserve">
+    <value>付费许可</value>
+  </data>
+  <data name="LicenseCommunityDescription" xml:space="preserve">
+    <value>社区许可证</value>
+  </data>
+  <data name="LicenseGiftDescription" xml:space="preserve">
+    <value>赠送许可证</value>
+  </data>
+  <data name="LicensePremiumDescription" xml:space="preserve">
+    <value>高级许可证</value>
+  </data>
+  <data name="AppStorageNeedToCreate.Text" xml:space="preserve">
+    <value>需要连接存储</value>
+  </data>
+  <data name="AppOnlineNeedToConnet.Text" xml:space="preserve">
+    <value>需要连接 Telegram</value>
+  </data>
+  <data name="ProductAssignment.Text" xml:space="preserve">
+    <value>产品分配</value>
+  </data>
+  <data name="ProductAssignmentDescription.Text" xml:space="preserve">
+    <value>Telegram 开源研究与搜索工具
+- 将聊天媒体下载到本地磁盘
+- 将聊天消息保存到本地存储
+- 查看聊天参与者的详细信息
+- 查看聊天统计数据
+- 支持开源情报分析（OSINT）
+- 支持解析聊天</value>
+  </data>
+  <data name="ColumnEditTemplate.Header" xml:space="preserve">
+    <value>编辑</value>
+  </data>
+  <data name="ColumnUpdateTemplate.Header" xml:space="preserve">
+    <value>来自 TG 的更新</value>
+  </data>
+  <data name="ColumnUpdTemplate.Header" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="ColumnAutoUpdTemplate.Header" xml:space="preserve">
+    <value>自动更新</value>
+  </data>
+  <data name="ColumnDownloadTemplate.Header" xml:space="preserve">
+    <value>下载</value>
+  </data>
+  <data name="ColumnCompleteTemplate.Header" xml:space="preserve">
+    <value>完成</value>
+  </data>
+  <data name="ColumnIdTemplate.Header" xml:space="preserve">
+    <value>身份证号</value>
+  </data>
+  <data name="ColumnChangedTemplate.Header" xml:space="preserve">
+    <value>改变了</value>
+  </data>
+  <data name="ColumnUpdatedTemplate.Header" xml:space="preserve">
+    <value>已更新</value>
+  </data>
+  <data name="ColumnDateTemplate.Header" xml:space="preserve">
+    <value>日期</value>
+  </data>
+  <data name="ColumnExpireDateTemplate.Header" xml:space="preserve">
+    <value>过期</value>
+  </data>
+  <data name="ColumnUserNameTemplate.Header" xml:space="preserve">
+    <value>用户名</value>
+  </data>
+  <data name="ColumnTitleTemplate.Header" xml:space="preserve">
+    <value>标题</value>
+  </data>
+  <data name="ColumnFirstIdTemplate.Header" xml:space="preserve">
+    <value>第一个身份证件</value>
+  </data>
+  <data name="ColumnCountTemplate.Header" xml:space="preserve">
+    <value>计数</value>
+  </data>
+  <data name="ColumnRecordsCountTemplate.Header" xml:space="preserve">
+    <value>记录数</value>
+  </data>
+  <data name="ColumnProgressTemplate.Header" xml:space="preserve">
+    <value>进展</value>
+  </data>
+  <data name="ColumnParticipantsTemplate.Header" xml:space="preserve">
+    <value>参加者</value>
+  </data>
+  <data name="ColumnIsActiveTemplate.Header" xml:space="preserve">
+    <value>活跃</value>
+  </data>
+  <data name="ColumnIsAccessTemplate.Header" xml:space="preserve">
+    <value>访问</value>
+  </data>
+  <data name="ColumnIsSubscribeTemplate.Header" xml:space="preserve">
+    <value>订阅</value>
+  </data>
+  <data name="ColumnIsBotTemplate.Header" xml:space="preserve">
+    <value>机器人</value>
+  </data>
+  <data name="ColumnFirstNameTemplate.Header" xml:space="preserve">
+    <value>名字</value>
+  </data>
+  <data name="ColumnLastNameTemplate.Header" xml:space="preserve">
+    <value>姓氏</value>
+  </data>
+  <data name="ColumnPhoneTemplate.Header" xml:space="preserve">
+    <value>电话</value>
+  </data>
+  <data name="ColumnStatusTemplate.Header" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="ColumnIsEnabledTemplate.Header" xml:space="preserve">
+    <value>启用</value>
+  </data>
+  <data name="ColumnTypeTemplate.Header" xml:space="preserve">
+    <value>类型</value>
+  </data>
+  <data name="ColumnNameTemplate.Header" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="ColumnMaskTemplate.Header" xml:space="preserve">
+    <value>面膜</value>
+  </data>
+  <data name="ColumnSizeTemplate.Header" xml:space="preserve">
+    <value>尺寸</value>
+  </data>
+  <data name="ColumnTableNameTemplate.Header" xml:space="preserve">
+    <value>表名</value>
+  </data>
+  <data name="ColumnFileNameTemplate.Header" xml:space="preserve">
+    <value>文件名</value>
+  </data>
+  <data name="ColumnFileSizeTemplate.Header" xml:space="preserve">
+    <value>文件大小</value>
+  </data>
+  <data name="ColumnCaptionTemplate.Header" xml:space="preserve">
+    <value>标题</value>
+  </data>
+  <data name="ColumnHostNameTemplate.Header" xml:space="preserve">
+    <value>主机名</value>
+  </data>
+  <data name="ColumnPortTemplate.Header" xml:space="preserve">
+    <value>港口</value>
+  </data>
+  <data name="ColumnDisplayNameTemplate.Header" xml:space="preserve">
+    <value>显示名称</value>
+  </data>
+  <data name="ColumnPasswordTemplate.Header" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="ColumnBotTokenTemplate.Header" xml:space="preserve">
+    <value>机器人代币</value>
+  </data>
+  <data name="ColumnMessagesTemplate.Header" xml:space="preserve">
+    <value>留言</value>
+  </data>
+  <data name="FieldOnline.Text" xml:space="preserve">
+    <value>在线</value>
+  </data>
+  <data name="FieldNetwork.Text" xml:space="preserve">
+    <value>网络</value>
+  </data>
+  <data name="FieldSettingsFileWarning1.Text" xml:space="preserve">
+    <value>最好将存储文件和会话存放在单独的目录中！</value>
+  </data>
+  <data name="FieldSettingsFileWarning2.Text" xml:space="preserve">
+    <value>将程序更新到新版本后，应用程序目录中的文件将被安装程序自动删除！</value>
+  </data>
+  <data name="FieldSettingsFileWarning3.Text" xml:space="preserve">
+    <value>应用不同的数据库或会话会停止当前操作并自动重新启动应用程序。</value>
+  </data>
+  <data name="DataStorage.Text" xml:space="preserve">
+    <value>存储</value>
+  </data>
+  <data name="DataWaitStorageProcessing.Text" xml:space="preserve">
+    <value>等待数据从存储加载完成</value>
+  </data>
+  <data name="DataWaitOnlineProcessing.Text" xml:space="preserve">
+    <value>等待数据从 Telegram 加载完成</value>
+  </data>
+  <data name="TextBlockCount.Text" xml:space="preserve">
+    <value>计数</value>
+  </data>
+  <data name="TextBlockLoad.Text" xml:space="preserve">
+    <value>负载</value>
+  </data>
+  <data name="TextBlockLoaded" xml:space="preserve">
+    <value>已加载</value>
+  </data>
+  <data name="TextBlockSubscribed" xml:space="preserve">
+    <value>已订阅</value>
+  </data>
+  <data name="TextBlockFiltered" xml:space="preserve">
+    <value>已过滤</value>
+  </data>
+  <data name="TextBlockTotalAmount" xml:space="preserve">
+    <value>总额</value>
+  </data>
+  <data name="TextBlockFrom.Text" xml:space="preserve">
+    <value>来自</value>
+  </data>
+  <data name="TextBlockClear.Text" xml:space="preserve">
+    <value>清除</value>
+  </data>
+  <data name="TextBlockSort.Text" xml:space="preserve">
+    <value>排序</value>
+  </data>
+  <data name="TextBlockDefaultSort.Text" xml:space="preserve">
+    <value>默认排序</value>
+  </data>
+  <data name="TextBlockSave.Text" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="TextBlockUpdate.Text" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="TextBlockUpdateOnline.Text" xml:space="preserve">
+    <value>在线更新</value>
+  </data>
+  <data name="TextBlockOpenDiscussion.Text" xml:space="preserve">
+    <value>打开聊天并发表评论</value>
+  </data>
+  <data name="TextBlockUpdateChatDetails.Text" xml:space="preserve">
+    <value>更新聊天详细信息</value>
+  </data>
+  <data name="TextBlockSaveChatSettings.Text" xml:space="preserve">
+    <value>保存聊天设置</value>
+  </data>
+  <data name="TextBlockSaveProxySettings.Text" xml:space="preserve">
+    <value>保存代理设置</value>
+  </data>
+  <data name="TextBlockLoadParticipants.Text" xml:space="preserve">
+    <value>从存储加载参与者</value>
+  </data>
+  <data name="TextBlockLoadMyMessages.Text" xml:space="preserve">
+    <value>从存储库加载消息统计信息</value>
+  </data>
+  <data name="TextBlockStopParticipants.Text" xml:space="preserve">
+    <value>停止从存储下载</value>
+  </data>
+  <data name="TextBlockStopMyMessages.Text" xml:space="preserve">
+    <value>停止从存储加载统计信息</value>
+  </data>
+  <data name="TextBlockGetParticipants.Text" xml:space="preserve">
+    <value>从 TG 获取参与者</value>
+  </data>
+  <data name="TextBlockGetParticipantsFromMessages.Text" xml:space="preserve">
+    <value>从消息中获取参与者</value>
+  </data>
+  <data name="TextBlockClearParticipants.Text" xml:space="preserve">
+    <value>清晰的参与者视图</value>
+  </data>
+  <data name="TextBlockCalcChatStatistics.Text" xml:space="preserve">
+    <value>计算聊天统计数据</value>
+  </data>
+  <data name="AskCalcChatStatistics" xml:space="preserve">
+    <value>计算聊天统计数据？</value>
+  </data>
+  <data name="TextBlockCalcContentStatistics.Text" xml:space="preserve">
+    <value>计算内容统计</value>
+  </data>
+  <data name="AskCalcContentStatistics" xml:space="preserve">
+    <value>计算内容统计数据？</value>
+  </data>
+  <data name="TextBlockStopDownloading.Text" xml:space="preserve">
+    <value>停止下载</value>
+  </data>
+  <data name="TextBlockStartParseTelegram.Text" xml:space="preserve">
+    <value>开始聊天解析</value>
+  </data>
+  <data name="AskStartParseTelegram" xml:space="preserve">
+    <value>开始解析 Telegram</value>
+  </data>
+  <data name="TextBlockStopParseTelegram.Text" xml:space="preserve">
+    <value>停止聊天解析</value>
+  </data>
+  <data name="AskStopParseTelegram" xml:space="preserve">
+    <value>停止解析电报</value>
+  </data>
+  <data name="TextBlockGet.Text" xml:space="preserve">
+    <value>获取</value>
+  </data>
+  <data name="TextBlockMark.Text" xml:space="preserve">
+    <value>马克</value>
+  </data>
+  <data name="TextBlockLoadingVelopack.Text" xml:space="preserve">
+    <value>正在加载安装程序</value>
+  </data>
+  <data name="TextBlockLoadingNotifications.Text" xml:space="preserve">
+    <value>正在加载通知</value>
+  </data>
+  <data name="TextBlockLoadingHardwareResourceMonitoring.Text" xml:space="preserve">
+    <value>硬件资源监控</value>
+  </data>
+  <data name="TextBlockLoadingLogging.Text" xml:space="preserve">
+    <value>加载日志记录</value>
+  </data>
+  <data name="TextBlockLoadingSettings.Text" xml:space="preserve">
+    <value>加载设置</value>
+  </data>
+  <data name="TextBlockLoadingStorage.Text" xml:space="preserve">
+    <value>装载存储</value>
+  </data>
+  <data name="TextBlockLoadingLicense.Text" xml:space="preserve">
+    <value>正在加载许可证</value>
+  </data>
+  <data name="TextBlockLoadMore.Text" xml:space="preserve">
+    <value>加载更多</value>
+  </data>
+  <data name="TextBlockMessageDeleted.Text" xml:space="preserve">
+    <value>留言已删除</value>
+  </data>
+  <data name="TextBlockSender.Text" xml:space="preserve">
+    <value>发件人</value>
+  </data>
+  <data name="TextBlockMessage.Text" xml:space="preserve">
+    <value>留言</value>
+  </data>
+  <data name="TextBlockId.Text" xml:space="preserve">
+    <value>身份证号</value>
+  </data>
+  <data name="TextBlockCreated.Text" xml:space="preserve">
+    <value>已创建</value>
+  </data>
+  <data name="TextBlockChanged.Text" xml:space="preserve">
+    <value>改变了</value>
+  </data>
+  <data name="TextBlockDtStart.Text" xml:space="preserve">
+    <value>开始日期</value>
+  </data>
+  <data name="TextBlockDtEnd.Text" xml:space="preserve">
+    <value>结束日期</value>
+  </data>
+  <data name="TextBlockUsers.Text" xml:space="preserve">
+    <value>用户</value>
+  </data>
+  <data name="TextBlockBots.Text" xml:space="preserve">
+    <value>机器人</value>
+  </data>
+  <data name="TextBlockImages.Text" xml:space="preserve">
+    <value>图片</value>
+  </data>
+  <data name="TextBlockAudios.Text" xml:space="preserve">
+    <value>音频</value>
+  </data>
+  <data name="TextBlockVideos.Text" xml:space="preserve">
+    <value>视频</value>
+  </data>
+  <data name="TextBlockLink.Text" xml:space="preserve">
+    <value>链接</value>
+  </data>
+  <data name="TextBlockChat.Text" xml:space="preserve">
+    <value>聊天</value>
+  </data>
+  <data name="TextBlockUserName.Text" xml:space="preserve">
+    <value>用户名</value>
+  </data>
+  <data name="TextBlockName.Text" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="TextBlockCpuUsage.Text" xml:space="preserve">
+    <value>CPU使用率</value>
+  </data>
+  <data name="TextBlockCpuAppUsage.Text" xml:space="preserve">
+    <value>应用程序的 CPU 使用率</value>
+  </data>
+  <data name="TextBlockCpuTotalUsage.Text" xml:space="preserve">
+    <value>CPU总使用率</value>
+  </data>
+  <data name="TextBlockMemoryUsage.Text" xml:space="preserve">
+    <value>内存使用情况</value>
+  </data>
+  <data name="TextBlockMemoryAppUsage.Text" xml:space="preserve">
+    <value>应用程序的内存使用情况</value>
+  </data>
+  <data name="TextBlockMemoryTotalUsage.Text" xml:space="preserve">
+    <value>总内存使用量</value>
+  </data>
+  <data name="Clipboard" xml:space="preserve">
+    <value>剪贴板</value>
+  </data>
+  <data name="RpcErrorPhonePasswordFlood" xml:space="preserve">
+    <value>您尝试登录的次数过多</value>
+  </data>
+  <data name="RpcErrorPhoneCodeInvalid" xml:space="preserve">
+    <value>需要有效的 Telegram 登录代码。从您已登录的 Telegram 应用程序（例如，在您的移动设备上）复制登录代码，将其粘贴到验证代码中，然后再次单击“连接”。如果您已经输入了代码，请使用您最近收到的代码。</value>
+  </data>
+  <data name="RpcErrorPasswordHashInvalid" xml:space="preserve">
+    <value>您输入的密码（及其哈希值）无效</value>
+  </data>
+  <data name="RpcErrorFloodWait" xml:space="preserve">
+    <value>需要等待</value>
+  </data>
+  <data name="FieldUid.Text" xml:space="preserve">
+    <value>用户识别码</value>
+  </data>
+  <data name="FieldId.Text" xml:space="preserve">
+    <value>身份证号</value>
+  </data>
+  <data name="ButtonId.Content" xml:space="preserve">
+    <value>身份证号</value>
+  </data>
+  <data name="FieldDtChanged.Text" xml:space="preserve">
+    <value>改变了</value>
+  </data>
+  <data name="FieldIsAccess.Text" xml:space="preserve">
+    <value>访问</value>
+  </data>
+  <data name="FieldAccessHash.Text" xml:space="preserve">
+    <value>访问哈希</value>
+  </data>
+  <data name="FieldIsActive.Text" xml:space="preserve">
+    <value>活跃</value>
+  </data>
+  <data name="FieldIsContact.Text" xml:space="preserve">
+    <value>联系方式</value>
+  </data>
+  <data name="FieldIsDownloading.Text" xml:space="preserve">
+    <value>正在下载</value>
+  </data>
+  <data name="FieldIsBanned.Text" xml:space="preserve">
+    <value>禁止</value>
+  </data>
+  <data name="FieldIsBot.Text" xml:space="preserve">
+    <value>机器人</value>
+  </data>
+  <data name="FieldIsChannel.Text" xml:space="preserve">
+    <value>频道</value>
+  </data>
+  <data name="FieldIsGroup.Text" xml:space="preserve">
+    <value>集团</value>
+  </data>
+  <data name="FieldIsForum.Text" xml:space="preserve">
+    <value>论坛</value>
+  </data>
+  <data name="FieldUseBot.Text" xml:space="preserve">
+    <value>使用机器人</value>
+  </data>
+  <data name="FieldUseClient.Text" xml:space="preserve">
+    <value>使用客户端</value>
+  </data>
+  <data name="FieldIsAutoUpdate.Text" xml:space="preserve">
+    <value>自动更新</value>
+  </data>
+  <data name="FieldIsRestrictSavingContent.Text" xml:space="preserve">
+    <value>限制保存内容</value>
+  </data>
+  <data name="FieldFirstName.Text" xml:space="preserve">
+    <value>名字</value>
+  </data>
+  <data name="FieldLastName.Text" xml:space="preserve">
+    <value>姓氏</value>
+  </data>
+  <data name="FieldDisplayName.Text" xml:space="preserve">
+    <value>显示名称</value>
+  </data>
+  <data name="FieldUserName.Text" xml:space="preserve">
+    <value>用户名</value>
+  </data>
+  <data name="FieldUserNames.Text" xml:space="preserve">
+    <value>用户名</value>
+  </data>
+  <data name="FieldDiscussion.Text" xml:space="preserve">
+    <value>评论</value>
+  </data>
+  <data name="FieldLink.Text" xml:space="preserve">
+    <value>链接</value>
+  </data>
+  <data name="FieldPassword.Text" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="FieldPort.Text" xml:space="preserve">
+    <value>港口</value>
+  </data>
+  <data name="FieldPhoneNumber.Text" xml:space="preserve">
+    <value>电话号码</value>
+  </data>
+  <data name="FieldSecret.Text" xml:space="preserve">
+    <value>秘密</value>
+  </data>
+  <data name="FieldStatus.Text" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="FieldRestrictionReason.Text" xml:space="preserve">
+    <value>限制原因</value>
+  </data>
+  <data name="FieldLangCode.Text" xml:space="preserve">
+    <value>语言代码</value>
+  </data>
+  <data name="FieldStoriesMaxId.Text" xml:space="preserve">
+    <value>最大 ID 故事</value>
+  </data>
+  <data name="FieldTitle.Text" xml:space="preserve">
+    <value>标题</value>
+  </data>
+  <data name="FieldHostName.Text" xml:space="preserve">
+    <value>主机名</value>
+  </data>
+  <data name="FieldType.Text" xml:space="preserve">
+    <value>类型</value>
+  </data>
+  <data name="FieldAbout.Text" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="FieldDirectory.Text" xml:space="preserve">
+    <value>目录</value>
+  </data>
+  <data name="FieldFirstId.Text" xml:space="preserve">
+    <value>第一个身份证件</value>
+  </data>
+  <data name="FieldCount.Text" xml:space="preserve">
+    <value>计数</value>
+  </data>
+  <data name="FieldMessagesCount.Text" xml:space="preserve">
+    <value>消息数</value>
+  </data>
+  <data name="FieldEmptyData.Text" xml:space="preserve">
+    <value>空数据</value>
+  </data>
+  <data name="FieldMessage.Text" xml:space="preserve">
+    <value>留言</value>
+  </data>
+  <data name="FieldMedia.Text" xml:space="preserve">
+    <value>媒体</value>
+  </data>
+  <data name="FieldMediaParsingStreams.Text" xml:space="preserve">
+    <value>媒体流</value>
+  </data>
+  <data name="FieldMessageParsingStreams.Text" xml:space="preserve">
+    <value>消息流</value>
+  </data>
+  <data name="FieldActiveTasks.Text" xml:space="preserve">
+    <value>活动任务</value>
+  </data>
+  <data name="FieldProgress.Text" xml:space="preserve">
+    <value>进展</value>
+  </data>
+  <data name="FieldPercent.Text" xml:space="preserve">
+    <value>百分比</value>
+  </data>
+  <data name="FieldPercentOfChatParsing.Text" xml:space="preserve">
+    <value>聊天解析百分比</value>
+  </data>
+  <data name="FieldSize.Text" xml:space="preserve">
+    <value>尺寸</value>
+  </data>
+  <data name="FieldBotToken.Text" xml:space="preserve">
+    <value>机器人代币</value>
+  </data>
+  <data name="FieldCountThreads.Text" xml:space="preserve">
+    <value>线程数</value>
+  </data>
+  <data name="FieldIsRewriteFiles.Text" xml:space="preserve">
+    <value>覆盖文件</value>
+  </data>
+  <data name="FieldIsSaveFiles.Text" xml:space="preserve">
+    <value>保存文件</value>
+  </data>
+  <data name="FieldIsDownloadFiles.Text" xml:space="preserve">
+    <value>下载文件</value>
+  </data>
+  <data name="FieldIsSaveMessages.Text" xml:space="preserve">
+    <value>保存消息</value>
+  </data>
+  <data name="FieldIsParseMessages.Text" xml:space="preserve">
+    <value>解析消息</value>
+  </data>
+  <data name="FieldIsRewriteMessages.Text" xml:space="preserve">
+    <value>覆盖消息</value>
+  </data>
+  <data name="FieldIsJoinFileNameWithMessageId.Text" xml:space="preserve">
+    <value>将 ID 附加到文件</value>
+  </data>
+  <data name="FieldIsCreateSubdirectories.Text" xml:space="preserve">
+    <value>创建子目录（用于聊天主题）</value>
+  </data>
+  <data name="FieldIsFileNameByMessage.Text" xml:space="preserve">
+    <value>按消息命名媒体文件</value>
+  </data>
+  <data name="FieldIsDownloadThumbnail.Text" xml:space="preserve">
+    <value>下载缩略图（封面）</value>
+  </data>
+  <data name="FieldIsParseComments.Text" xml:space="preserve">
+    <value>解析评论</value>
+  </data>
+  <data name="FieldIsSubscribe.Text" xml:space="preserve">
+    <value>订阅</value>
+  </data>
+  <data name="FieldFilterBySubscribe.Text" xml:space="preserve">
+    <value>按订阅过滤</value>
+  </data>
+  <data name="FieldFilterById.Text" xml:space="preserve">
+    <value>按 ID 过滤</value>
+  </data>
+  <data name="FieldFilterByName.Text" xml:space="preserve">
+    <value>按名称过滤</value>
+  </data>
+  <data name="FieldFilterByUserName.Text" xml:space="preserve">
+    <value>按用户名过滤</value>
+  </data>
+  <data name="FieldFilterByFirstName.Text" xml:space="preserve">
+    <value>按名字过滤</value>
+  </data>
+  <data name="FieldFilterByLastName.Text" xml:space="preserve">
+    <value>按姓氏过滤</value>
+  </data>
+  <data name="FieldFilterByDisplayName.Text" xml:space="preserve">
+    <value>按显示名称过滤</value>
+  </data>
+  <data name="FieldFilterByPhone.Text" xml:space="preserve">
+    <value>按电话过滤</value>
+  </data>
+  <data name="FieldFilterByTitle.Text" xml:space="preserve">
+    <value>按标题过滤</value>
+  </data>
+  <data name="FieldFilterByContacts.Text" xml:space="preserve">
+    <value>按联系人过滤</value>
+  </data>
+  <data name="FieldFilterByUsers.Text" xml:space="preserve">
+    <value>按用户过滤</value>
+  </data>
+  <data name="FieldInviteLink.Text" xml:space="preserve">
+    <value>邀请链接</value>
+  </data>
+  <data name="FieldDefaultSettings.Text" xml:space="preserve">
+    <value>默认设置</value>
+  </data>
+  <data name="FieldDescription.Text" xml:space="preserve">
+    <value>描述</value>
+  </data>
+  <data name="FieldPermissions.Text" xml:space="preserve">
+    <value>权限</value>
+  </data>
+  <data name="FieldParticipantsCount.Text" xml:space="preserve">
+    <value>参加人数</value>
+  </data>
+  <data name="FieldOnlineCount.Text" xml:space="preserve">
+    <value>在线人数</value>
+  </data>
+  <data name="FieldSlowMode.Text" xml:space="preserve">
+    <value>慢速模式</value>
+  </data>
+  <data name="FieldAvailableReactions.Text" xml:space="preserve">
+    <value>可用反应</value>
+  </data>
+  <data name="FieldTtlPeriod.Text" xml:space="preserve">
+    <value>TTL周期</value>
+  </data>
+  <data name="FieldFilter.PlaceholderText" xml:space="preserve">
+    <value>输入要过滤的文字</value>
+  </data>
+  <data name="FieldTextForFilter.Text" xml:space="preserve">
+    <value>过滤器文本</value>
+  </data>
+  <data name="FieldLastSeenAgo.Text" xml:space="preserve">
+    <value>上次出现时间是在前</value>
+  </data>
+  <data name="FieldNotFound.Text" xml:space="preserve">
+    <value>未找到</value>
+  </data>
+  <data name="FieldCountMessages.Text" xml:space="preserve">
+    <value>消息数量</value>
+  </data>
+  <data name="ButtonFilter.Content" xml:space="preserve">
+    <value>过滤器</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>错误</value>
+  </data>
+  <data name="InDevelopment" xml:space="preserve">
+    <value>开发中</value>
+  </data>
+  <data name="ErrorOccurredWhileLoadingLogs" xml:space="preserve">
+    <value>加载日志时出错。</value>
+  </data>
+  <data name="AppLoading" xml:space="preserve">
+    <value>应用程序加载</value>
+  </data>
+  <data name="StorageLoading" xml:space="preserve">
+    <value>装载存储</value>
+  </data>
+  <data name="LoggerLoading" xml:space="preserve">
+    <value>记录器加载</value>
+  </data>
+  <data name="NotificationLoading" xml:space="preserve">
+    <value>通知加载</value>
+  </data>
+  <data name="TgClientLoading" xml:space="preserve">
+    <value>Telegram 客户端加载</value>
+  </data>
+  <data name="InstallerLoading" xml:space="preserve">
+    <value>安装程序加载</value>
+  </data>
+  <data name="Storage" xml:space="preserve">
+    <value>存储</value>
+  </data>
+  <data name="AskUpdatePage" xml:space="preserve">
+    <value>更新页面？</value>
+  </data>
+  <data name="TableNameApps" xml:space="preserve">
+    <value>应用领域</value>
+  </data>
+  <data name="TableNameChats" xml:space="preserve">
+    <value>聊天记录</value>
+  </data>
+  <data name="TableNameUsers" xml:space="preserve">
+    <value>用户</value>
+  </data>
+  <data name="TableNameChatUsers" xml:space="preserve">
+    <value>聊天用户</value>
+  </data>
+  <data name="TableNameDocuments" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="TableNameFilters" xml:space="preserve">
+    <value>过滤器</value>
+  </data>
+  <data name="TableNameMessages" xml:space="preserve">
+    <value>留言</value>
+  </data>
+  <data name="TableNameProxies" xml:space="preserve">
+    <value>代理</value>
+  </data>
+  <data name="TableNameStories" xml:space="preserve">
+    <value>故事</value>
+  </data>
+  <data name="TableNameVersions" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <data name="GetManualDeleteFile" xml:space="preserve">
+    <value>手动删除文件</value>
+  </data>
+  <data name="ViewImage" xml:space="preserve">
+    <value>查看图片</value>
+  </data>
+  <data name="Transmitted" xml:space="preserve">
+    <value>已传送</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>速度</value>
+  </data>
+  <data name="CloseButton" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="SelectorBarItemChatInfoPage.Text" xml:space="preserve">
+    <value>信息</value>
+  </data>
+  <data name="SelectorBarItemChatParticipantsPage.Text" xml:space="preserve">
+    <value>参加者</value>
+  </data>
+  <data name="SelectorBarItemChatMyMessagesPage.Text" xml:space="preserve">
+    <value>我的留言</value>
+  </data>
+  <data name="SelectorBarItemChatStatisticsPage.Text" xml:space="preserve">
+    <value>统计数据</value>
+  </data>
+  <data name="SelectorBarItemContentPage.Text" xml:space="preserve">
+    <value>内容</value>
+  </data>
+  <data name="SelectorBarItemPageContentStatistics.Text" xml:space="preserve">
+    <value>内容统计</value>
+  </data>
+  <data name="SelectorBarItemPageStorageTables.Text" xml:space="preserve">
+    <value>储物桌</value>
+  </data>
+  <data name="SelectorBarItemPageStorageConfiguration.Text" xml:space="preserve">
+    <value>存储配置</value>
+  </data>
+  <data name="SelectorBarItemPageStorageAdvancedSettings.Text" xml:space="preserve">
+    <value>高级存储设置</value>
+  </data>
+  <data name="SelectorBarItemChatSettingsPage.Text" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="SelectorBarItemChatCommentsPage.Text" xml:space="preserve">
+    <value>评论</value>
+  </data>
+  <data name="SelectorBarItemChatDownloadPage.Text" xml:space="preserve">
+    <value>下载</value>
+  </data>
+  <data name="From" xml:space="preserve">
+    <value>来自</value>
+  </data>
+  <data name="FloodControl.Text" xml:space="preserve">
+    <value>防洪</value>
+  </data>
+  <data name="RunWait.Text" xml:space="preserve">
+    <value>等等： </value>
+  </data>
+  <data name="RunSeconds.Text" xml:space="preserve">
+    <value> 秒</value>
+  </data>
+  <data name="RadioButtonAll.Content" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="RadioButtonContacts.Content" xml:space="preserve">
+    <value>联系方式</value>
+  </data>
+  <data name="RadioButtonUsers.Content" xml:space="preserve">
+    <value>用户</value>
+  </data>
+  <data name="Navigation" xml:space="preserve">
+    <value>导航</value>
+  </data>
+  <data name="DiscussionChatNotFound" xml:space="preserve">
+    <value>找不到带有评论的聊天记录</value>
+  </data>
+  <!--  Chats scan   -->
+  <data name="StartScan" xml:space="preserve">
+    <value>解析开始</value>
+  </data>
+  <data name="StopScan" xml:space="preserve">
+    <value>解析停止</value>
+  </data>
+  <data name="ProcessingChats" xml:space="preserve">
+    <value>解析聊天记录</value>
+  </data>
+  <data name="ProcessingGroups" xml:space="preserve">
+    <value>解析组</value>
+  </data>
+  <data name="ProcessingDialogs" xml:space="preserve">
+    <value>解析对话</value>
+  </data>
+  <!--  License  -->
+  <data name="TextBlockIsConfirmed.Text" xml:space="preserve">
+    <value>已确认</value>
+  </data>
+  <data name="TextBlockLicenseKey.Text" xml:space="preserve">
+    <value>许可证密钥</value>
+  </data>
+  <data name="TextBlockLicenseDescription.Text" xml:space="preserve">
+    <value>描述</value>
+  </data>
+  <data name="TextBlockUserId.Text" xml:space="preserve">
+    <value>用户ID</value>
+  </data>
+  <data name="TextBlockExpiration.Text" xml:space="preserve">
+    <value>到期日</value>
+  </data>
+  <data name="MenuLicenseCheckServer" xml:space="preserve">
+    <value>检查许可证服务器</value>
+  </data>
+  <data name="MenuLicenseResponseStatusCode" xml:space="preserve">
+    <value>状态码</value>
+  </data>
+  <data name="MenuLicense" xml:space="preserve">
+    <value>许可证</value>
+  </data>
+  <data name="MenuLicenseIsNotConfirmed" xml:space="preserve">
+    <value>尚未确认</value>
+  </data>
+  <data name="MenuLicenseUpdatedSuccessfully" xml:space="preserve">
+    <value>许可证更新成功</value>
+  </data>
+  <data name="MenuLicenseUserNotLoggedIn" xml:space="preserve">
+    <value>用户未获得授权，请尝试重新连接</value>
+  </data>
+  <data name="LicenseLoading" xml:space="preserve">
+    <value>许可证加载</value>
+  </data>
+  <data name="AskLicenseClear" xml:space="preserve">
+    <value>删除许可证？</value>
+  </data>
+  <data name="AskLicenseCheck" xml:space="preserve">
+    <value>为了验证许可证，将传输用户 ID。继续？</value>
+  </data>
+  <data name="AskLicenseRequestCommunity" xml:space="preserve">
+    <value>申请社区许可证。继续？</value>
+  </data>
+  <data name="FeatureRequiresLicense" xml:space="preserve">
+    <value>此功能需要“{0}”许可证</value>
+  </data>
+  <data name="FeatureSucessLicense" xml:space="preserve">
+    <value>许可证“{0}”已成功验证</value>
+  </data>
+  <data name="FeatureLicenseManager" xml:space="preserve">
+    <value>许可证管理器</value>
+  </data>
+  <data name="FeatureLicensePurchase" xml:space="preserve">
+    <value>要使用此功能，您必须购买指定的许可证</value>
+  </data>
+  <data name="ActionBackToList.Text" xml:space="preserve"><value>返回列表</value></data>
+  <data name="ClientApiSettingsHelp" xml:space="preserve">
+    <value>无法连接到 Telegram：API ID 或 API 哈希值丢失或被 Telegram 拒绝。
+ 打开客户端连接并输入 API ID（正整数）、API 哈希值（32 个十六进制字符）和电话号码（包括国家/地区代码）。在 API 开发工具下从 https://my.telegram.org 获取匹配的 api_id 和 api_hash。然后点击连接；
+如果您之前连接过，请打开“设置”→“配置文件”，选择一个配置文件或单击“编辑”并在“存储”中输入之前的数据库。单击应用配置文件：更改文件将重新启动应用程序。</value>
+  </data>
+  <data name="ClientSessionReadHelp" xml:space="preserve">
+    <value>无法读取保存的 Telegram 会话：{0}
+ 该文件可能是使用不同的 API ID / API 哈希对创建的，或者可能已损坏。在联系 Telegram.
+ 检查客户端连接上的 API ID 和 API 哈希之前会发生此错误。在“设置”→“配置文件”下，单击“编辑”，在“会话”中输入该 API ID / API 哈希对的先前会话文件，然后单击“应用配置文件”。
+ 对于新登录，请单击此页面上的“重置会话”并确认删除指定文件。 API 凭证、电话号码和代理将被保留。单击“连接”，在“验证码”中输入从 Telegram 收到的代码，如果需要，请输入您的两步验证密码，出现提示时再次连接。
+ 要保留以前的文件，请在“会话”下输入尚不存在的新文件路径，然后保存设置而不是重置。删除会删除配置文件和会话文件。</value>
+  </data>
+  <data name="ClientSessionReset.Text" xml:space="preserve">
+    <value>重置会话</value>
+  </data>
+  <data name="AskClientSessionReset" xml:space="preserve">
+    <value>重置 Telegram 会话？
+ 此本地文件将被删除：{0}
+API 凭证、电话号码和代理将被保留。新登录需要 Telegram 代码和两步验证密码（如果启用）。</value>
+  </data>
+  <data name="AskClientProfileDelete" xml:space="preserve">
+    <value>删除连接配置文件和本地 Telegram 会话？
+ 此文件将被删除：{0}
+API 凭据、电话号码和所选代理将从配置文件中删除。再次输入它们以登录。</value>
+  </data>
+  <data name="ClientSessionResetDone" xml:space="preserve">
+    <value>本地会话已​​重置。 API 凭证已保留。单击“连接”，使用 Telegram 代码和两步验证密码（如果已启用）再次登录。</value>
+  </data>
+  <data name="TelegramProxyImportAction.Text" xml:space="preserve">
+    <value>从 Telegram 桌面版导入</value>
+  </data>
+  <data name="TelegramDataDirectory.Header" xml:space="preserve">
+    <value>Telegram 桌面 tdata 文件夹</value>
+  </data>
+  <data name="TelegramProxyImportHelp.Text" xml:space="preserve">
+    <value>关闭 Telegram Desktop 并进入其 tdata 文件夹。对于便携式安装，它位于 Telegram.exe 旁边。导入添加已保存的 SOCKS5、HTTP 和 MTProto 代理，保留现有记录和 Telegram 设置。在客户端连接页面上选择一个代理来使用它。</value>
+  </data>
+  <data name="AskImportTelegramProxies" xml:space="preserve">
+    <value>从选定的 Telegram Desktop 文件夹添加代理？具有相同类型、地址和端口的条目将被跳过，保留保存的凭据。</value>
+  </data>
+  <data name="TelegramProxyImportResult" xml:space="preserve">
+    <value>添加代理：{0}。跳过的匹配条目：{1}。跳过不受支持的 Web 代理：{2}。</value>
+  </data>
+  <data name="ProxyColumnType" xml:space="preserve"><value>类型</value></data>
+  <data name="ProxyColumnHost" xml:space="preserve"><value>服务器</value></data>
+  <data name="ProxyColumnPort" xml:space="preserve"><value>港口</value></data>
+  <data name="ProxyColumnUser" xml:space="preserve"><value>用户</value></data>
+  <data name="ProxyColumnPassword" xml:space="preserve"><value>密码</value></data>
+  <data name="ProxyColumnAvailability" xml:space="preserve"><value>TCP 可用性</value></data>
+  <data name="ProxyCheckAllAction.Text" xml:space="preserve"><value>检查所有代理</value></data>
+  <data name="ProxyApplyAction.Text" xml:space="preserve"><value>应用代理</value></data>
+  <data name="ProxyCheckHelp.Text" xml:space="preserve">
+    <value>检查对每个服务器和端口的 TCP 访问，每个条目最多等待 5 秒。代理身份验证和 Telegram 访问未经过测试。</value>
+  </data>
+  <data name="ProxyAvailabilityNotChecked" xml:space="preserve"><value>未检查</value></data>
+  <data name="ProxyAvailabilityChecking" xml:space="preserve"><value>正在检查...</value></data>
+  <data name="ProxyAvailabilityDirect" xml:space="preserve"><value>无代理</value></data>
+  <data name="ProxyAvailabilityAvailable" xml:space="preserve"><value>可用（TCP，{0} 毫秒）</value></data>
+  <data name="ProxyAvailabilityUnavailable" xml:space="preserve"><value>不可用</value></data>
+  <data name="ProxyApplied" xml:space="preserve"><value>代理已保存到您的个人资料中。它将在您下次连接到 Telegram 时使用。</value></data>
+  <data name="ProxySelectedNewProfile" xml:space="preserve"><value>已选择代理。输入您的 API ID、API 哈希值和电话号码，然后保存连接设置。</value></data>
+  <data name="ChatColumnAccess" xml:space="preserve"><value>访问</value></data>
+  <data name="ChatColumnActive" xml:space="preserve"><value>活跃</value></data>
+  <data name="ChatColumnCount" xml:space="preserve"><value>计数</value></data>
+  <data name="ChatColumnId" xml:space="preserve"><value>身份证号</value></data>
+  <data name="ChatColumnParticipants" xml:space="preserve"><value>参加者</value></data>
+  <data name="ChatColumnProgress" xml:space="preserve"><value>进展</value></data>
+  <data name="ChatColumnSubscribe" xml:space="preserve"><value>已订阅</value></data>
+  <data name="ChatColumnTitle" xml:space="preserve"><value>标题</value></data>
+  <data name="ChatColumnUserName" xml:space="preserve"><value>用户名</value></data>
+  <data name="UserColumnId" xml:space="preserve">
+    <value>身份证号</value>
+  </data>
+  <data name="UserColumnIsActive" xml:space="preserve">
+    <value>活跃</value>
+  </data>
+  <data name="UserColumnUserName" xml:space="preserve">
+    <value>用户名</value>
+  </data>
+  <data name="UserColumnFirstName" xml:space="preserve">
+    <value>名字</value>
+  </data>
+  <data name="UserColumnLastName" xml:space="preserve">
+    <value>姓氏</value>
+  </data>
+  <data name="UserColumnPhone" xml:space="preserve">
+    <value>电话</value>
+  </data>
+  <data name="UserColumnMessages" xml:space="preserve">
+    <value>留言</value>
+  </data>
+  <data name="Shell_Settings.Content" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="ActionCancelUpdate.Content" xml:space="preserve">
+    <value>取消下载</value>
+  </data>
+  <data name="UpdateLogCaption.Text" xml:space="preserve">
+    <value>更新日志</value>
+  </data>
+  <data name="UpdateStarted" xml:space="preserve">
+    <value>检查 OpenTgResearcherDesktop 的更新。安装版本：{0}</value>
+  </data>
+  <data name="UpdateCheckingRelease" xml:space="preserve">
+    <value>检查 GitHub 上的稳定版本...</value>
+  </data>
+  <data name="UpdateCheckingPreview" xml:space="preserve">
+    <value>在 GitHub 上检查稳定版和预览版...</value>
+  </data>
+  <data name="UpdateAlreadyLatest" xml:space="preserve">
+    <value>您拥有适用于所选版本类型的最新版本。</value>
+  </data>
+  <data name="UpdateNotInstalled" xml:space="preserve">
+    <value>随 Velopack 安装的版本提供内置更新。从 GitHub Releases 下载 OpenTgResearcherDesktop-win-x64-Setup.exe 并安装该应用程序。从 Visual Studio 或常规发布文件夹运行时，请手动替换构建。</value>
+  </data>
+  <data name="UpdateDownloading" xml:space="preserve">
+    <value>正在下载更新 {0}...</value>
+  </data>
+  <data name="UpdateDownloaded" xml:space="preserve">
+    <value>下载更新{0}。在自动重新启动之前停止解析并断开 Telegram。</value>
+  </data>
+  <data name="UpdateCancelled" xml:space="preserve">
+    <value>更新下载已取消。您可以再次检查更新。</value>
+  </data>
+  <data name="UpdateFailed" xml:space="preserve">
+    <value>无法检查或下载更新。检查对 GitHub 的访问并重试。详细信息： {0}</value>
+  </data>
+  <data name="ToolbarLanguage.Text" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="ToolbarTheme.Text" xml:space="preserve">
+    <value>主题</value>
+  </data>
+  <data name="ToolbarSensitiveData.Text" xml:space="preserve">
+    <value>数据</value>
+  </data>
+  <data name="ToolbarSensitiveDataToolTip" xml:space="preserve">
+    <value>在所有页面上显示敏感数据</value>
+  </data>
+  <data name="ToolbarUpdate.Text" xml:space="preserve">
+    <value>检查更新</value>
+  </data>
+  <data name="ToolbarSystemLanguage.Text" xml:space="preserve">
+    <value>系统语言</value>
+  </data>
+  <data name="ToolbarSystemTheme.Text" xml:space="preserve">
+    <value>系统主题</value>
+  </data>
+  <data name="ToolbarLightTheme.Text" xml:space="preserve">
+    <value>光</value>
+  </data>
+  <data name="ToolbarDarkTheme.Text" xml:space="preserve">
+    <value>黑暗</value>
+  </data>
+  <data name="HardwareOverview.Text" xml:space="preserve">
+    <value>资源概览</value>
+  </data>
+  <data name="HardwareHistory.Text" xml:space="preserve">
+    <value>加载历史记录</value>
+  </data>
+  <data name="HardwareSubtitle.Text" xml:space="preserve">
+    <value>计算机资源使用情况</value>
+  </data>
+  <data name="HardwareCpu.Text" xml:space="preserve">
+    <value>中央处理器</value>
+  </data>
+  <data name="HardwareMemory.Text" xml:space="preserve">
+    <value>内存</value>
+  </data>
+  <data name="HardwareApplication.Text" xml:space="preserve">
+    <value>OpenTgResearcher</value>
+  </data>
+  <data name="HardwareSystem.Text" xml:space="preserve">
+    <value>整个系统，包括这个应用程序</value>
+  </data>
+  <data name="HardwareSystemShort.Text" xml:space="preserve">
+    <value>整个系统</value>
+  </data>
+  <data name="HardwareNote.Text" xml:space="preserve">
+    <value>系统使用已经包括 OpenTgResearcher。不要将应用程序和系统值添加在一起。</value>
+  </data>
+  <data name="HardwareHistoryNote.Text" xml:space="preserve">
+    <value>线条显示计算机资源的百分比。以上数值为当前读数。历史涵盖了最后一刻。</value>
+  </data>
+  <data name="HardwarePause" xml:space="preserve">
+    <value>暂停</value>
+  </data>
+  <data name="HardwareResume" xml:space="preserve">
+    <value>简历</value>
+  </data>
+  <data name="HardwareWaiting" xml:space="preserve">
+    <value>等待第一次阅读</value>
+  </data>
+  <data name="HardwareActive" xml:space="preserve">
+    <value>监控活动</value>
+  </data>
+  <data name="HardwarePaused" xml:space="preserve">
+    <value>暂停·最后阅读</value>
+  </data>
+  <data name="HardwareUnavailable" xml:space="preserve">
+    <value>部分传感器不可用</value>
+  </data>
+  <data name="HardwareNoSensors" xml:space="preserve">
+    <value>无传感器数据</value>
+  </data>
+  <data name="HardwareMinuteAgo" xml:space="preserve">
+    <value>−60 s</value>
+  </data>
+  <data name="HardwareNow" xml:space="preserve">
+    <value>现在</value>
+  </data>
+  <data name="ToolbarSensitiveDataShow" xml:space="preserve">
+    <value>显示敏感数据</value>
+  </data>
+  <data name="ToolbarSensitiveDataHide" xml:space="preserve">
+    <value>隐藏敏感数据</value>
+  </data>
+  <data name="HardwareLastReading.Text" xml:space="preserve"><value>更新：</value></data>
+  <data name="NetworkActiveCount" xml:space="preserve">
+    <value>活跃操作：{0}</value>
+  </data>
+  <data name="NetworkActiveTitle.Text" xml:space="preserve">
+    <value>进行中</value>
+  </data>
+  <data name="NetworkClear.Content" xml:space="preserve">
+    <value>清除历史记录</value>
+  </data>
+  <data name="NetworkConnected" xml:space="preserve">
+    <value>电报已连接</value>
+  </data>
+  <data name="NetworkDisconnected" xml:space="preserve">
+    <value>电报已断开</value>
+  </data>
+  <data name="NetworkEmpty.Text" xml:space="preserve">
+    <value>还没有任何操作。连接到 Telegram、开始解析聊天或下载文件 - 操作将自动显示在此处。</value>
+  </data>
+  <data name="NetworkHistoryCount" xml:space="preserve">
+    <value>已完成作业：{0} 共 100 个</value>
+  </data>
+  <data name="NetworkHistoryNote.Text" xml:space="preserve">
+    <value>所有操作都在此分组，包括已完成、已取消和失败的操作。最后 100 个完成的操作仅保存在内存中。清除历史记录会继续运行操作。</value>
+  </data>
+  <data name="NetworkKindConnection" xml:space="preserve">
+    <value>连接到电报</value>
+  </data>
+  <data name="NetworkKindDisconnection" xml:space="preserve">
+    <value>断开电报连接</value>
+  </data>
+  <data name="NetworkKindDownload" xml:space="preserve">
+    <value>文件下载</value>
+  </data>
+  <data name="NetworkKindParsing" xml:space="preserve">
+    <value>聊天解析</value>
+  </data>
+  <data name="NetworkKindProxies" xml:space="preserve">
+    <value>代理检查</value>
+  </data>
+  <data name="NetworkKindRequest" xml:space="preserve">
+    <value>网络请求</value>
+  </data>
+  <data name="NetworkKindUpdates" xml:space="preserve">
+    <value>检查并下载更新</value>
+  </data>
+  <data name="NetworkScope.Text" xml:space="preserve">
+    <value>此会话中进行 Telegram 连接、聊天解析和文件下载。</value>
+  </data>
+  <data name="NetworkStateCanceled" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="NetworkStateCompleted" xml:space="preserve">
+    <value>已完成</value>
+  </data>
+  <data name="NetworkStateFailed" xml:space="preserve">
+    <value>失败 — 查看应用程序日志</value>
+  </data>
+  <data name="NetworkStateRunning" xml:space="preserve">
+    <value>跑步</value>
+  </data>
+  <data name="NetworkTitle.Text" xml:space="preserve">
+    <value>OpenTgResearcher操作</value>
+  </data>
+  <data name="Shell_Network.Content" xml:space="preserve">
+    <value>网络活动</value>
+  </data>
+  <data name="ToolbarUpdatesShort.Text" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="ToolbarRefresh" xml:space="preserve">
+    <value>刷新当前页面</value>
+  </data>
+  <data name="ToolbarRefreshShort.Text" xml:space="preserve">
+    <value>页面</value>
+  </data>
+  <data name="ToolbarUpdateApplication" xml:space="preserve">
+    <value>检查应用程序更新</value>
+  </data>
+  <data name="NetworkStopParsing.Content" xml:space="preserve">
+    <value>停止解析</value>
+  </data>
+  <data name="NetworkStateStopping" xml:space="preserve">
+    <value>停止…</value>
+  </data>
+  <data name="NetworkDownloadProgress" xml:space="preserve">
+    <value>下载：{0:0.00} % · {1} / {2}</value>
+  </data>
+  <data name="NetworkParsingProgress" xml:space="preserve">
+    <value>消息处理：{0:0.00} %</value>
+  </data>
+  <data name="NetworkParsingMessageIds" xml:space="preserve">
+    <value>正在读取 ID {0}，共 {1}</value>
+  </data>
+  <data name="NetworkParsingMessageId" xml:space="preserve">
+    <value>读取ID {0}</value>
+  </data>
+  <data name="NetworkPause" xml:space="preserve">
+    <value>暂停</value>
+  </data>
+  <data name="NetworkResume" xml:space="preserve">
+    <value>简历</value>
+  </data>
+  <data name="NetworkStatePaused" xml:space="preserve">
+    <value>已暂停</value>
+  </data>
+  <data name="NetworkStopQuestion" xml:space="preserve">
+    <value>停止聊天解析？</value>
+  </data>
+  <data name="NetworkPauseParsing.ToolTipService.ToolTip" xml:space="preserve">
+    <value>暂停新的请求和文件。已经进行的传输可能会完成。</value>
+  </data>
+  <data name="NetworkGroupsTitle.Text" xml:space="preserve">
+    <value>活动</value>
+  </data>
+  <data name="NetworkGeneralGroup" xml:space="preserve">
+    <value>一般操作</value>
+  </data>
+  <data name="NetworkChatGroupFallback" xml:space="preserve">
+    <value>聊天 {0}</value>
+  </data>
+  <data name="NetworkChatGroupSummary" xml:space="preserve">
+    <value>运行：{0} · 完成：{1}</value>
+  </data>
+  <data name="ChatDashboardTitle.Text" xml:space="preserve">
+    <value>聊天仪表板</value>
+  </data>
+  <data name="ChatOverviewTab.Text" xml:space="preserve">
+    <value>概述</value>
+  </data>
+  <data name="ChatAllContentTab.Text" xml:space="preserve">
+    <value>所有消息</value>
+  </data>
+  <data name="ChatMyProfileTab.Text" xml:space="preserve">
+    <value>我的聊天资料</value>
+  </data>
+  <data name="ChatParsingTitle.Text" xml:space="preserve">
+    <value>解析和下载</value>
+  </data>
+  <data name="ChatDownloadSettings.Text" xml:space="preserve">
+    <value>下载设置</value>
+  </data>
+  <data name="ChatAdvancedTitle.Text" xml:space="preserve">
+    <value>高级选项</value>
+  </data>
+  <data name="ChatCollectTitle.Text" xml:space="preserve">
+    <value>收集什么</value>
+  </data>
+  <data name="ChatMessagesHint.Text" xml:space="preserve">
+    <value>消息文本和元数据</value>
+  </data>
+  <data name="ChatFilesHint.Text" xml:space="preserve">
+    <value>聊天文件夹中的媒体和文档</value>
+  </data>
+  <data name="ChatCommentsHint.Text" xml:space="preserve">
+    <value>讨论话题</value>
+  </data>
+  <data name="ChatJoinIdLabel.Text" xml:space="preserve">
+    <value>文件名中的消息 ID</value>
+  </data>
+  <data name="ChatJoinIdHint.Text" xml:space="preserve">
+    <value>将文件与其消息匹配</value>
+  </data>
+  <data name="ChatThumbnailsHint.Text" xml:space="preserve">
+    <value>照片和视频预览</value>
+  </data>
+  <data name="ChatFoldersHint.Text" xml:space="preserve">
+    <value>每个主题都有单独的文件夹</value>
+  </data>
+  <data name="ChatAutoUpdateHint.Text" xml:space="preserve">
+    <value>不断收集新消息</value>
+  </data>
+  <data name="ChatSaveBeforeStart.Text" xml:space="preserve">
+    <value>在解析开始之前保存设置</value>
+  </data>
+  <data name="ChatStart.Text" xml:space="preserve">
+    <value>开始聊天解析</value>
+  </data>
+  <data name="ChatStop.Text" xml:space="preserve">
+    <value>停止聊天解析</value>
+  </data>
+  <data name="ChatCurrentFile.Text" xml:space="preserve">
+    <value>立即下载</value>
+  </data>
+  <data name="ChatDetailsTitle.Text" xml:space="preserve">
+    <value>聊天和讨论细节</value>
+  </data>
+  <data name="ChatOnlineHint.Text" xml:space="preserve">
+    <value>连接到 Telegram 以加载其他聊天详细信息</value>
+  </data>
+  <data name="ChatReady" xml:space="preserve">
+    <value>准备开始</value>
+  </data>
+  <data name="ChatDetailsFailed" xml:space="preserve">
+    <value>无法更新聊天详细信息。检查您的连接并重试。原因：{0}</value>
+  </data>
+  <data name="ChatMessageDetails.Header" xml:space="preserve">
+    <value>留言详情</value>
+  </data>
+  <data name="ChatMessageSize.Text" xml:space="preserve">
+    <value>大小，字节</value>
+  </data>
+  <data name="ChatProfileStorageHint.Text" xml:space="preserve">
+    <value>来自本地数据库的详细信息； Telegram 状态可能已更改</value>
+  </data>
+  <data name="ChatProfileReload.Text" xml:space="preserve">
+    <value>重新加载配置文件</value>
+  </data>
+  <data name="ChatProfileContacts.Text" xml:space="preserve">
+    <value>联系方式</value>
+  </data>
+  <data name="ChatProfileInChat.Text" xml:space="preserve">
+    <value>在这次聊天中</value>
+  </data>
+  <data name="ChatProfileTechnical.Header" xml:space="preserve">
+    <value>状态和技术细节</value>
+  </data>
+  <data name="ChatAccountActive.Text" xml:space="preserve">
+    <value>活跃账户</value>
+  </data>
+  <data name="ChatYes.Text" xml:space="preserve">
+    <value>是的</value>
+  </data>
+  <data name="ChatNo.Text" xml:space="preserve">
+    <value>否</value>
+  </data>
+  <data name="ChatParticipantsLoad.Text" xml:space="preserve">
+    <value>加载更多</value>
+  </data>
+  <data name="ChatParticipantsStop.Text" xml:space="preserve">
+    <value>停止加载</value>
+  </data>
+  <data name="ChatParticipantsFilter.PlaceholderText" xml:space="preserve">
+    <value>按 ID、姓名或@用户名搜索</value>
+  </data>
+  <data name="ChatFilterId.Content" xml:space="preserve">
+    <value>身份证号</value>
+  </data>
+  <data name="ChatFilterName.Content" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="ChatParticipantsActions.Content" xml:space="preserve">
+    <value>行动</value>
+  </data>
+  <data name="ChatParticipantsFromTelegram.Text" xml:space="preserve">
+    <value>从电报获取</value>
+  </data>
+  <data name="ChatParticipantsFromMessages.Text" xml:space="preserve">
+    <value>从存储的消息中获取</value>
+  </data>
+  <data name="ChatParticipantsClear.Text" xml:space="preserve">
+    <value>视野清晰</value>
+  </data>
+  <data name="ChatParticipantsEmpty.Text" xml:space="preserve">
+    <value>选择“加载更多”以从数据库中打开参与者</value>
+  </data>
+  <data name="ChatParticipantsSelect.Text" xml:space="preserve">
+    <value>从列表中选择一个参与者</value>
+  </data>
+  <data name="ChatOpenUser.Text" xml:space="preserve">
+    <value>打开个人资料</value>
+  </data>
+  <data name="ChatStatisticsTitle.Text" xml:space="preserve">
+    <value>作者活动</value>
+  </data>
+  <data name="ChatStatisticsCalculate.Text" xml:space="preserve">
+    <value>计算统计数据</value>
+  </data>
+  <data name="ChatStatisticsHint.Text" xml:space="preserve">
+    <value>所选时间段内的消息是从本地数据库中计数的。作者详细信息通过 Telegram 刷新；需要连接。</value>
+  </data>
+  <data name="ChatStatisticsMessages.Text" xml:space="preserve">
+    <value>消息计数</value>
+  </data>
+  <data name="ChatStatisticsAuthors.Text" xml:space="preserve">
+    <value>活跃作者</value>
+  </data>
+  <data name="ChatStatisticsBots.Text" xml:space="preserve">
+    <value>机器人</value>
+  </data>
+  <data name="ChatStatisticsRanking.Text" xml:space="preserve">
+    <value>作者留言</value>
+  </data>
+  <data name="ChatStatisticsEmpty.Text" xml:space="preserve">
+    <value>选择一个时期并计算统计数据</value>
+  </data>
+  <data name="ChatStatisticsNoResults.Text" xml:space="preserve">
+    <value>所选时间段内没有消息</value>
+  </data>
+  <data name="ChatStatisticsInvalidDates" xml:space="preserve">
+    <value>开始日期不得晚于结束日期。检查所选日期。</value>
+  </data>
+  <data name="ChatStatisticsPeriod.Header" xml:space="preserve">
+    <value>期间及计算</value>
+  </data>
+  <data name="RegistryChat" xml:space="preserve">
+    <value>聊天</value>
+  </data>
+  <data name="RegistryMessages" xml:space="preserve">
+    <value>留言</value>
+  </data>
+  <data name="RegistryFiles" xml:space="preserve">
+    <value>媒体</value>
+  </data>
+  <data name="RegistryParsing" xml:space="preserve">
+    <value>解析</value>
+  </data>
+  <data name="RegistryUpdated" xml:space="preserve">
+    <value>已更新</value>
+  </data>
+  <data name="RegistryLoaded" xml:space="preserve">
+    <value>显示 {0:N0} 的 {1:N0} 聊天记录</value>
+  </data>
+  <data name="RegistrySelectionDetails" xml:space="preserve">
+    <value>参加者：{0:N0}·{1}·{2}</value>
+  </data>
+  <data name="RegistrySubscribed" xml:space="preserve">
+    <value>已订阅</value>
+  </data>
+  <data name="RegistryNotSubscribed" xml:space="preserve">
+    <value>未订阅</value>
+  </data>
+  <data name="RegistryHasAccess" xml:space="preserve">
+    <value>无障碍</value>
+  </data>
+  <data name="RegistryNoAccess" xml:space="preserve">
+    <value>无法访问</value>
+  </data>
+  <data name="RegistrySelectChat" xml:space="preserve">
+    <value>选择一个聊天以查看其详细信息和可用操作</value>
+  </data>
+  <data name="RegistrySearch.PlaceholderText" xml:space="preserve">
+    <value>聊天标题、用户名或 ID</value>
+  </data>
+  <data name="RegistrySearch.AutomationProperties.Name" xml:space="preserve">
+    <value>搜索聊天记录</value>
+  </data>
+  <data name="RegistryActions.ToolTipService.ToolTip" xml:space="preserve">
+    <value>操作和搜索字段</value>
+  </data>
+  <data name="RegistryActions.AutomationProperties.Name" xml:space="preserve">
+    <value>行动</value>
+  </data>
+  <data name="RegistrySync.Text" xml:space="preserve">
+    <value>来自 Telegram 的更新列表</value>
+  </data>
+  <data name="RegistryClear.Text" xml:space="preserve">
+    <value>视野清晰</value>
+  </data>
+  <data name="RegistryFilterId.Text" xml:space="preserve">
+    <value>按 ID 搜索</value>
+  </data>
+  <data name="RegistryFilterName.Text" xml:space="preserve">
+    <value>按用户名搜索</value>
+  </data>
+  <data name="RegistryFilterTitle.Text" xml:space="preserve">
+    <value>按标题搜索</value>
+  </data>
+  <data name="RegistryAll.Text" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="RegistryWorking.Text" xml:space="preserve">
+    <value>进行中</value>
+  </data>
+  <data name="RegistrySubscriptions.Text" xml:space="preserve">
+    <value>已订阅</value>
+  </data>
+  <data name="RegistrySortActivity.Content" xml:space="preserve">
+    <value>按活动</value>
+  </data>
+  <data name="RegistrySortName.Content" xml:space="preserve">
+    <value>按标题</value>
+  </data>
+  <data name="RegistrySortMessages.Content" xml:space="preserve">
+    <value>按消息数</value>
+  </data>
+  <data name="RegistryEmpty.Text" xml:space="preserve">
+    <value>没有找到聊天记录。更改搜索或过滤器。</value>
+  </data>
+  <data name="RegistryHint.Text" xml:space="preserve">
+    <value>双击打开聊天</value>
+  </data>
+  <data name="RegistryOpenChat.Text" xml:space="preserve">
+    <value>打开聊天</value>
+  </data>
+  <data name="RegistryDetails.Header" xml:space="preserve">
+    <value>详情</value>
+  </data>
+  <data name="RegistryDelete.ToolTipService.ToolTip" xml:space="preserve">
+    <value>从存储中删除选定的聊天记录</value>
+  </data>
+  <data name="RegistryDelete.AutomationProperties.Name" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="RegistryStart" xml:space="preserve">
+    <value>解析</value>
+  </data>
+  <data name="RegistryStop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="StatusActivityDownloading" xml:space="preserve">
+    <value>正在下载</value>
+  </data>
+  <data name="StatusActivityEmpty" xml:space="preserve">
+    <value>无操作</value>
+  </data>
+  <data name="StatusActivityEmptyDetail.Text" xml:space="preserve">
+    <value>没有活动的网络操作。</value>
+  </data>
+  <data name="StatusActivityParsing" xml:space="preserve">
+    <value>解析</value>
+  </data>
+  <data name="StatusActivityTitle.Text" xml:space="preserve">
+    <value>通过聊天进行活动</value>
+  </data>
+  <data name="StatusActivityWorking" xml:space="preserve">
+    <value>网络活动</value>
+  </data>
+  <data name="StatusChatCount" xml:space="preserve">
+    <value>聊天：{0}</value>
+  </data>
+  <data name="StatusConnectionTitle.Text" xml:space="preserve">
+    <value>电报连接</value>
+  </data>
+  <data name="StatusFloodReady" xml:space="preserve">
+    <value>无限制</value>
+  </data>
+  <data name="StatusFloodReadyDetail" xml:space="preserve">
+    <value>没有有效的 Telegram 限制。如果请求受到速率限制，则此处将显示等待时间。</value>
+  </data>
+  <data name="StatusFloodTitle.Text" xml:space="preserve">
+    <value>电报限制</value>
+  </data>
+  <data name="StatusFloodWaiting" xml:space="preserve">
+    <value>等待·{0}</value>
+  </data>
+  <data name="StatusFloodWaitingDetail" xml:space="preserve">
+    <value>Telegram 要求您等待 {0} 秒。请求将自动恢复。</value>
+  </data>
+  <data name="StatusOpenActivity.Content" xml:space="preserve">
+    <value>网络活动</value>
+  </data>
+  <data name="StatusOpenConnection.Content" xml:space="preserve">
+    <value>客户端连接</value>
+  </data>
+  <data name="StatusOpenSettings.Content" xml:space="preserve">
+    <value>打开设置</value>
+  </data>
+  <data name="StatusStorageMissing" xml:space="preserve">
+    <value>无数据库</value>
+  </data>
+  <data name="StatusStorageMissingDetail" xml:space="preserve">
+    <value>数据库不可用。在设置 → 配置文件中选择或创建配置文件，指定存储文件并单击应用配置文件。</value>
+  </data>
+  <data name="StatusStorageReady" xml:space="preserve">
+    <value>数据库准备就绪</value>
+  </data>
+  <data name="StatusStorageReadyDetail" xml:space="preserve">
+    <value>所选数据库可用。</value>
+  </data>
+  <data name="StatusStorageTitle.Text" xml:space="preserve">
+    <value>存储</value>
+  </data>
+  <data name="StatusStorageWriting" xml:space="preserve">
+    <value>数据库繁忙...</value>
+  </data>
+  <data name="StatusStorageWritingDetail" xml:space="preserve">
+    <value>数据库操作正在进行中。等待它完成。</value>
+  </data>
+  <data name="StatusTelegramOffline" xml:space="preserve">
+    <value>已断开连接</value>
+  </data>
+  <data name="StatusTelegramOfflineDetail" xml:space="preserve">
+    <value>电报已断开。检查您的网络和客户端连接页面上的设置。</value>
+  </data>
+  <data name="StatusTelegramReady" xml:space="preserve">
+    <value>电报</value>
+  </data>
+  <data name="StatusTelegramReadyDetail" xml:space="preserve">
+    <value>电报已连接。会话已获得授权。</value>
+  </data>
+  <data name="StatusOperationCount" xml:space="preserve">
+    <value>操作：{0}</value>
+  </data>
+  <data name="AskStopChatParsing" xml:space="preserve">
+    <value>停止聊天解析</value>
+  </data>
+  <data name="RegistryDirectorySize" xml:space="preserve">
+    <value>尺寸</value>
+  </data>
+  <data name="RegistryBytes" xml:space="preserve">
+    <value>B</value>
+  </data>
+  <data name="RegistryKilobytes" xml:space="preserve">
+    <value>知识库</value>
+  </data>
+  <data name="RegistryMegabytes" xml:space="preserve">
+    <value>MB</value>
+  </data>
+  <data name="RegistryGigabytes" xml:space="preserve">
+    <value>国标</value>
+  </data>
+  <data name="PublicChatExpander.Header" xml:space="preserve">
+    <value>添加公共聊天而不加入</value>
+  </data>
+  <data name="PublicChatReference.Header" xml:space="preserve">
+    <value>公共用户名或链接</value>
+  </data>
+  <data name="PublicChatReference.PlaceholderText" xml:space="preserve">
+    <value>@durov 或 https://t.me/durov</value>
+  </data>
+  <data name="PublicChatAdd.Content" xml:space="preserve">
+    <value>添加/打开</value>
+  </data>
+  <data name="PublicChatHint.Text" xml:space="preserve">
+    <value>无需加入即可检查历史访问情况。打开后，选择文件夹和解析选项。对于未知来源来说，仅有 ID 是不够的。</value>
+  </data>
+  <data name="ChatOpenMediaLabel.Text" xml:space="preserve"><value>打开文件</value></data>
+  <data name="ChatPlayMedia.Content" xml:space="preserve"><value>玩</value></data>
+  <data name="ChatInlineMediaFailed" xml:space="preserve"><value>内置播放器无法播放该文件。尝试打开文件。</value></data>
+  <data name="ChatOpenMedia.ToolTipService.ToolTip" xml:space="preserve"><value>在默认应用程序中打开原件</value></data>
+  <data name="ChatOpenMediaFailed" xml:space="preserve"><value>无法打开该文件。检查它是否存在，并且 Windows 有针对此文件类型的默认应用程序。</value></data>
+  <data name="GlobalSearchLocal.Text" xml:space="preserve"><value>我的聊天记录</value></data>
+  <data name="GlobalSearchTelegram.Text" xml:space="preserve"><value>在电报中</value></data>
+  <data name="GlobalSearchField.PlaceholderText" xml:space="preserve"><value>标题、@用户名或 t.me 链接</value></data>
+  <data name="GlobalSearchField.AutomationProperties.Name" xml:space="preserve"><value>搜索所选范围内的聊天记录</value></data>
+  <data name="GlobalSearchChannels.Text" xml:space="preserve"><value>渠道</value></data>
+  <data name="GlobalSearchGroups.Text" xml:space="preserve"><value>团体</value></data>
+  <data name="GlobalSearchHintLabel.Text" xml:space="preserve"><value>公共频道和群组 · 无需加入 · 最多 30 个 Telegram 结果</value></data>
+  <data name="GlobalSearchHint" xml:space="preserve"><value>输入标题、@用户名或链接，然后选择搜索</value></data>
+  <data name="GlobalSearchCount" xml:space="preserve"><value>发现：{0}</value></data>
+  <data name="GlobalSearchEmpty" xml:space="preserve"><value>未找到公开来源。更改查询或过滤器；尝试使用确切的@username 或 t.me 链接</value></data>
+  <data name="GlobalSearchChannel" xml:space="preserve"><value>公共频道</value></data>
+  <data name="GlobalSearchGroup" xml:space="preserve"><value>公众组</value></data>
+  <data name="GlobalSearchSaved.Text" xml:space="preserve"><value>在我的聊天记录中</value></data>
+  <data name="GlobalSearchAdd" xml:space="preserve"><value>添加到我的聊天记录</value></data>
+  <data name="GlobalSearchPreviewHint.Text" xml:space="preserve"><value>添加会将源保存到数据库而不加入它。然后打开聊天，选择一个文件夹并开始解析可用的历史记录</value></data>
+  <data name="GlobalProfileTitle.Text" xml:space="preserve"><value>聊天信息</value></data>
+  <data name="GlobalProfileClose.AutomationProperties.Name" xml:space="preserve"><value>关闭聊天信息</value></data>
+  <data name="GlobalProfileClose.ToolTipService.ToolTip" xml:space="preserve"><value>关闭</value></data>
+  <data name="GlobalProfileInformation.Header" xml:space="preserve"><value>信息</value></data>
+  <data name="GlobalProfileMembers" xml:space="preserve"><value>{0:N0} 成员</value></data>
+  <data name="GlobalProfileSubscribers" xml:space="preserve"><value>{0:N0} 用户</value></data>
+  <data name="GlobalProfileCountUnknown" xml:space="preserve"><value>会员数量不可用</value></data>
+  <data name="GlobalProfileVerified.Text" xml:space="preserve"><value>通过 Telegram 验证</value></data>
+  <data name="GlobalProfileOpenTelegram.Content" xml:space="preserve"><value>在电报中打开</value></data>
+  <data name="GlobalProfileDiscussion.Content" xml:space="preserve"><value>讨论</value></data>
+  <data name="GlobalProfileReload.Content" xml:space="preserve"><value>刷新信息</value></data>
+  <data name="GlobalProfileMedia.Header" xml:space="preserve"><value>媒体和链接</value></data>
+  <data name="GlobalProfileMediaHint.Text" xml:space="preserve"><value>从可用的 Telegram 历史记录中计数； ≈ 表示近似值</value></data>
+  <data name="GlobalProfileReloadMedia.Content" xml:space="preserve"><value>刷新次数</value></data>
+  <data name="GlobalProfilePhotos" xml:space="preserve"><value>照片</value></data>
+  <data name="GlobalProfileVideos" xml:space="preserve"><value>视频</value></data>
+  <data name="GlobalProfileDocuments" xml:space="preserve"><value>文件</value></data>
+  <data name="GlobalProfileLinks" xml:space="preserve"><value>友情链接</value></data>
+  <data name="GlobalProfileMusic" xml:space="preserve"><value>音乐</value></data>
+  <data name="GlobalProfileVoice" xml:space="preserve"><value>语音留言</value></data>
+  <data name="GlobalProfileGifs" xml:space="preserve"><value>动图</value></data>
+  <data name="GlobalProfilePolls" xml:space="preserve"><value>民意调查</value></data>
+  <data name="ProgramTitle.Text" xml:space="preserve">
+    <value>节目</value>
+  </data>
+  <data name="ProgramAppearance.Text" xml:space="preserve">
+    <value>外观及启动</value>
+  </data>
+  <data name="ProgramLanguage.Text" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="ProgramSystemLanguage.Content" xml:space="preserve">
+    <value>系统默认</value>
+  </data>
+  <data name="ProgramAutoStart.Content" xml:space="preserve">
+    <value>当我登录 Windows 时启动</value>
+  </data>
+  <data name="ProgramAutoStart.ToolTipService.ToolTip" xml:space="preserve">
+    <value>已安装应用程序的启动显示在“任务管理器”→“启动应用程序”中。</value>
+  </data>
+  <data name="ProgramSystemTheme.Content" xml:space="preserve">
+    <value>使用系统主题</value>
+  </data>
+  <data name="ProgramDefaultTheme.Content" xml:space="preserve">
+    <value>系统主题</value>
+  </data>
+  <data name="ProgramTheme.Text" xml:space="preserve">
+    <value>主题</value>
+  </data>
+  <data name="ProgramLightTheme.Content" xml:space="preserve">
+    <value>光</value>
+  </data>
+  <data name="ProgramDarkTheme.Content" xml:space="preserve">
+    <value>黑暗</value>
+  </data>
+  <data name="ProgramSystemAccent.Content" xml:space="preserve">
+    <value>使用系统强调色</value>
+  </data>
+  <data name="ProgramAccent.Text" xml:space="preserve">
+    <value>强调色</value>
+  </data>
+  <data name="ProgramPickAccent.Content" xml:space="preserve">
+    <value>选择一种颜色</value>
+  </data>
+  <data name="ProgramSave.Content" xml:space="preserve">
+    <value>保存设置</value>
+  </data>
+  <data name="ProgramUpdates.Text" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="ProgramUpdateHint.Text" xml:space="preserve">
+    <value>下载更新后，应用程序停止解析，释放 Telegram 会话并自动重新启动。预览下载需要单独确认。保存设置后，预览首选项将应用于顶部工具栏中的检查按钮。</value>
+  </data>
+  <data name="ProgramSettingsSaved" xml:space="preserve">
+    <value>程序设置已保存。</value>
+  </data>
+  <data name="ProgramSetupWelcome" xml:space="preserve">
+    <value>您已经安装了新版本的 OpenTgResearcher。查看应用程序设置并选择保存。您之前的设置已被保留。</value>
+  </data>
+  <data name="ProgramPreviewWarning" xml:space="preserve">
+    <value>预览版 {0} 现已推出。这不是一个稳定的版本，可能包含错误。下载更新并自动重新启动应用程序？</value>
+  </data>
+  <data name="ProgramPreviewTitle" xml:space="preserve">
+    <value>预览版{0}</value>
+  </data>
+  <data name="ProgramSettingsFailed" xml:space="preserve">
+    <value>无法保存程序设置：{0}</value>
+  </data>
+  <data name="SplashLanguage.AutomationProperties.Name" xml:space="preserve">
+    <value>选择语言</value>
+  </data>
+  <data name="SplashLanguage.ToolTipService.ToolTip" xml:space="preserve">
+    <value>选择语言</value>
+  </data>
+  <data name="SplashTheme.AutomationProperties.Name" xml:space="preserve">
+    <value>选择主题</value>
+  </data>
+  <data name="SplashTheme.ToolTipService.ToolTip" xml:space="preserve">
+    <value>选择主题</value>
+  </data>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="SettingsReset.Content" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="SettingsUpdates.Header" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="SettingsDetails.Header" xml:space="preserve">
+    <value>申请详情</value>
+  </data>
+  <data name="SettingsFileWarning.Header" xml:space="preserve">
+    <value>关于设置文件</value>
+  </data>
+  <data name="ProfileLabel.Text" xml:space="preserve"><value>公司简介</value></data>
+  <data name="ProfileDefaultName" xml:space="preserve"><value>默认配置文件</value></data>
+  <data name="ProfileStartupHint.Text" xml:space="preserve"><value>配置文件包含用于存储和会话的连接字符串</value></data>
+  <data name="ProfileNewName" xml:space="preserve"><value>简介 {0}</value></data>
+  <data name="ProfileCreate.Content" xml:space="preserve"><value>创建</value></data>
+  <data name="ProfileEdit.Content" xml:space="preserve"><value>编辑</value></data>
+  <data name="ProfileDelete.Content" xml:space="preserve"><value>删除</value></data>
+  <data name="ProfileApply.Content" xml:space="preserve"><value>申请个人资料</value></data>
+  <data name="ProfileName.Header" xml:space="preserve"><value>个人资料名称</value></data>
+  <data name="ProfileUsageHint.Text" xml:space="preserve"><value>保存非活动配置文件会保留当前帐户并且不会重新启动应用程序。应用配置文件通过重新启动切换帐户。更改活动配置文件的路径也需要重新启动。删除配置文件会保留其文件。</value></data>
+  <data name="ProfileViewMode.Text" xml:space="preserve"><value>查看模式 · 字段受到保护</value></data>
+  <data name="ProfileViewHint.Text" xml:space="preserve"><value>单击编辑可更改所选配置文件的名称、存储或会话。</value></data>
+  <data name="ProfileEditMode.Text" xml:space="preserve"><value>编辑个人资料</value></data>
+  <data name="ProfileEditHint.Text" xml:space="preserve"><value>保存更改写入配置文件。保存非活动配置文件而无需重新启动；之后单击“应用配置文件”即可切换帐户。取消更改将恢复之前的值。</value></data>
+  <data name="ProfileSensitiveEditHint.Text" xml:space="preserve"><value>要编辑路径，请使用顶部工具栏中的眼睛按钮启用敏感数据。</value></data>
+  <data name="ProfileCancelEdit.Content" xml:space="preserve"><value>取消更改</value></data>
+  <data name="ProfileSave.Content" xml:space="preserve"><value>保存更改</value></data>
+  <data name="ProfileRestartHint" xml:space="preserve"><value>应用选定的配置文件？应用程序将停止解析所有聊天，断开与 Telegram 的连接，释放会话并使用选定的数据库和会话重新启动。启动后连接到 Telegram。</value></data>
+  <data name="ProfileSaveHint" xml:space="preserve"><value>保存设置和配置文件更改吗？当前数据库和会话将保持不变。</value></data>
+  <data name="ProfileDeleteTitle" xml:space="preserve"><value>删除个人资料</value></data>
+  <data name="ProfileDeleteHint" xml:space="preserve"><value>从列表中删除配置文件“{0}”？其数据库和会话文件将保留在磁盘上。单击“保存”或“应用配置文件”以保存更改。</value></data>
+  <data name="ProfileDeletedDraft" xml:space="preserve"><value>个人资料已从列表中删除。保存更改或加载设置以撤消删除。</value></data>
+  <data name="ProfileSaved" xml:space="preserve"><value>个人资料已保存</value></data>
+  <data name="HomeEyebrow.Text" xml:space="preserve"><value>您本地的 Telegram 存档</value></data>
+  <data name="HomeDescription.Text" xml:space="preserve"><value>保存对话和媒体、探索聊天并返回您需要的消息。</value></data>
+  <data name="HomeConnected" xml:space="preserve"><value>电报已连接</value></data>
+  <data name="HomeDisconnected" xml:space="preserve"><value>Telegram 已断开连接 · 您的本地存档可离线使用</value></data>
+  <data name="HomeOpenChats" xml:space="preserve"><value>打开聊天室</value></data>
+  <data name="HomeConnectTelegram" xml:space="preserve"><value>连接电报</value></data>
+  <data name="HomeHowToStart.Content" xml:space="preserve"><value>开始使用</value></data>
+  <data name="HomeChatsTitle.Text" xml:space="preserve"><value>聊天和消息</value></data>
+  <data name="HomeChatsDetail.Text" xml:space="preserve"><value>归档、搜索和解析</value></data>
+  <data name="HomeNetworkTitle.Text" xml:space="preserve"><value>网络活动</value></data>
+  <data name="HomeNetworkDetail.Text" xml:space="preserve"><value>下载及其状态</value></data>
+  <data name="HomeSettingsTitle.Text" xml:space="preserve"><value>设置</value></data>
+  <data name="HomeSettingsDetail.Text" xml:space="preserve"><value>外形及外观</value></data>
+  <data name="HomeRecentTitle.Text" xml:space="preserve"><value>继续工作</value></data>
+  <data name="HomeAllChats.Content" xml:space="preserve"><value>所有聊天记录</value></data>
+  <data name="HomeRecentEmpty.Text" xml:space="preserve"><value>从聊天中打开聊天，它将显示在此处以便快速访问。</value></data>
+  <data name="HomeLastOpened" xml:space="preserve"><value>上次打开的聊天</value></data>
+  <data name="HomeLocalArchive" xml:space="preserve"><value>本地存档</value></data>
+  <data name="HomeChatFallback" xml:space="preserve"><value>聊天 {0}</value></data>
+  <data name="HomeGuideTitle.Text" xml:space="preserve"><value>首次发布所需的一切</value></data>
+  <data name="HomeGuideDescription.Text" xml:space="preserve"><value>API ID 和 API 哈希，连接 Telegram 和您的第一次下载。</value></data>
+  <data name="HomeGuideAction.Content" xml:space="preserve"><value>指南</value></data>
+  <data name="HomeConnectAction.Content" xml:space="preserve"><value>打开连接设置</value></data>
+  <data name="HomeGuideSteps.Text" xml:space="preserve"><value>在“设置”中，选择您的配置文件的存储和会话文件。
+在客户端连接上，输入来自 my.telegram.org/apps 的 API ID 和 API 哈希值，输入您的电话号码并连接。从授权的 Telegram 应用获取登录代码。
+打开聊天，选择聊天，选择下载文件夹并开始解析。</value></data>
+  <data name="HomeAbout.Content" xml:space="preserve"><value>关于</value></data>
+  <data name="HomeSupport.Content" xml:space="preserve"><value>支持和社区</value></data>
+  <data name="StoragePassport.Text" xml:space="preserve"><value>存储护照</value></data>
+  <data name="StorageCreateBackup.Content" xml:space="preserve"><value>创建备份</value></data>
+  <data name="StorageSize.Text" xml:space="preserve"><value>数据库和 SQLite 日志</value></data>
+  <data name="StorageChats.Text" xml:space="preserve"><value>聊天记录</value></data>
+  <data name="StorageMessages.Text" xml:space="preserve"><value>留言</value></data>
+  <data name="StorageLastBackup.Text" xml:space="preserve"><value>最新备份</value></data>
+  <data name="StorageOverview.Text" xml:space="preserve"><value>概述</value></data>
+  <data name="StorageData.Text" xml:space="preserve"><value>数据</value></data>
+  <data name="StorageBackups.Text" xml:space="preserve"><value>备份</value></data>
+  <data name="StorageMaintenance.Text" xml:space="preserve"><value>维护保养</value></data>
+  <data name="StorageComposition.Text" xml:space="preserve"><value>存储内容</value></data>
+  <data name="StorageMediaHint.Text" xml:space="preserve"><value>下载的照片、视频和其他文件存储在聊天文件夹中。上述大小仅包括数据库及其日志，不包括媒体。</value></data>
+  <data name="StorageExplorerHint.Text" xml:space="preserve"><value>只读视图。选择一个表，找到一条记录并检查右侧的字段。密码、密钥和授权详细信息不包括在内。</value></data>
+  <data name="StoragePrivacyHint.Text" xml:space="preserve"><value>使用顶部工具栏中的眼睛按钮查看记录，启用数据可见性。</value></data>
+  <data name="StorageSearch.PlaceholderText" xml:space="preserve"><value>搜索此表·输入</value></data>
+  <data name="StorageNoRecords.Text" xml:space="preserve"><value>没有找到记录</value></data>
+  <data name="StorageRecordDetails.Text" xml:space="preserve"><value>记录详情</value></data>
+  <data name="StoragePrevious.Content" xml:space="preserve"><value>← 上一页</value></data>
+  <data name="StorageNext.Content" xml:space="preserve"><value>下一页 →</value></data>
+  <data name="StorageBackupHint.Text" xml:space="preserve"><value>备份存储在数据库旁边。您可以在解析过程中创建备份：SQLite 保存一致的快照。</value></data>
+  <data name="StorageNoBackups.Text" xml:space="preserve"><value>还没有备份。选择创建备份。</value></data>
+  <data name="StorageRestore.Content" xml:space="preserve"><value>恢复并重新启动</value></data>
+  <data name="StorageRestoreTitle" xml:space="preserve"><value>恢复并重新启动</value></data>
+  <data name="StorageRestoreHint.Text" xml:space="preserve"><value>将检查备份并将其恢复到当前数据库旁边的新文件。应用程序将在当前配置文件中使用此文件重新启动。原始数据库和 Telegram 会话将被保留。</value></data>
+  <data name="StorageRestoreExplanation" xml:space="preserve"><value>将检查备份并将其恢复到当前数据库旁边的新文件。应用程序将在当前配置文件中使用此文件重新启动。原始数据库和 Telegram 会话将被保留。</value></data>
+  <data name="StorageMaintenanceIntro.Text" xml:space="preserve"><value>在修改数据库之前完成解析和其他下载。操作期间浏览和备份仍然可用。</value></data>
+  <data name="StorageBackupBefore.Content" xml:space="preserve"><value>维护前备份</value></data>
+  <data name="StorageIntegrityDescription.Text" xml:space="preserve"><value>检查 SQLite 结构并报告损坏。数据未被修改。</value></data>
+  <data name="StorageCheck.Content" xml:space="preserve"><value>检查完整性</value></data>
+  <data name="StorageCompactDescription.Text" xml:space="preserve"><value>删除记录后回收空间。在大型数据库上，VACUUM 可能需要一段时间。</value></data>
+  <data name="StorageCompact.Content" xml:space="preserve"><value>紧凑的数据库</value></data>
+  <data name="StorageCompactTitle" xml:space="preserve"><value>紧凑的数据库</value></data>
+  <data name="StorageDisableDescription.Text" xml:space="preserve"><value>禁用所有已保存聊天记录的自动更新。消息和文件将被保留。</value></data>
+  <data name="StorageDisableAuto.Content" xml:space="preserve"><value>禁用聊天自动更新</value></data>
+  <data name="StorageDisableAutoTitle" xml:space="preserve"><value>禁用聊天自动更新</value></data>
+  <data name="StorageNoBackup" xml:space="preserve"><value>还没有备份</value></data>
+  <data name="StoragePageRange" xml:space="preserve"><value>{0}–{2} 的 {1}</value></data>
+  <data name="StorageOperationError" xml:space="preserve"><value>存储操作失败。</value></data>
+  <data name="StorageBackupCreated" xml:space="preserve"><value>备份已创建。</value></data>
+  <data name="StorageIntegrityOk" xml:space="preserve"><value>检查完成：SQLite 完整性有效。</value></data>
+  <data name="StorageStopOperations" xml:space="preserve"><value>在运行存储维护之前完成解析和其他加载操作。</value></data>
+  <data name="StorageMaintenanceHint" xml:space="preserve"><value>当前数据库将被修改。如果启用维护前备份，将首先保存备份。继续？</value></data>
+  <data name="StorageMaintenanceDone" xml:space="preserve"><value>维护完成。</value></data>
+  <data name="StorageTable_APPS" xml:space="preserve"><value>应用领域</value></data>
+  <data name="StorageTable_CHAT_USERS" xml:space="preserve"><value>聊天会员</value></data>
+  <data name="StorageTable_DOCUMENTS" xml:space="preserve"><value>文件</value></data>
+  <data name="StorageTable_FILTERS" xml:space="preserve"><value>过滤器</value></data>
+  <data name="StorageTable_LICENSES" xml:space="preserve"><value>许可证</value></data>
+  <data name="StorageTable_MESSAGES" xml:space="preserve"><value>留言</value></data>
+  <data name="StorageTable_MESSAGES_RELATIONS" xml:space="preserve"><value>消息关系</value></data>
+  <data name="StorageTable_PROXIES" xml:space="preserve"><value>代理</value></data>
+  <data name="StorageTable_SOURCES" xml:space="preserve"><value>聊天记录</value></data>
+  <data name="StorageTable_STORIES" xml:space="preserve"><value>故事</value></data>
+  <data name="StorageTable_USERS" xml:space="preserve"><value>用户</value></data>
+  <data name="StorageTable_VERSIONS" xml:space="preserve"><value>数据库版本</value></data>
+  <data name="StorageProfileMissing" xml:space="preserve"><value>未找到活动配置文件。打开“设置”并选择一个存储配置文件。</value></data>
+  <data name="StorageDeleteBackup.Content" xml:space="preserve"><value>删除备份</value></data>
+  <data name="StorageDeleteBackupTitle" xml:space="preserve"><value>删除备份</value></data>
+  <data name="StorageDeleteBackupHint" xml:space="preserve"><value>删除备份“{0}”？该文件将从磁盘中删除，并且无法通过应用程序恢复。当前数据库和其他备份将被保留。</value></data>
+  <data name="StorageBackupDeleted" xml:space="preserve"><value>备份已删除。</value></data>
+  <data name="HomeStorageTitle.Text" xml:space="preserve"><value>存储</value></data>
+  <data name="HomeStorageMissing" xml:space="preserve"><value>找不到文件</value></data>
+  <data name="HomeStorageUnavailable" xml:space="preserve"><value>尺寸不可用</value></data>
+  <data name="ConnectionApiIdField.Header" xml:space="preserve"><value>API ID</value></data>
+  <data name="ConnectionApiIdField.PlaceholderText" xml:space="preserve"><value>输入 API ID</value></data>
+  <data name="ConnectionApiHashField.Header" xml:space="preserve"><value>API 哈希值</value></data>
+  <data name="ConnectionApiHashField.PlaceholderText" xml:space="preserve"><value>输入 API 哈希值</value></data>
+  <data name="ConnectionPhoneField.Header" xml:space="preserve"><value>带有国家/地区代码的电话号码</value></data>
+  <data name="ConnectionPhoneField.PlaceholderText" xml:space="preserve"><value>+_ ___ ___-__-__</value></data>
+  <data name="ConnectionProxyField.Header" xml:space="preserve"><value>代理</value></data>
+  <data name="ConnectionCodeField.Header" xml:space="preserve"><value>验证码</value></data>
+  <data name="ConnectionPasswordField.Header" xml:space="preserve"><value>两步验证密码</value></data>
+  <data name="ConnectionFirstNameField.Header" xml:space="preserve"><value>名字</value></data>
+  <data name="ConnectionLastNameField.Header" xml:space="preserve"><value>姓氏</value></data>
+  <data name="ConnectionEmailField.Header" xml:space="preserve"><value>电子邮件地址</value></data>
+  <data name="ConnectionApiHelp.Text" xml:space="preserve"><value>Telegram 为您的应用程序提供 API ID 和 API 哈希值。从 API 开发工具复制这两个值。</value></data>
+  <data name="ConnectionMyTelegram.Content" xml:space="preserve"><value>在 my.telegram.org 获取凭证 ↗</value></data>
+  <data name="ConnectionSecretsHelp.Text" xml:space="preserve"><value>代码和密码仅用于登录，不会保存在设置中。</value></data>
+  <data name="ConnectionAppTitle.Text" xml:space="preserve"><value>电报应用</value></data>
+  <data name="ConnectionConnectButton.Content" xml:space="preserve"><value>连接</value></data>
+  <data name="ConnectionSaveButton.Content" xml:space="preserve"><value>保存</value></data>
+  <data name="ConnectionAdvanced.Header" xml:space="preserve"><value>高级</value></data>
+  <data name="ConnectionUseClient.Header" xml:space="preserve"><value>使用 Telegram 客户端</value></data>
+  <data name="ConnectionClearButton.Content" xml:space="preserve"><value>清除字段...</value></data>
+  <data name="ConnectionAuthTitle.Text" xml:space="preserve"><value>确认登录</value></data>
+  <data name="ConnectionConfirmButton.Content" xml:space="preserve"><value>确认</value></data>
+  <data name="ConnectionSessionTitle.Text" xml:space="preserve"><value>帐户和会话</value></data>
+  <data name="ConnectionSessionFileLabel.Text" xml:space="preserve"><value>会话文件</value></data>
+  <data name="ConnectionWizardButton.Content" xml:space="preserve"><value>登录向导</value></data>
+  <data name="ConnectionDisconnectButton.Content" xml:space="preserve"><value>断开连接</value></data>
+  <data name="ConnectionSessionActions.Header" xml:space="preserve"><value>管理会话</value></data>
+  <data name="ConnectionResetHelp.Text" xml:space="preserve"><value>重置会话需要重新登录。删除凭据也会删除选定的会话文件；这两项操作都需要确认。</value></data>
+  <data name="ConnectionProfileSettingsButton.Content" xml:space="preserve"><value>个人资料设置</value></data>
+  <data name="ConnectionResetButton.Content" xml:space="preserve"><value>重置会话...</value></data>
+  <data name="ConnectionDeleteButton.Content" xml:space="preserve"><value>删除凭据和会话...</value></data>
+  <data name="ConnectionDiagnostics.Header" xml:space="preserve"><value>连接诊断</value></data>
+  <data name="ConnectionLastConnectedField.Header" xml:space="preserve"><value>最后一次连接</value></data>
+  <data name="ConnectionUsernameField.Header" xml:space="preserve"><value>用户名</value></data>
+  <data name="ConnectionProxyUrlField.Header" xml:space="preserve"><value>MTProxy URL</value></data>
+  <data name="ConnectionReconnectsField.Header" xml:space="preserve"><value>最大重连次数</value></data>
+  <data name="ConnectionAttemptsField.Header" xml:space="preserve"><value>最大代码和密码尝试次数</value></data>
+  <data name="ConnectionFloodField.Header" xml:space="preserve"><value>洪水等待阈值</value></data>
+  <data name="ConnectionPingField.Header" xml:space="preserve"><value>连接 ping 间隔</value></data>
+  <data name="ConnectionRequestsField.Header" xml:space="preserve"><value>请求的字段没有值</value></data>
+  <data name="ConnectionWizardTitle.Text" xml:space="preserve"><value>登录向导</value></data>
+  <data name="ConnectionCenterButton.Content" xml:space="preserve"><value>连接中心</value></data>
+  <data name="ConnectionApiStepTitle.Text" xml:space="preserve"><value>以 API ID 和 API 哈希开始</value></data>
+  <data name="ConnectionTooManyTitle.Header" xml:space="preserve"><value>网站上“尝试次数过多”？</value></data>
+  <data name="ConnectionTooManyHelp.Text" xml:space="preserve"><value>Telegram 暂时限制了尝试。暂停并稍后重试； Telegram 没有指定确切的等待时间。如果您的应用程序已存在，请使用其现有的 API ID 和 API 哈希值。</value></data>
+  <data name="ConnectionPhoneStepTitle.Text" xml:space="preserve"><value>输入您的电话号码</value></data>
+  <data name="ConnectionExistingSessionHelp.Text" xml:space="preserve"><value>该应用程序将首先尝试保存的会话。仅当 Telegram 请求时才需要代码。</value></data>
+  <data name="ConnectionDoneTitle.Text" xml:space="preserve"><value>电报已连接</value></data>
+  <data name="ConnectionDoneHelp.Text" xml:space="preserve"><value>您现在可以搜索聊天、解析消息和下载文件。该应用程序将在下次尝试保存的会话。</value></data>
+  <data name="ConnectionBackButton.Content" xml:space="preserve"><value>返回</value></data>
+  <data name="ConnectionPhoneRequired" xml:space="preserve"><value>输入帐户电话号码及其国家/地区代码。</value></data>
+  <data name="ConnectionInputRequired" xml:space="preserve"><value>填写 Telegram 要求的字段并再次确认。</value></data>
+  <data name="ConnectionAccountPending" xml:space="preserve"><value>登录未完成</value></data>
+  <data name="ConnectionWaiting" xml:space="preserve"><value>等待确认</value></data>
+  <data name="ConnectionStepCaption" xml:space="preserve"><value>步骤 {0} 共 4 · 申请 → 电话 → 验证 → 完成</value></data>
+  <data name="ConnectionNext" xml:space="preserve"><value>下一页</value></data>
+  <data name="ConnectionConnect" xml:space="preserve"><value>连接</value></data>
+  <data name="ConnectionConfirm" xml:space="preserve"><value>确认</value></data>
+  <data name="ConnectionPasswordHelp" xml:space="preserve"><value>输入您的 Telegram 帐户的两步验证密码。</value></data>
+  <data name="ConnectionNameHelp" xml:space="preserve"><value>仅在注册新的 Telegram 帐户时才需要名字和姓氏。</value></data>
+  <data name="ConnectionEmailHelp" xml:space="preserve"><value>Telegram 要求您提供电子邮件地址才能继续登录。</value></data>
+  <data name="ConnectionEmailCodeHelp" xml:space="preserve"><value>输入 Telegram 电子邮件中的验证码。</value></data>
+  <data name="ConnectionCodeHelp" xml:space="preserve"><value>从授权的 Telegram 应用程序复制代码，例如在您的移动设备上。</value></data>
+  <data name="ConnectionCenterTitle.Text" xml:space="preserve"><value>连接中心</value></data>
+  <data name="ConnectionCenterHelp.Text" xml:space="preserve"><value>Telegram 帐户、应用程序凭据和所选配置文件的已保存会话。</value></data>
+  <data name="ConnectionPendingCredentials" xml:space="preserve"><value>要更改电话、API 凭据或代理，请完成当前登录或单击“断开连接”。</value></data>
+  <data name="ConnectionConnected" xml:space="preserve"><value>已连接</value></data>
+  <data name="ConnectionDisconnected" xml:space="preserve"><value>已断开连接</value></data>
+  <data name="ConnectionDirectProxy.Text" xml:space="preserve"><value>无代理</value></data>
+  <data name="StoriesSearch.PlaceholderText" xml:space="preserve"><value>按作者或标题搜索</value></data>
+  <data name="StoriesSearch.AutomationProperties.Name" xml:space="preserve"><value>按作者或标题搜索</value></data>
+  <data name="StoriesLoad.Text" xml:space="preserve"><value>从存储加载</value></data>
+  <data name="StoriesUpdateTelegram.Text" xml:space="preserve"><value>下载活跃故事</value></data>
+  <data name="StoriesFilter.AutomationProperties.Name" xml:space="preserve"><value>故事到期</value></data>
+  <data name="StoriesFilterAll.Content" xml:space="preserve"><value>所有故事</value></data>
+  <data name="StoriesFilterActive.Content" xml:space="preserve"><value>活跃</value></data>
+  <data name="StoriesFilterExpired.Content" xml:space="preserve"><value>已过期</value></data>
+  <data name="StoriesJournal.Text" xml:space="preserve"><value>故事日记</value></data>
+  <data name="StoriesDetails.Text" xml:space="preserve"><value>故事详情</value></data>
+  <data name="StoriesSelect.Text" xml:space="preserve"><value>选择日志中的故事以查看其详细信息。</value></data>
+  <data name="StoriesNoResults.Text" xml:space="preserve"><value>没有可显示的故事</value></data>
+  <data name="StoriesPrivate.Text" xml:space="preserve"><value>故事数据被隐藏。使用顶部栏来显示它。</value></data>
+  <data name="StoriesPublished.Text" xml:space="preserve"><value>已发表</value></data>
+  <data name="StoriesExpires.Text" xml:space="preserve"><value>过期</value></data>
+  <data name="StoriesId.Text" xml:space="preserve"><value>故事ID</value></data>
+  <data name="StoriesShown" xml:space="preserve"><value>{0:N0} {1:N0}</value></data>
+  <data name="StoriesActive" xml:space="preserve"><value>活跃</value></data>
+  <data name="StoriesExpired" xml:space="preserve"><value>已过期</value></data>
+  <data name="StoriesUnknownExpiry" xml:space="preserve"><value>到期日期未知</value></data>
+  <data name="StoriesNoCaption" xml:space="preserve"><value>无标题</value></data>
+  <data name="StoriesUnknownAuthor" xml:space="preserve"><value>作者未知</value></data>
+  <data name="StoriesChooseFolder.Content" xml:space="preserve"><value>浏览…</value></data>
+  <data name="StoriesDirectory.Header" xml:space="preserve"><value>故事文件夹</value></data>
+  <data name="StoriesClearArchive.Text" xml:space="preserve"><value>清除所有故事</value></data>
+  <data name="StoriesClearTitle" xml:space="preserve"><value>清除所有故事吗？</value></data>
+  <data name="StoriesClearConfirm" xml:space="preserve"><value>所有故事记录将从当前数据库中删除。选中该复选框还可以从保存的故事文件夹中删除相应的文件。</value></data>
+  <data name="StoriesClearIncludeFiles" xml:space="preserve"><value>包括磁盘上的文件？</value></data>
+  <data name="StoriesClearConfirmButton" xml:space="preserve"><value>清除</value></data>
+  <data name="StoriesCleared" xml:space="preserve"><value>故事记录被删除。文件保存在磁盘上。</value></data>
+  <data name="StoriesClearedWithFiles" xml:space="preserve"><value>故事记录及其文件已被删除。</value></data>
+  <data name="StoriesClearError" xml:space="preserve"><value>无法清除故事记录。有关详细信息，请参阅应用程序日志。</value></data>
+  <data name="StoriesClearWithFilesError" xml:space="preserve"><value>无法完成清除故事。某些文件可能已被删除。有关详细信息，请参阅应用程序日志。</value></data>
+  <data name="StoriesCopyDirectory.AutomationProperties.Name" xml:space="preserve"><value>复制故事文件夹路径</value></data>
+  <data name="StoriesCopyDirectory.ToolTipService.ToolTip" xml:space="preserve"><value>复制路径</value></data>
+  <data name="StoriesSaveDirectory.Content" xml:space="preserve"><value>保存文件夹</value></data>
+  <data name="StoriesDirectoryInvalid" xml:space="preserve"><value>输入故事文件夹的完整路径。</value></data>
+  <data name="StoriesDirectoryIsFile" xml:space="preserve"><value>该路径指向一个文件。选择一个文件夹。</value></data>
+  <data name="StoriesDirectorySaved" xml:space="preserve"><value>已保存故事文件夹。</value></data>
+  <data name="StoriesDirectorySaveError" xml:space="preserve"><value>无法保存故事文件夹。有关详细信息，请参阅应用程序日志。</value></data>
+  <data name="StoriesCancelArchive.Content" xml:space="preserve"><value>取消下载</value></data>
+  <data name="StoriesFilterDeleted.Content" xml:space="preserve"><value>已删除</value></data>
+  <data name="StoriesDeleted" xml:space="preserve"><value>已在电报中删除</value></data>
+  <data name="StoriesSort.AutomationProperties.Name" xml:space="preserve"><value>故事排序顺序</value></data>
+  <data name="StoriesSortDate.Content" xml:space="preserve"><value>按日期</value></data>
+  <data name="StoriesSortName.Content" xml:space="preserve"><value>按名字</value></data>
+  <data name="StoriesSortId.Content" xml:space="preserve"><value>按故事 ID</value></data>
+  <data name="StoriesAuthorUsername.PlaceholderText" xml:space="preserve"><value>@用户名或选择下面作者的故事</value></data>
+  <data name="StoriesDownloadAuthor.Content" xml:space="preserve"><value>下载作者的故事</value></data>
+  <data name="StoriesChooseAuthor" xml:space="preserve"><value>选择作者的故事或输入他们的@用户名。</value></data>
+  <data name="StoriesConnectFirst" xml:space="preserve"><value>连接到 Telegram 下载故事。</value></data>
+  <data name="StoriesSyncResult" xml:space="preserve"><value>处理的故事：{0}。下载的文件：{1}。错误：{2}。</value></data>
+  <data name="StoriesSyncCancelled" xml:space="preserve"><value>下载已取消。保留完整的文件。</value></data>
+  <data name="StoriesSyncError" xml:space="preserve"><value>无法下载故事。有关详细信息，请参阅应用程序日志。</value></data>
+  <data name="StoriesOpenMedia.Content" xml:space="preserve"><value>打开文件</value></data>
+  <data name="StoriesMissingMedia" xml:space="preserve"><value>在选定的故事文件夹中找不到文件。</value></data>
+  <data name="StoriesMediaError" xml:space="preserve"><value>无法打开媒体文件。</value></data>
+  <data name="StoriesPhoto.AutomationProperties.Name" xml:space="preserve"><value>故事照片</value></data>
+  <data name="StoriesUnsupportedMedia" xml:space="preserve"><value>该文件已保存在文件夹中。无法预览此格式。</value></data>
+  <data name="FilterRegistryRules.Text" xml:space="preserve"><value>下载规则</value></data>
+  <data name="FilterRegistryDetails.Text" xml:space="preserve"><value>规则详情</value></data>
+  <data name="FilterRegistrySelect.Text" xml:space="preserve"><value>从列表中选择一个规则</value></data>
+  <data name="FilterRegistryType.Text" xml:space="preserve"><value>规则类型</value></data>
+  <data name="FilterRegistryCondition.Text" xml:space="preserve"><value>条件</value></data>
+  <data name="FilterRegistryState.Text" xml:space="preserve"><value>状态</value></data>
+  <data name="FilterRegistryEmpty.Text" xml:space="preserve"><value>没有可显示的规则</value></data>
+  <data name="FilterRegistryPrivate.Text" xml:space="preserve"><value>规则被隐私设置隐藏</value></data>
+  <data name="FilterRegistryCount" xml:space="preserve"><value>规则：{0} · 启用：{1}</value></data>
+  <data name="FilterRegistryEnabled" xml:space="preserve"><value>启用</value></data>
+  <data name="FilterRegistryDisabled" xml:space="preserve"><value>残疾人</value></data>
+  <data name="FilterRegistryMin" xml:space="preserve"><value>至少 {0}</value></data>
+  <data name="FilterRegistryMax" xml:space="preserve"><value>至{0}</value></data>
+  <data name="FilterRegistryNoCondition" xml:space="preserve"><value>—</value></data>
+  <data name="FilterRegistryTypeNone" xml:space="preserve"><value>类型未设置</value></data>
+  <data name="FilterRegistryTypeSingleName" xml:space="preserve"><value>文件名掩码</value></data>
+  <data name="FilterRegistryTypeSingleExtension" xml:space="preserve"><value>延伸面罩</value></data>
+  <data name="FilterRegistryTypeMultiName" xml:space="preserve"><value>文件名掩码</value></data>
+  <data name="FilterRegistryTypeMultiExtension" xml:space="preserve"><value>延伸面罩</value></data>
+  <data name="FilterRegistryTypeMinSize" xml:space="preserve"><value>最小尺寸</value></data>
+  <data name="FilterRegistryTypeMaxSize" xml:space="preserve"><value>最大尺寸</value></data>
+  <data name="FilterRegistryUnitBytes" xml:space="preserve"><value>B</value></data>
+  <data name="FilterRegistryUnitKBytes" xml:space="preserve"><value>知识库</value></data>
+  <data name="FilterRegistryUnitMBytes" xml:space="preserve"><value>MB</value></data>
+  <data name="FilterRegistryUnitGBytes" xml:space="preserve"><value>国标</value></data>
+  <data name="FilterRegistryUnitTBytes" xml:space="preserve"><value>结核病</value></data>
+  <data name="FilterRegistryStandard.Text" xml:space="preserve"><value>标准过滤器</value></data>
+  <data name="FilterRegistryAddStandardConfirm" xml:space="preserve"><value>使用标准过滤器？该套装包括高达 1 GB 的照片、书籍和文本以及单独的 GIF 和动画块。</value></data>
+  <data name="FilterRegistryStandardMaximum" xml:space="preserve"><value>最大 1 GB</value></data>
+  <data name="FilterRegistryStandardPhotos" xml:space="preserve"><value>照片</value></data>
+  <data name="FilterRegistryStandardBooks" xml:space="preserve"><value>书籍</value></data>
+  <data name="FilterRegistryStandardText" xml:space="preserve"><value>文字</value></data>
+  <data name="FilterRegistryStandardBlockAnimations" xml:space="preserve"><value>块动画和 GIF</value></data>
+  <data name="FilterRegistryTypeMediaCategory" xml:space="preserve"><value>文件类别</value></data>
+  <data name="FilterRegistryTypeBlockAnimations" xml:space="preserve"><value>动画块</value></data>
+  <data name="FilterRegistryRuleBlockedExtensions" xml:space="preserve"><value>阻止的扩展程序（以逗号分隔）</value></data>
+  <data name="FilterRegistryAnimationCondition" xml:space="preserve"><value>Telegram 动画和扩展：{0}</value></data>
+  <data name="FilterRegistryTypeAllowedExtensions" xml:space="preserve"><value>允许的扩展名</value></data>
+  <data name="FilterRegistryAddRule.Text" xml:space="preserve"><value>创建过滤器</value></data>
+  <data name="FilterRegistryEditRule.Text" xml:space="preserve"><value>编辑过滤器</value></data>
+  <data name="FilterRegistryDeleteRule.Text" xml:space="preserve"><value>删除过滤器</value></data>
+  <data name="FilterRegistryRuleMaskError" xml:space="preserve"><value>输入最多 128 个字符的条件。</value></data>
+  <data name="FilterRegistryTypeCustom" xml:space="preserve"><value>定制过滤器</value></data>
+  <data name="FilterRegistryRuleName" xml:space="preserve"><value>过滤器名称</value></data>
+  <data name="FilterRegistryRuleExtensions" xml:space="preserve"><value>允许的扩展名（以逗号分隔）</value></data>
+  <data name="FilterRegistryRuleMaxSize" xml:space="preserve"><value>最大尺寸（留空则无限制）</value></data>
+  <data name="FilterRegistryRuleSizeUnit" xml:space="preserve"><value>尺寸单位</value></data>
+  <data name="FilterRegistryRuleEnabled" xml:space="preserve"><value>过滤器已启用</value></data>
+  <data name="FilterRegistryDeleteConfirm" xml:space="preserve"><value>删除过滤器“{0}”？</value></data>
+  <data name="FilterRegistryRuleNameError" xml:space="preserve"><value>输入最多 128 个字符的名称。</value></data>
+  <data name="FilterRegistryRuleExtensionsError" xml:space="preserve"><value>输入不带通配符的扩展名，例如 .jpg、.pdf。该列表最多可包含 128 个字符。</value></data>
+  <data name="FilterRegistryRuleSizeError" xml:space="preserve"><value>输入所选单位范围内的整数，或将该字段留空。</value></data>
+  <data name="FilterRegistryRuleConditionError" xml:space="preserve"><value>输入至少一个扩展名或大于零的最大大小。</value></data>
+  <data name="FilterRegistryRuleSaveError" xml:space="preserve"><value>无法保存过滤器。检查数据库是否可用，然后重试。</value></data>
+</root>

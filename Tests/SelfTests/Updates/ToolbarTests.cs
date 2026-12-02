@@ -21,7 +21,8 @@ internal static partial class Program
             command.Execute(language.ToString());
             Assert(vm.SettingsService.AppLanguage == language, "Выбранный язык не применён");
         }
-        Assert(vm.SettingsService.LanguageWrites == 3 && vm.SettingsService.ThemeWrites == 0, "Язык не сохранён отдельно от темы");
+        Assert(vm.SettingsService.LanguageWrites == Enum.GetValues<TgEnumLanguage>().Length && vm.SettingsService.ThemeWrites == 0,
+            "Язык не сохранён отдельно от темы");
         return Task.CompletedTask;
     }
 

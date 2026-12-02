@@ -118,6 +118,9 @@
                                     <ComboBoxItem l:Uids.Uid="ProgramSystemLanguage" />
                                     <ComboBoxItem Content="English" />
                                     <ComboBoxItem Content="Русский" />
+                                    <ComboBoxItem Content="简体中文" />
+                                    <ComboBoxItem Content="繁體中文" />
+                                    <ComboBoxItem Content="Español" />
                                 </ComboBox>
                             </Grid>
                             <!--  Значок и поле темы используют общий ресурс оформления  -->

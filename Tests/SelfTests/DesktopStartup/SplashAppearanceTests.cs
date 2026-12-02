@@ -13,7 +13,7 @@ internal static partial class Program
                 "Выбор оформления недоступен во время загрузки");
             Assert(button.Descendants().Any(x => x.Attribute("Kind")?.Value == kind.ToLowerInvariant()), "На кнопке нет общей иконки");
             var options = button.Descendants().Where(x => x.Name.LocalName == "RadioMenuFlyoutItem").ToArray();
-            var values = kind == "Language" ? new[] { "Default", "English", "Russian" } : new[] { "Default", "Light", "Dark" };
+            var values = kind == "Language" ? Enum.GetNames<TgEnumLanguage>() : Enum.GetNames<TgEnumTheme>();
             Assert(options.Select(x => x.Attribute("CommandParameter")?.Value).SequenceEqual(values), "Набор вариантов оформления неполон");
             Assert(options.All(x => x.Attribute("Command")?.Value == $"{{x:Bind ViewModel.Appearance.Change{kind}Command}}"
                 && x.Attribute("IsChecked")?.Value.Contains("Mode=OneWay") == true), "Выбор не связан с общей моделью и текущими настройками");

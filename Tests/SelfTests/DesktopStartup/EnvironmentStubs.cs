@@ -173,7 +173,7 @@ public sealed class Localizer
     /// <summary> Возвращает уже применённый язык </summary>
     public string GetCurrentLanguage() => Language;
     /// <summary> Возвращает доступные языки </summary>
-    public string[] GetAvailableLanguages() => ["en-US", "ru-RU"];
+    public string[] GetAvailableLanguages() => ["en-US", "ru-RU", "zh-Hans", "zh-Hant", "es-ES"];
     /// <summary> Позволяет закрыть окно во время асинхронного изменения языка </summary>
     public async Task SetLanguage(string language)
     {

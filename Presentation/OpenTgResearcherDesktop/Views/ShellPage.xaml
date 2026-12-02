@@ -133,6 +133,24 @@
                                 GroupName="ToolbarLanguages"
                                 IsChecked="{x:Bind ViewModel.IsLanguageSelected(ViewModel.SettingsService.AppLanguage, 'Russian'), Mode=OneWay}"
                                 Text="Русский" />
+                            <RadioMenuFlyoutItem
+                                Command="{x:Bind ViewModel.ChangeLanguageCommand}"
+                                CommandParameter="ChineseSimplified"
+                                GroupName="ToolbarLanguages"
+                                IsChecked="{x:Bind ViewModel.IsLanguageSelected(ViewModel.SettingsService.AppLanguage, 'ChineseSimplified'), Mode=OneWay}"
+                                Text="简体中文" />
+                            <RadioMenuFlyoutItem
+                                Command="{x:Bind ViewModel.ChangeLanguageCommand}"
+                                CommandParameter="ChineseTraditional"
+                                GroupName="ToolbarLanguages"
+                                IsChecked="{x:Bind ViewModel.IsLanguageSelected(ViewModel.SettingsService.AppLanguage, 'ChineseTraditional'), Mode=OneWay}"
+                                Text="繁體中文" />
+                            <RadioMenuFlyoutItem
+                                Command="{x:Bind ViewModel.ChangeLanguageCommand}"
+                                CommandParameter="Spanish"
+                                GroupName="ToolbarLanguages"
+                                IsChecked="{x:Bind ViewModel.IsLanguageSelected(ViewModel.SettingsService.AppLanguage, 'Spanish'), Mode=OneWay}"
+                                Text="Español" />
                         </MenuFlyout>
                     </Button.Flyout>
                 </Button>

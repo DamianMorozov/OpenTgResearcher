@@ -8,27 +8,17 @@ public static class TgEnumUtils
 		{
 			TgEnumLanguage.Russian => TgConstants.LocaleRuRu,
 			TgEnumLanguage.English => TgConstants.LocaleEnUs,
+			TgEnumLanguage.ChineseSimplified => "zh-Hans",
+			TgEnumLanguage.ChineseTraditional => "zh-Hant",
+			TgEnumLanguage.Spanish => "es-ES",
 			TgEnumLanguage.Default => TgConstants.LocaleEnUs,
 			_ => TgConstants.LocaleEnUs
         };
 	
-	public static string GetLanguage(string language) =>
-		language switch
-		{
-			nameof(TgEnumLanguage.Russian) => TgConstants.LocaleRuRu,
-			nameof(TgEnumLanguage.English) => TgConstants.LocaleEnUs,
-			nameof(TgEnumLanguage.Default) => TgConstants.LocaleEnUs,
-			_ => TgConstants.LocaleEnUs
-        };
+	public static string GetLanguage(string language) => GetLanguageAsString(GetLanguageAsEnum(language));
 
 	public static TgEnumLanguage GetLanguageAsEnum(string language) =>
-		language switch
-		{
-			nameof(TgEnumLanguage.Russian) => TgEnumLanguage.Russian, 
-            "ru-RU" => TgEnumLanguage.Russian,
-			nameof(TgEnumLanguage.English) => TgEnumLanguage.English, 
-            "en-US" => TgEnumLanguage.English,
-			nameof(TgEnumLanguage.Default) => TgEnumLanguage.Default, 
-            _ => TgEnumLanguage.Default
-		};
+		Enum.GetValues<TgEnumLanguage>().FirstOrDefault(candidate =>
+			string.Equals(language, candidate.ToString(), StringComparison.OrdinalIgnoreCase) ||
+			(candidate != TgEnumLanguage.Default && string.Equals(language, GetLanguageAsString(candidate), StringComparison.OrdinalIgnoreCase)));
 }

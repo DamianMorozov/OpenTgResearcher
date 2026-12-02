@@ -75,6 +75,10 @@
     <File Path="ISSUE-TEMPLATE.md" />
     <File Path="LICENSE.md" />
     <File Path="README.md" />
+    <File Path="README-ENG.md" />
+    <File Path="README-ZH-HANS.md" />
+    <File Path="README-ZH-HANT.md" />
+    <File Path="README-ES.md" />
     <File Path="README-DEV.md" />
     <File Path="RELEASES.md" />
     <File Path="SCREENSHOTS.md" />

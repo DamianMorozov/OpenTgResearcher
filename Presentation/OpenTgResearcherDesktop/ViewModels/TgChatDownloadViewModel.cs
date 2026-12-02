@@ -8,10 +8,9 @@ public sealed partial class TgChatDownloadViewModel : TgPageViewModelBase
     public partial Guid Uid { get; set; } = Guid.Empty!;
     [ObservableProperty]
     public partial TgEfSourceDto DownloadDto { get; set; } = new();
+    public string ChatProgressMessage => $"{ParsingProgress:00.00} %";
     [ObservableProperty]
-    public partial string ChatProgressMessage { get; set; } = string.Empty;
-    [ObservableProperty]
-    public partial string ChatProgressInfo { get; set; } = string.Empty;
+    public partial string ChatProgressInfo { get; private set; } = string.Empty;
 
     public IRelayCommand OpenNetworkActivityCommand { get; }
     public TgChatViewModel Chat => App.GetService<TgChatViewModel>();
@@ -21,6 +20,7 @@ public sealed partial class TgChatDownloadViewModel : TgPageViewModelBase
     public IRelayCommand OpenDiscussionCommand { get; }
 
     [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(ChatProgressMessage))]
     public partial double ParsingProgress { get; private set; }
     [ObservableProperty]
     public partial string ParsingStatus { get; private set; } = string.Empty;
@@ -102,8 +102,7 @@ public sealed partial class TgChatDownloadViewModel : TgPageViewModelBase
         HasRunningParsing = parsing?.State == TgNetworkOperationState.Running;
         CanStartParsing = DownloadDto.Id > 0 && IsOnlineReady && !HasRunningParsing;
         CanControlParsing = HasRunningParsing && parsing!.CanCancel;
-        ParsingProgress = parsing?.Progress ?? TgDataUtils.CalcSourceProgress(DownloadDto.Count, DownloadDto.FirstId);
-        ChatProgressMessage = $"{ParsingProgress:00.00} %";
+        ParsingProgress = parsing?.Progress ?? Math.Clamp(TgDataUtils.CalcSourceProgress(DownloadDto.Count, DownloadDto.FirstId), 0, 100);
         ChatProgressInfo = parsing?.CurrentMessageId is long current
             ? parsing.LastMessageId is long last ? string.Format("NetworkParsingMessageIds".GetLocalizedResource(), current, last)
                 : string.Format("NetworkParsingMessageId".GetLocalizedResource(), current)

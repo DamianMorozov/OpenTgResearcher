@@ -59,6 +59,9 @@ internal static partial class Program
             "Под подписью процента показывается счётчик сообщений");
         Assert((string?)field.Attribute("IsReadOnly") == "True" && (string?)field.Attribute("IsEnabled") != "False",
             "Поле процента заблокировано вместо режима только чтения");
+        Assert(typeof(TgChatDownloadViewModel).GetProperty(nameof(Download.ChatProgressMessage))?.SetMethod is null &&
+            typeof(TgChatDownloadViewModel).GetProperty(nameof(Download.ChatProgressInfo))?.SetMethod?.IsPublic == false,
+            "Сетевые обратные вызовы не должны перезаписывать процент и подпись независимо от снимка парсинга");
         return Task.CompletedTask;
     }
 

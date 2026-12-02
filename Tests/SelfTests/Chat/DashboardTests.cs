@@ -172,6 +172,10 @@ internal static partial class Program
             "Обзор потерял текущий файл или показывает скачивание другого чата");
         Assert(Download.FileProgress == 25 && Download.CurrentTransfer.Contains("25") && Download.ChatProgressInfo == "Чтение ID 42 из 100",
             "Обзор перепутал процент файла, объём загрузки и текущий запрашиваемый ID");
+        activity.ReportTransfer(download, "next.zip", 0, 200);
+        Download.RefreshActivity();
+        Assert(Download.FileProgress == 0 && Download.ParsingProgress == 40 && Download.ChatProgressMessage == $"{40d:00.00} %",
+            "Начало скачивания файла не должно обнулять общий процент чата");
         _state.IsDisplaySensitiveData = false;
         Download.RefreshActivity();
         Assert(Download.CurrentFile == Download.SensitiveData && !Download.CurrentFile.Contains("first.zip"),

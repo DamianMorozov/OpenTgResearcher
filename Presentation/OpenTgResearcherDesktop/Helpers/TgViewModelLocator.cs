@@ -84,7 +84,7 @@ public sealed class TgViewModelLocator
 
             await TgDesktopUtils.InvokeOnUIThreadAsync(async () =>
             {
-                UpdateChatViewModelCore(chatId, messageId, count, ref message);
+                UpdateChatViewModelCore(chatId, messageId, message);
                 await Task.CompletedTask;
             }, LoadStateService.LocatorToken);
 
@@ -95,17 +95,13 @@ public sealed class TgViewModelLocator
         }
     }
 
-    private void UpdateChatViewModelCore(long chatId, int messageId, int count, ref string message)
+    private void UpdateChatViewModelCore(long chatId, int messageId, string message)
     {
         _chatDownloadingVm ??= App.VmLocator.Get<TgChatDownloadViewModel>();
         if (_chatDownloadingVm is not null)
         {
             if (_chatDownloadingVm.DownloadDto?.Id == chatId && _chatDownloadingVm.DownloadDto?.FirstId <= messageId)
             {
-                _chatDownloadingVm.DownloadDto.FirstId = messageId;
-                _chatDownloadingVm.ChatProgressMessage = $"{(messageId == 0 || count == 0 ? 0 : (float)messageId * 100 / count):00.00} %";
-                _chatDownloadingVm.ChatProgressInfo =
-                    $"{TgDataFormatUtils.GetNumberFormatString(messageId)} {TgResourceExtensions.GetFrom()} {TgDataFormatUtils.GetNumberFormatString(count)}";
                 _chatDownloadingVm.StateSourceDt = TgDataFormatUtils.GetDtFormat(DateTime.Now);
                 _chatDownloadingVm.StateSourceMsg = $"{messageId} | {message}";
             }
@@ -266,10 +262,6 @@ public sealed class TgViewModelLocator
         _chatDownloadingVm ??= App.VmLocator.Get<TgChatDownloadViewModel>();
         if (_chatDownloadingVm is not null)
         {
-            _chatDownloadingVm.ChatProgressMessage = string.Empty;
-            _chatDownloadingVm.ChatProgressInfo =
-                $"{TgDataFormatUtils.GetNumberFormatString(_chatDownloadingVm.DownloadDto.FirstId)} {TgResourceExtensions.GetFrom()} " +
-                $"{TgDataFormatUtils.GetNumberFormatString(_chatDownloadingVm.DownloadDto.Count)}";
             _chatDownloadingVm.StateSourceMsg = string.Empty;
         }
     }
